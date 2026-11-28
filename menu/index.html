@@ -89,7 +89,7 @@ footer{padding:6px 16px calc(12px + env(safe-area-inset-bottom));display:grid;ga
   <div class="progress"><i id="prog"></i></div>
   <div class="bar">
     <select id="toc" aria-label="ไปที่หมวด"></select>
-    <span class="count" id="count">1 / 16</span>
+    <span class="count" id="count">1 / 17</span>
   </div>
   <div class="cta">
     <a class="line" id="book" href="https://line.me/R/oaMessage/%40vinfinityclinic/?%E0%B8%AA%E0%B8%99%E0%B9%83%E0%B8%88%E0%B8%9B%E0%B8%A3%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%AB%E0%B8%A1%E0%B8%AD%20(%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%B9)">นัดปรึกษาคุณหมอ</a>
@@ -101,28 +101,28 @@ footer{padding:6px 16px calc(12px + env(safe-area-inset-bottom));display:grid;ga
 
 <script>
 (function () {
-  var N = 16, AR = 1109 / 1573;
+  var N = 17, AR = 1109 / 1573;
   // sections of the printed book (page numbers), and short names for deep links: /menu/#wallet
   var TOC = [
     [1, "ปก", "cover"], [2, "แพทย์ผู้ดูแล", "doctor"], [3, "ยินดีต้อนรับ · สารบัญ", "welcome"],
     [4, "The Architect Rebuild", "architect"], [5, "คอร์สใหม่แรงบันดาลใจจากเกาหลี", "korea"], [6, "เลือกระดับการยกกระชับ", "lifting-guide"],
     [7, "New Doublo 2.0", "doublo"], [8, "สกินบูสเตอร์", "booster"], [9, "ฟิลเลอร์และกระตุ้นคอลลาเจน", "filler"],
     [10, "ท็อกซิน", "toxin"], [11, "ทรีตเมนต์ผิวและเลเซอร์", "treatment"], [12, "IV Drip วิตามินทางหลอดเลือด", "iv"],
-    [13, "Vinfinity Wallet · สมาชิก", "wallet"], [14, "สิทธิพิเศษ", "privileges"], [15, "การดูแลก่อนและหลังทำ", "care"], [16, "ปกหลัง · ติดต่อ", "contact"]
+    [13, "Vinfinity Wallet · สมาชิก", "wallet"], [14, "สิทธิพิเศษ", "privileges"], [15, "การดูแลก่อนและหลังทำ", "care"], [16, "Hair Architecture · ผมบาง", "hair"], [17, "ปกหลัง · ติดต่อ", "contact"]
   ];
-  var LABEL_EN = ["Cover", "The Doctor", "Welcome · Contents", "The Architect Rebuild", "Korean-inspired courses", "Lifting guide", "New Doublo 2.0", "Skin boosters", "Fillers & collagen", "Toxin", "Skin treatments", "IV Drip", "Vinfinity Wallet", "Privileges", "Before & after care", "Contact"];
+  var LABEL_EN = ["Cover", "The Doctor", "Welcome · Contents", "The Architect Rebuild", "Korean-inspired courses", "Lifting guide", "New Doublo 2.0", "Skin boosters", "Fillers & collagen", "Toxin", "Skin treatments", "IV Drip", "Vinfinity Wallet", "Privileges", "Before & after care", "Hair Architecture", "Contact"];
   var track = document.getElementById("track"), toc = document.getElementById("toc"), count = document.getElementById("count"), prog = document.getElementById("prog");
   var lang = "th", spread = false, page = 1, ticking = false;
   try { var saved = localStorage.getItem("vf-menu-lang"); if (/^(th|en|lo)$/.test(saved)) lang = saved; } catch (e) {}
   var q = new URLSearchParams(location.search).get("lang"); if (/^(th|en|lo)$/.test(q || "")) lang = q;
 
   // /assets is cached for a year: bump V whenever the page images change, or phones keep the old pages
-  var V = "20261029-1";
+  var V = "20261129-1";
   var src = function (p, t) { return "/assets/img/menu/" + lang + "-" + String(p).padStart(2, "0") + (t ? "-t" : "") + ".webp?v=" + V; };
   // slides: phone = [1],[2]…; spread = [1],[2,3],[4,5]…[14,15],[16]
   function slides() {
     if (!spread) return Array.from({ length: N }, function (_, i) { return [i + 1]; });
-    var s = [[1]]; for (var p = 2; p < N; p += 2) s.push([p, p + 1]); s.push([N]); return s;
+    var s = [[1]]; for (var p = 2; p < N; p += 2) s.push(p + 1 < N ? [p, p + 1] : [p]); s.push([N]); return s;
   }
   function slideOf(p) { var s = slides(); for (var i = 0; i < s.length; i++) if (s[i].indexOf(p) >= 0) return i; return 0; }
 

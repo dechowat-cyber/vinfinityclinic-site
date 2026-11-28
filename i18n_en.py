@@ -103,6 +103,14 @@ EN_PRICE_FAQ = [
      "The amount of product, the number of sessions and the areas treated vary with each person's facial structure and skin. The doctor uses only what is needed and explains the reasons for the plan before starting."),
 ]
 
+EN_HAIR_FAQ = [
+    ("How much is thinning hair treatment in Udon Thani?", "At Vinfinity Clinic Udon Thani the 6-month Hair Architecture course costs THB 24,900 / 39,900 / 59,900. Assessment with scalp camera is THB 1,500, credited when you book a course. Prescribed medicine is charged separately."),
+    ("How many PRP sessions do I need?", "Usually one a month for 3–4 sessions, then every 2–3 months. The number depends on the stage of hair loss and how you respond."),
+    ("When will I see results?", "Some temporary shedding is common in months 1–2. Shedding usually eases by months 3–4, and density is assessed at month 6 with PRE / POST photos."),
+    ("Do I need ongoing treatment?", "Pattern hair loss is ongoing. If treatment stops, thinning usually continues, so ongoing care with medicine and periodic treatments is needed."),
+    ("Can women be treated?", "Yes. The doctor chooses medicine suited to women and checks for other causes such as iron, thyroid or postpartum shedding."),
+    ("Does red light really help hair?", "Low-level red light boosts energy in follicle cells. Studies show a moderate gain in density, clearer when combined with medicine."),
+]
 EN_SCULPTRA_FAQ = [
     ("How much is Sculptra in Udon Thani?",
      "At Vinfinity Clinic Udon Thani, Sculptra is THB 24,995 per vial. You can also choose the Foundation Starter course at THB 29,900 or Skin Foundation 3 at THB 67,900."),
@@ -295,6 +303,12 @@ EN_PAGES = {
         "desc": "Sculptra in Udon Thani stimulates collagen for firmer skin, with gradual results lasting up to 2 years. THB 24,995/vial; vials and sessions planned by a doctor.",
         "keywords": "Sculptra Udon Thani, Sculptra Thailand, collagen stimulator Udon Thani, PLLA injection, Sculptra price Thailand, sagging skin treatment, Sculptra near Vientiane",
         "crumbs": [("Sculptra", "/en/sculptra/")],
+    },
+    "/hair/": {
+        "title": "Thinning Hair Treatment Udon Thani: PRP & Prices" + _SUFFIX,
+        "desc": "Thinning hair treatment in Udon Thani: a 6-month doctor-led plan with scalp camera, PRP, Hair Meso and Red Light. Courses from THB 24,900.",
+        "keywords": "thinning hair treatment Udon Thani, PRP hair Udon Thani, hair loss clinic Udon Thani, female hair loss Thailand, PRP hair price Thailand, hair loss near Vientiane",
+        "crumbs": [("Thinning Hair", "/en/hair/")],
     },
     "/toxin/": {
         "title": "Anti-Wrinkle & Jaw Slimming Udon Thani" + _SUFFIX,
