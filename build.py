@@ -228,6 +228,7 @@ PAGE_IMG = {
     "/articles/skincare-routine-filler-botox/": "/assets/img/articles/skincare-before-after-injection.jpg",
     "/articles/facial-ligaments-aging/": "/assets/img/articles/facial-ligaments-aging-anchor.jpg",
     "/articles/ligament-lift-injection/": "/assets/img/articles/ligament-lift-injection-support.jpg",
+    "/articles/hair-loss-treatment-evidence/": "/assets/img/articles/hair-loss-treatment-evidence-map.jpg",
     "/doctor/": "/assets/img/doctor/stage-keynote.jpg",
 }
 
@@ -782,6 +783,16 @@ if __name__ == "__main__":
               "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202259/", "https://pubmed.ncbi.nlm.nih.gov/33300562/",
               "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10082303/", "https://doi.org/10.1007/s00266-025-05060-y"], "2026-10-10"),
               crumb_ld(("บทความ", "/articles/"), ("ฉีดยกเอ็น", "/articles/ligament-lift-injection/"))])
+    a13 = "ผมบาง รักษาอะไรได้ผลจริง สรุปจากงานวิจัยล่าสุด"
+    d13 = "ยาต้านฮอร์โมน minoxidil แบบทาและกินขนาดต่ำ แสงสีแดง PRP เอ็กโซโซม และยาใหม่ clascoterone แต่ละวิธีมีหลักฐานแค่ไหน ต้องรอนานเท่าไร สรุปจากงานวิจัยโดย นพ.เดโชวัต พรมดา"
+    build("articles/hair-loss-treatment-evidence/index.html", "ผมบาง รักษาอะไรได้ผลจริง งานวิจัยล่าสุด | Vinfinity Clinic", d13,
+          "/articles/hair-loss-treatment-evidence/", "ผมบาง รักษาอย่างไร, ผมร่วง ผมบาง, PRP ผม ได้ผลไหม, minoxidil กิน, แสงสีแดง ผม, exosome ผม, clascoterone, รักษาผมบาง อุดรธานี",
+          "article-hair-loss-evidence.html", [], [article_ld("/articles/hair-loss-treatment-evidence/", a13, d13, [
+              "https://doi.org/10.1001/jamadermatol.2021.5743", "https://doi.org/10.1111/ijd.14933", "https://doi.org/10.1111/dth.14106",
+              "https://doi.org/10.1371/journal.pone.0308986", "https://doi.org/10.1080/09546634.2019.1688755",
+              "https://www.healio.com/news/dermatology/20260422/male-pattern-hair-loss-drug-regrows-hair-up-to-1-year-without-plateau",
+              "https://doi.org/10.1186/s13287-026-05016-2", "https://doi.org/10.1016/j.jpra.2025.11.011"], "2026-11-29"),
+              crumb_ld(("บทความ", "/articles/"), ("ผมบาง รักษาอะไรได้ผล", "/articles/hair-loss-treatment-evidence/"))])
     build("doctor/index.html", "นพ.เดโชวัต พรมดา The Filler Architect | ประวัติแพทย์ Vinfinity Clinic",
           "ประวัติ นพ.เดโชวัต พรมดา แพทย์ผู้ก่อตั้ง Vinfinity Clinic แนวคิด Data-driven precision, Art-driven result การสอนแพทย์ รางวัล และบทบาท KOL Vivacy MNB IMCAS",
           "/doctor/", "หมอบาส, นพ.เดโชวัต พรมดา, Dechowat Promda, The Filler Architect, หมอฉีดฟิลเลอร์ อุดร, แพทย์ความงาม อุดรธานี",

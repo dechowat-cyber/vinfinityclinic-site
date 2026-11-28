@@ -187,6 +187,11 @@ _FILLER = ("Dermal Filler", "/en/filler/")
 _SUFFIX = " | Vinfinity Clinic"
 
 _ARTICLES = {
+    "/articles/hair-loss-treatment-evidence/": (
+        "Thinning Hair: What Really Works According to the Latest Research",
+        "DHT blockers, topical and low-dose oral minoxidil, red light, PRP, exosomes and the new drug clascoterone: how strong the evidence is and how long results take.",
+        "thinning hair treatment, hair loss treatment evidence, does PRP work for hair, low-dose oral minoxidil, red light therapy hair, exosomes hair loss, clascoterone, hair loss Udon Thani",
+        "Thinning Hair: What Works"),
     "/articles/filler-safety-evidence/": (
         "Safer Filler Injections: What Research From 2021–2026 Tells Us",
         "Latest evidence on filler safety: midface blood vessels, needle vs cannula, aspiration, Doppler ultrasound and managing vascular occlusion, by Dr. Dechowat.",
@@ -338,6 +343,7 @@ EN_PAGES = {
 
 # Short <title> for search results (Google cuts ~60 chars); the on-page H1/headline stays the long one.
 _SEO_TITLES = {
+    "/articles/hair-loss-treatment-evidence/": "Thinning Hair Treatments: What the Research Shows",
     "/articles/filler-safety-evidence/": "Filler Safety: What 2021–2026 Research Shows",
     "/articles/layered-injection-anatomy/": "Facial Layers and Layered Filler Injection",
     "/articles/choosing-filler-clinic-udon/": "Filler Clinic in Udon Thani: 7 Things to Check",
