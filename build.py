@@ -72,7 +72,8 @@ CLINIC_LD = {
         {"@type": "MedicalProcedure", "name": "โบทูลินัมท็อกซิน (Botulinum toxin)", "url": SITE + "/toxin/"},
         {"@type": "MedicalProcedure", "name": "สกินบูสเตอร์ (Skin booster)", "url": SITE + "/skin-booster/"},
         {"@type": "MedicalProcedure", "name": "สลายฟิลเลอร์ แก้ฟิลเลอร์ (Filler correction)", "url": SITE + "/filler/dissolve/"},
-        {"@type": "MedicalProcedure", "name": "ยกกระชับด้วยอัลตราซาวด์ HIFU (New Doublo 2.0)", "url": SITE + "/lifting/"}],
+        {"@type": "MedicalProcedure", "name": "ยกกระชับด้วยอัลตราซาวด์ HIFU (New Doublo 2.0)", "url": SITE + "/lifting/"},
+        {"@type": "MedicalProcedure", "name": "รักษาผมบาง Hair Architecture (PRP, Hair Meso, Red Light)", "url": SITE + "/hair/"}],
     "knowsAbout": ["ฟิลเลอร์", "ฟิลเลอร์ใต้ตา", "ฟิลเลอร์ปาก", "ฟิลเลอร์คาง", "ฟิลเลอร์ขมับ", "ฟิลเลอร์ร่องแก้ม", "สลายฟิลเลอร์", "ยกกระชับ HIFU", "dermal filler Udon Thani", "สกินบูสเตอร์", "กายวิภาคใบหน้า", "facial anatomy", "hyaluronic acid filler"],
     "areaServed": [{"@type": "City", "name": n} for n in ["อุดรธานี", "หนองคาย", "หนองบัวลำภู", "สกลนคร", "ขอนแก่น", "เลย", "เวียงจันทน์"]],
     "sameAs": ["https://www.facebook.com/Vinfinity.Clinic", "https://www.instagram.com/vinfinityclinic/", MAPS_URL],
@@ -343,6 +344,7 @@ def footer_en():
 <p><a href="/en/skin-booster/">Skin boosters</a></p>
 <p><a href="/en/filler/dissolve/">Filler dissolving and correction</a></p>
 <p><a href="/en/lifting/">HIFU lifting</a></p>
+<p><a href="/en/hair/">Thinning hair treatment</a></p>
 <p><a href="/en/#programs">The Architect Rebuild</a></p>
 <p><a href="/en/articles/choosing-filler-clinic-udon/">Choosing a filler clinic in Udon Thani</a></p>
 <p><a href="/en/articles/">Advanced Injection articles</a></p>
@@ -394,6 +396,7 @@ def footer_th():
 <p><a href="/skin-booster/">สกินบูสเตอร์ อุดรธานี</a></p>
 <p><a href="/filler/dissolve/">สลายฟิลเลอร์ แก้ฟิลเลอร์</a></p>
 <p><a href="/lifting/">ยกกระชับ HIFU อุดรธานี</a></p>
+<p><a href="/hair/">รักษาผมบาง อุดรธานี</a></p>
 <p><a href="/#programs">The Architect Rebuild</a></p>
 <p><a href="/articles/choosing-filler-clinic-udon/">เลือกคลินิกฟิลเลอร์ในอุดร</a></p>
 <p><a href="/articles/">บทความ Advanced Injection</a></p>
@@ -466,7 +469,7 @@ def build_en_all():
     faq_map = {id(HOME_FAQ): EN.EN_HOME_FAQ, id(FILLER_FAQ): EN.EN_FILLER_FAQ, id(LIFT_FAQ): EN.EN_LIFT_FAQ,
                id(DISSOLVE_FAQ): EN.EN_DISSOLVE_FAQ, id(TT_FAQ): EN.EN_TT_FAQ, id(PRICE_FAQ): EN.EN_PRICE_FAQ,
                id(SCULPTRA_FAQ): EN.EN_SCULPTRA_FAQ, id(TOXIN_FAQ): EN.EN_TOXIN_FAQ, id(LIPS_FAQ): EN.EN_LIPS_FAQ,
-               id(CHIN_FAQ): EN.EN_CHIN_FAQ, id(BOOSTER_FAQ): EN.EN_BOOSTER_FAQ, id(DOCTOR_FAQ): EN.EN_DOCTOR_FAQ}
+               id(CHIN_FAQ): EN.EN_CHIN_FAQ, id(HAIR_FAQ): EN.EN_HAIR_FAQ, id(BOOSTER_FAQ): EN.EN_BOOSTER_FAQ, id(DOCTOR_FAQ): EN.EN_DOCTOR_FAQ}
     for out, path, body_file, faqs, extra in REGISTRY:
         meta = EN.EN_PAGES.get(path)
         if not meta or not (ROOT / "pages" / "en" / body_file).exists():
@@ -558,6 +561,14 @@ SCULPTRA_FAQ = [
     ("Sculptra อยู่ได้นานแค่ไหน", "ผลอยู่ได้ถึงประมาณ 2 ปี ขึ้นกับอายุ สภาพผิว และการดูแลของแต่ละคน"),
     ("Sculptra เป็นก้อนไหม", "มีโอกาสเกิดก้อนได้ถ้าผสมหรือฉีดไม่เหมาะสม แพทย์ผสมตามมาตรฐาน ฉีดในชั้นที่เหมาะสม และให้นวดตามหลัก 5-5-5 หลังฉีดเพื่อลดความเสี่ยง"),
     ("Sculptra ต่างจากฟิลเลอร์อย่างไร", "ฟิลเลอร์เติมเจลให้เห็นการเปลี่ยนแปลงหลังฉีดเฉพาะจุด ส่วน Sculptra กระตุ้นให้ผิวสร้างคอลลาเจนเองทั้งหน้า ผลค่อย ๆ ขึ้นและอยู่นานกว่า หลายคนใช้ร่วมกัน"),
+]
+HAIR_FAQ = [
+    ("รักษาผมบาง อุดรธานี ราคาเท่าไหร่", "ที่ Vinfinity Clinic อุดรธานี คอร์ส Hair Architecture 6 เดือน ราคา 24,900 / 39,900 / 59,900 บาท ประเมินพร้อมส่องกล้องหนังศีรษะ 1,500 บาท หักเป็นส่วนลดเมื่อซื้อคอร์ส ยาตามแพทย์สั่งคิดตามจริง"),
+    ("PRP ผมต้องทำกี่ครั้ง", "ส่วนใหญ่เริ่มเดือนละครั้ง 3–4 ครั้ง แล้วเว้นระยะเป็นทุก 2–3 เดือน จำนวนครั้งขึ้นกับระยะของผมบางและการตอบสนองของแต่ละคน"),
+    ("รักษาผมบางกี่เดือนเห็นผล", "ช่วง 1–2 เดือนแรกอาจมีผมร่วงชั่วคราว ผมร่วงมักลดลงในเดือนที่ 3–4 และประเมินความหนาแน่นที่เดือนที่ 6 ด้วยภาพ PRE / POST"),
+    ("รักษาผมบางแล้วต้องทำต่อเนื่องไหม", "ผมบางจากพันธุกรรมเป็นภาวะต่อเนื่อง ถ้าหยุดรักษามักกลับมาบางลงอีก จึงต้องดูแลต่อเนื่องด้วยยาและหัตถการเป็นระยะ"),
+    ("ผู้หญิงผมบางรักษาได้ไหม", "ได้ แพทย์จะเลือกยาที่เหมาะกับผู้หญิง และตรวจหาสาเหตุอื่นร่วม เช่น ธาตุเหล็ก ไทรอยด์ หรือหลังคลอด"),
+    ("Red Light ช่วยเรื่องผมได้จริงไหม", "แสงสีแดงพลังงานต่ำช่วยเพิ่มพลังงานในเซลล์รากผม งานวิจัยพบว่าช่วยเพิ่มความหนาแน่นได้ในระดับปานกลาง ได้ผลชัดเมื่อใช้ร่วมกับยา"),
 ]
 TOXIN_FAQ = [
     ("โบท็อก อุดร ราคาเท่าไหร่", "ที่ Vinfinity Clinic ราคาเริ่มต้น 1,500 บาทต่อตำแหน่ง เช่น ระหว่างคิ้ว 1,900 บาท กรามปรับหน้าเรียว 4,900 บาท (Standard) หรือเลือกผลิตภัณฑ์ Premium จากยุโรป/อเมริกา"),
@@ -675,6 +686,11 @@ if __name__ == "__main__":
           "Sculptra อุดร กระตุ้นคอลลาเจนให้ผิวกลับมาแน่น ผลค่อย ๆ ขึ้นและอยู่ได้ถึง 2 ปี ราคา 24,995 บาท/ขวด แพทย์ประเมินจำนวนขวดและจำนวนครั้งก่อนทุกเคส",
           "/sculptra/", "Sculptra อุดร, Sculptra อุดรธานี, สกัลป์ตร้า อุดร, ฉีดกระตุ้นคอลลาเจน อุดร, PLLA อุดร, Sculptra ราคา, หน้าหย่อน อุดร",
           "sculptra.html", SCULPTRA_FAQ, [crumb_ld(("Sculptra", "/sculptra/")), {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": 'Sculptra อุดรธานี', "url": SITE + '/sculptra/', "inLanguage": "th", "lastReviewed": "2026-10-06", "reviewedBy": {"@id": SITE + "/#dr-dechowat"}, "about": {"@type": "MedicalProcedure", "name": 'Poly-L-lactic acid injection (Sculptra)', "alternateName": 'Sculptra อุดรธานี', "procedureType": 'https://schema.org/NoninvasiveProcedure'}}])
+    build("hair/index.html",
+          "รักษาผมบาง อุดรธานี PRP ผม ราคา | Vinfinity Clinic",
+          "รักษาผมบาง ผมร่วง อุดรธานี โปรแกรม Hair Architecture 6 เดือน แพทย์ส่องกล้องหาสาเหตุ PRP, Hair Meso, Red Light คอร์สเริ่มต้น 24,900 บาท",
+          "/hair/", "รักษาผมบาง อุดร, ผมบาง อุดรธานี, PRP ผม อุดร, ผมร่วง อุดรธานี, ปลูกผม อุดร, รักษาผมร่วง ราคา, ผมบางผู้หญิง, PRP ผม ราคา",
+          "hair.html", HAIR_FAQ, [crumb_ld(("ผมบาง", "/hair/")), {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": 'รักษาผมบาง อุดรธานี', "url": SITE + '/hair/', "inLanguage": "th", "lastReviewed": "2026-11-29", "reviewedBy": {"@id": SITE + "/#dr-dechowat"}, "about": {"@type": "MedicalCondition", "name": 'Androgenetic alopecia', "alternateName": 'ผมบางจากพันธุกรรม'}}])
     build("toxin/index.html",
           "โบท็อก อุดรธานี ราคา ลดริ้วรอย กรามเล็ก หน้าเรียว | Vinfinity Clinic",
           "ฉีดโบท็อก อุดร ลดริ้วรอยหน้าผาก ระหว่างคิ้ว หางตา และปรับกรามให้หน้าเรียว แพทย์กำหนดยูนิตตามกล้ามเนื้อแต่ละคน เริ่มต้น 1,500 บาท/ตำแหน่ง",
@@ -848,7 +864,7 @@ def write_kb():
                         ("ฟิลเลอร์ใต้ตา", "filler/tear-trough/index.html"), ("ฟิลเลอร์ปาก", "filler/lips/index.html"),
                         ("ฟิลเลอร์คาง", "filler/chin/index.html"), ("สลายฟิลเลอร์", "filler/dissolve/index.html"),
                         ("สกินบูสเตอร์", "skin-booster/index.html"), ("Sculptra", "sculptra/index.html"), ("โบท็อก/ท็อกซิน", "toxin/index.html"),
-                        ("ยกกระชับ", "lifting/index.html"), ("แพทย์", "doctor/index.html")]:
+                        ("ยกกระชับ", "lifting/index.html"), ("ผมบาง", "hair/index.html"), ("แพทย์", "doctor/index.html")]:
         if os.path.exists(path):
             parts.append(f"=== {title} ({SITE}/{path.replace('index.html', '')}) ===\n" + text_of(path)[:9000])
     out = "\n\n".join(parts)
