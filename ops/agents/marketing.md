@@ -13,10 +13,11 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Wed 30 Dec are DRAFT READY (Draft 31 = HA vs Sculptra vs Ellansé timeline carousel). Next run: add Fri 1 Jan / Sun 3 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
+2. All slots to Fri 1 Jan 2027 are DRAFT READY (Draft 32 = natural-looking filler carousel). Next run: add Sun 3 Jan / Wed 6 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 3. Sculptra promo ended Sun 15 Nov 23:59 — never quote 15,990 again. "โปรเดือนนี้" shows EM Lift to 30 Nov (last-call Story = Draft 21). Check promos.ts for a December promo before 1 Dec; from 1 Dec never quote 4,500 / 18,000 as Early Bird.
+2d. Doctor to decide (content, branch only): /articles/layered-injection-anatomy/ says "เอ็นยึดที่หย่อน" (ligaments loosen) with age, but /articles/facial-ligaments-aging/ and /articles/ligament-lift-injection/ say ligaments stiffen, not loosen. Draft 17 caption fixed on 29 Nov (line removed); the article itself needs a wording branch for approval (SEO Monday).
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
@@ -59,6 +60,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Fri 25 Dec | TikTok / Reels + FB | PN gel vs liquid — "which PN works better?" 4 questions to ask before PN, 25 s (backlog 6, from /articles/pn-molecular-weight/; no price, no brand) — DRAFT READY (Draft 29) | "PN ยี่ห้อไหนได้ผลกว่า? ถามหมอ 4 ข้อนี้ก่อน" | /articles/pn-molecular-weight + LINE ประเมินผิว | doctor talking-head (team films) + articles/pn-hmw-lmw-polynucleotide.jpg |
 | Sun 27 Dec | FB + IG Story (+ LINE VOOM) | Gift calendar — still open to 31 Dec; today's box only (team fills it in from the page that morning), no future box named, no countdown (gifts.ts) — DRAFT READY (Draft 30) | "กล่องของขวัญวันนี้ เปิดแล้ว" | ทักไลน์ พิมพ์ “โปรเดือนนี้” / เมนู 🎁 + vinfinityclinic.com/gifts | assets/img/gift-calendar.jpg + clinic-lounge.jpg |
 | Wed 30 Dec | FB + IG carousel | Year-end evergreen: "plan your 2027 face by timeline" — HA vs Sculptra vs Ellansé: when you see it, how many sessions, can it be dissolved (from /articles/sculptra-ellanse-vs-ha-filler/; no price, no promo) — DRAFT READY (Draft 31) | "อยากสวยทันงานปีหน้า ต้องเริ่มเมื่อไหร่" | /articles/sculptra-ellanse-vs-ha-filler + LINE ส่งรูป | articles/sculptra-ellanse-ha-filler-timeline.jpg + treatment.jpg |
+| Fri 1 Jan 2027 | FB + IG carousel | New Year evergreen: natural-looking filler — 5 principles (from /articles/natural-looking-filler/, live since 29 Nov); gift calendar over, claimed boxes usable to 31 Jan 2027; no price, no promo, no opening-hours claim (holiday hours not verified) — DRAFT READY (Draft 32) | "ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก" | /articles/natural-looking-filler + LINE ส่งรูป | articles/natural-looking-filler-principles.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -612,7 +614,7 @@ Graphic brief: 1080×1350. Real photo assets/img/treatment.jpg, dark navy gradie
 TH caption:
 หน้าเรามี 5 ชั้น ทำไมหมอวางแผนทีละชั้น? 🏛️
 จากผิวลงไปถึงกระดูก ใบหน้าเรียงเป็นชั้น: ผิวหนัง · ไขมันชั้นตื้น · SMAS (พังผืดกับกล้ามเนื้อ) · ไขมันชั้นลึกกับเอ็นยึด · กระดูก
-เมื่ออายุมากขึ้น ทุกชั้นเปลี่ยนไปพร้อมกัน กระดูกบางลง ไขมันชั้นลึกยุบ เอ็นยึดหย่อน ผิวด้านบนจึงตกตาม
+เมื่ออายุมากขึ้น ทุกชั้นเปลี่ยนไปพร้อมกัน กระดูกบางลง ไขมันชั้นลึกยุบ ผิวด้านบนจึงตกตาม
 
 • ไขมันชั้นลึกทำหน้าที่ค้ำโครง ไขมันชั้นตื้นขยับตามสีหน้า
 • เจลแต่ละชนิดแข็งและยืดหยุ่นต่างกัน เจลที่แข็งเหมาะกับชั้นลึก ถ้าวางในชั้นตื้น หน้าอาจดูเต็มเกินไปเวลายิ้ม
@@ -1093,3 +1095,39 @@ Hashtags: #ฟิลเลอร์ #Sculptra #Ellanse #กระตุ้นค
 Alt text: แผนภาพเทียบเวลาที่เห็นผลของฟิลเลอร์ HA, Sculptra และ Ellansé บนพื้นน้ำเงินกรมท่า / Diagram comparing when results show for HA filler, Sculptra and Ellansé, on a navy background.
 Graphic brief: 1080×1350, 5 slides. Slide 1 real photo assets/img/treatment.jpg with dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slides 2–4: article graphic assets/img/articles/sculptra-ellanse-ha-filler-timeline.jpg cropped to the matching column, navy gradient band for 3 short lines each in #D5DDEE. Slide 5: assets/img/reception.jpg + gradient + CTA. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no price, no promo, no before/after, no "ทันที" result claim, no Galderma branding.
 
+### 2026-11-29
+- Sunday: Marketing light + live-site check. Production dpl_G6GHT39EDarqBEHW49WckByHsYW6 (commit 40cb0c4, natural-looking filler article) READY: TH home 200 (title, canonical, 3 JSON-LD, gift bar, footer); new /articles/natural-looking-filler/ 200 with title, canonical, hreflang TH/EN, 5 JSON-LD blocks incl. FAQPage + Article. (vinfinityclinic.com itself is blocked by this run's proxy, checked via the deployment URL.)
+- promos.ts / gifts.ts unchanged since df1d42a: EM Lift Early Bird ends Mon 30 Nov 23:59; gift calendar to 31 Dec; no other December promo. From Tue 1 Dec never quote 4,500 / 18,000 as Early Bird.
+- Today's slot Sun 29 Nov = Draft 16 (Vitaran cool season). Next slot Wed 2 Dec = Draft 17 (5 layers carousel) — re-checked; removed "เอ็นยึดหย่อน" from its TH caption because the site's own ligament articles say ligaments stiffen rather than loosen. Full TH caption in today's report.
+- Found: /articles/layered-injection-anatomy/ still says ligaments loosen with age — contradicts /articles/facial-ligaments-aging/ and /articles/ligament-lift-injection/. Patient-facing wording → backlog 2d for a branch, not changed on main.
+- Done: Draft 32 for Fri 1 Jan 2027 (natural-looking filler carousel) below — facts only from /articles/natural-looking-filler/. Calendar now runs to 1 Jan 2027.
+- No market watch (Mondays only). No LINE broadcast planned for tomorrow per this file (EM Lift LINE last call was set for Sun 29 Nov in the 24 Nov log — the doctor/team runs it).
+
+#### Draft 32 — Fri 1 Jan 2027 · FB + IG carousel (5 slides, 1080×1350) · Natural-looking filler, 5 principles
+TH caption:
+ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก ✨
+“งานละมุน” คือหน้าที่คนรอบตัวบอกว่าดูสดชื่นขึ้น แต่ดูไม่ออกว่าไปทำอะไรมา ไม่ได้มาจากการฉีดน้อยอย่างเดียว แต่มาจากการเลือกจุด เลือกชั้น และรู้ว่าควรหยุดตรงไหน
+
+หน้าที่ดูเหมือนทำมา มักเกิดจาก เติมเกิน วางผิดชั้น เลือกเนื้อเจลไม่เข้ากับจุด หรือเติมซ้ำโดยไม่ประเมินเจลเดิมที่ยังอยู่
+
+หลัก 5 ข้อของงานละมุน
+1️⃣ อ่านใบหน้าทีละชั้นก่อนฉีด
+2️⃣ เริ่มจากโครงที่รองรับ เช่น ขมับ แก้มส่วนบน คาง แล้วค่อยเก็บรายละเอียด
+3️⃣ เติมให้สมดุลทั้งชั้นตื้นและชั้นลึกของกลางหน้า
+4️⃣ ใช้เท่าที่จำเป็น ดูหน้าทั้งตอนนิ่ง ตอนยิ้ม และตอนพูด
+5️⃣ นัดดูผลราว 2 สัปดาห์ ก่อนตัดสินใจเติมเพิ่ม
+
+สำหรับบางคน คำตอบคือ “ยังไม่ต้องเติม” หรือควรสลายของเดิมบางส่วนก่อน หมอจะบอกตรง ๆ
+🎁 ใครเปิดกล่องของขวัญปีใหม่ไว้แล้ว ใช้สิทธิ์ได้ถึง 31 ม.ค. 2570 ตามเงื่อนไขของแต่ละกล่อง
+📖 อ่านพร้อมเอกสารอ้างอิง: vinfinityclinic.com/articles/natural-looking-filler/
+💬 ทัก LINE @vinfinityclinic ส่งรูปหน้าตรง เอียง 45° และด้านข้าง ให้ นพ.เดโชวัต พรมดา (ว.48943) ประเมินเบื้องต้น · 📞 082-462-2963
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+New year, fresher face — without anyone telling what you had done. "Natural-looking" filler isn't just about using less: it comes from choosing the right point, the right layer, and knowing when to stop. Overdone results usually come from overfilling, the wrong layer, a gel that doesn't suit the area, or topping up without checking the filler that is still there. Our 5 principles: read the face layer by layer · support the structure first (temple, upper cheek, chin) · balance superficial and deep midface · use only what's needed, checking at rest, smiling and talking · review at about 2 weeks before adding more. Sometimes the answer is "not yet". Already claimed a gift-calendar box? Use it by 31 Jan 2027 under its conditions. Read more: vinfinityclinic.com/en/articles/natural-looking-filler/ · Dr. Dechowat Promda (license 48943). Consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Results vary from person to person.
+
+Hashtags: #ฟิลเลอร์งานละมุน #TheFillerArchitect #VinfinityClinic #ฟิลเลอร์อุดร #คลินิกอุดร #อุดรธานี #NaturalLookingFiller #UdonThani
+Slides: 1 "ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก" (cover, article figure) · 2 "ทำไมบางคนดูเหมือนทำมา" (4 causes) · 3 principles 1–2 · 4 principles 3–5 · 5 "บางคนยังไม่ต้องเติม" + CTA LINE ส่งรูป.
+Alt text: ภาพเปรียบเทียบฟิลเลอร์ที่ดูเหมือนทำมา กับฟิลเลอร์งานละมุน ต่างกันที่จุดที่เติม ชั้นที่วาง ปริมาณ และการนัดดูผล / Comparison of overdone vs natural-looking filler: where it goes, which layer, how much, and a review visit.
+Graphic brief: 1080×1350, 5 slides. Image assets/img/articles/natural-looking-filler-principles.jpg on slide 1 (faded on 2–5) with a small "ภาพประกอบ / Illustration" label. Optional: a real clinic photo (clinic-lounge.jpg) behind slide 5. Dark navy gradient (#0B142E → #1A326B), silver #EEF2F8 headlines. No patient faces, no before/after, no product brand, no price, no fireworks clip-art. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band.
+Checks: no banned words (no ทันที / ถาวร / ไม่เจ็บ / เชี่ยวชาญ / ที่สุด); EN article URL exists in sitemap (hreflang en on the TH page); New Year opening hours not stated (not verified).
