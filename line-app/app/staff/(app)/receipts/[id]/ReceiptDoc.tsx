@@ -15,7 +15,9 @@ export type ReceiptData = {
   time: string;
   clientName: string;
   clientPhone?: string | null;
-  clientId: number;
+  clientId?: number | null;
+  discount?: { label: string; amount: number } | null;
+  gifts?: string[];
   lines: { title: string; detail?: string | null; amount?: number | null }[];
   amount: number;
   method: string;
@@ -48,7 +50,7 @@ export function ReceiptDoc({ r }: { r: ReceiptData }) {
         <div>
           <div className="rc-label">ได้รับเงินจาก <i>· Received from</i></div>
           <div className="rc-name">{r.clientName}</div>
-          <small>รหัสลูกค้า {String(r.clientId).padStart(5, "0")}{r.clientPhone ? ` · โทร ${r.clientPhone}` : ""}</small>
+          <small>{[r.clientId ? `รหัสลูกค้า ${String(r.clientId).padStart(5, "0")}` : "", r.clientPhone ? `โทร ${r.clientPhone}` : ""].filter(Boolean).join(" · ")}</small>
         </div>
         <div>
           <div className="rc-label">ออกโดย <i>· Issued by</i></div>
@@ -67,7 +69,20 @@ export function ReceiptDoc({ r }: { r: ReceiptData }) {
               <td className="num">{l.amount != null ? fmt(l.amount) : ""}</td>
             </tr>
           ))}
+          {r.gifts?.map((g, i) => (
+            <tr key={`g${i}`} className="rc-gift">
+              <td className="muted">{r.lines.length + i + 1}</td>
+              <td>{g}<small>ของแถม</small></td>
+              <td className="num">ฟรี</td>
+            </tr>
+          ))}
         </tbody>
+        {r.discount ? (
+          <tfoot>
+            <tr><td /><td className="rc-sub">รวมราคาโปรแกรม</td><td className="num">{fmt(r.amount + r.discount.amount)}</td></tr>
+            <tr><td /><td className="rc-sub">{r.discount.label}</td><td className="num rc-disc">−{fmt(r.discount.amount)}</td></tr>
+          </tfoot>
+        ) : null}
       </table>
 
       <section className="rc-total">
