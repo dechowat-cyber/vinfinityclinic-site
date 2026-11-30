@@ -1,7 +1,7 @@
 import { q, one } from "./db";
 import { logTouch } from "./crm";
 import { image, broadcastText } from "./messages";
-import { absImages, SCULPTRA_MAINT_MSG } from "./campaignMedia";
+import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG } from "./campaignMedia";
 import { bookUrl } from "./link";
 import { thaiDate, thaiTime } from "./time";
 import { notifyStaff } from "./notify";
@@ -252,6 +252,29 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "Sculptra Maintenance, 30 November 2026 only, ONLY for clients who previously had Sculptra with Dr. Bas: 15,990 THB per vial, plus 1 free 'Glow Recovery Treatment' (facial treatment) and 1 free Red Light session. Must be paid in full by 23:59 on 30 November 2026. Do not offer it to anyone else. The doctor assesses before injecting; results vary.",
   categories: ["กระตุ้นคอลลาเจน"],
   interest: "sculptra|สกัลป์|สคัลป์|plla",
+}, {
+  key: "stylage-lips-2612",
+  label: "Stylage Special Lips 9,990 · เปิดตัว · 10 สิทธิ์ (ถึง 15 ธ.ค. 69)",
+  from: "2026-11-30T00:00:00+07:00",
+  until: "2026-12-15T23:59:59+07:00",
+  trigger: /stylage|สไตลาจ|สไตเลจ|special\s*lips|ฟิลเลอร์ปาก|ปากอิ่ม|ปากบาง|เติมปาก|lip\s*filler|filler\s*lip/i,
+  image: "/campaign/stylage-lips-2612/1-1x1.jpg",
+  preview: "/campaign/stylage-lips-2612/1-1x1-p.jpg",
+  limit: 10, holdHours: 48,
+  card: {
+    hero: "/campaign/stylage-lips-2612/1-1x1.jpg",
+    title: "STYLAGE Special Lips",
+    price: "9,990 บาท / 1 cc",
+    was: "ปกติ 18,990 บาท",
+    lines: ["เปิดตัวในไทย · 1 ใน 3 คลินิกแรก · 10 สิทธิ์ ถึง 15 ธ.ค.", "โควตาหมอบาสคัดเคสเพื่อนำเสนอในเวทีวิชาการนานาชาติ · ยินยอมให้บันทึกภาพก่อน–หลัง", "กดรับสิทธิ์ แล้วเลือกวันนัดภายใน 48 ชม. · แพทย์ประเมินก่อนทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล"],
+    claimText: "ขอรับสิทธิ์ Stylage Special Lips 9,990 ค่ะ",
+    detailUrl: "https://vinfinityclinic.com/filler/lips/?utm_source=line&utm_medium=promo",
+  },
+  text: STYLAGE_LIPS_MSG,
+  ask: "ขอรับสิทธิ์ Stylage Special Lips 9,990 ค่ะ",
+  kb: "Launch of STYLAGE Special Lips (Vivacy, France) lip filler, 30 Nov–15 Dec 2026: 9,990 THB per 1 cc (regular 18,990 THB), only 10 places, a special quota because Dr. Bas is selecting cases to present at international academic meetings, so the client agrees to before/after photos for academic use. Vinfinity is one of the first 3 clinics in Thailand to offer it. Claim with 'กดรับสิทธิ์' in LINE and book within 48 hours. The doctor assesses first; results vary; not combined with other promotions.",
+  categories: ["ฟิลเลอร์"],
+  interest: "ปาก|lip|stylage|สไตลาจ|ฟิลเลอร์|filler",
 }];
 
 export const activePromos = (now = new Date()) =>
