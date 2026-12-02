@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Sun 3 Jan 2027 are DRAFT READY (Draft 33 = thinning-hair evidence carousel). Next run: add Wed 6 Jan / Fri 8 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
+2. All slots to Wed 6 Jan 2027 are DRAFT READY (Draft 35 = tear-trough self-check reel). Next run: add Fri 8 Jan / Sun 10 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -22,7 +22,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = tear-trough types or skincare-after-injection (ligaments Draft 11, layers Draft 18, PN Draft 29 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = skincare-after-injection or filler-long-term (ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
@@ -64,6 +64,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Wed 30 Dec | FB + IG carousel | Year-end evergreen: "plan your 2027 face by timeline" — HA vs Sculptra vs Ellansé: when you see it, how many sessions, can it be dissolved (from /articles/sculptra-ellanse-vs-ha-filler/; no price, no promo) — DRAFT READY (Draft 31) | "อยากสวยทันงานปีหน้า ต้องเริ่มเมื่อไหร่" | /articles/sculptra-ellanse-vs-ha-filler + LINE ส่งรูป | articles/sculptra-ellanse-ha-filler-timeline.jpg + treatment.jpg |
 | Fri 1 Jan 2027 | FB + IG carousel | New Year evergreen: natural-looking filler — 5 principles (from /articles/natural-looking-filler/, live since 29 Nov); gift calendar over, claimed boxes usable to 31 Jan 2027; no price, no promo, no opening-hours claim (holiday hours not verified) — DRAFT READY (Draft 32) | "ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก" | /articles/natural-looking-filler + LINE ส่งรูป | articles/natural-looking-filler-principles.jpg |
 | Sun 3 Jan 2027 | FB + IG carousel | New-year evergreen, new service: thinning hair — what the research shows (from /articles/hair-loss-treatment-evidence/ + /hair/, live since 29 Nov); no drug brand/generic names in the post (prescription medicines may not be advertised to the public), no price, no promo — DRAFT READY (Draft 33) | "ผมบาง รักษาอะไรได้ผลจริง" | /articles/hair-loss-treatment-evidence + LINE ส่งรูปหนังศีรษะ | articles/hair-follicle-miniaturisation-timeline.jpg + hair-loss-treatment-evidence-map.jpg |
+| Wed 6 Jan 2027 | TikTok / Reels + FB (20–25 s) | Tear-trough: "ดึงผิวใต้ตา 3 วินาที" self-check — 5 look-alike types, which ones filler helps (backlog 6, from /articles/tear-trough-filler-candidates/); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned in the reel); no price, no promo, no PRE/POST in the reel — DRAFT READY (Draft 35) | "ใต้ตาคล้ำ ลองดึงผิวเบา ๆ ดูก่อน" | /articles/tear-trough-filler-candidates/ + LINE ส่งรูป | doctor talking-head (team films) + articles/tear-trough-types-filler-candidate.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1199,3 +1200,39 @@ Hashtags: #ฟิลเลอร์ปาก #ฟิลเลอร์ปาก�
 Alt text: ห้องทรีตเมนต์ของ Vinfinity Clinic พร้อมข้อความเปิดตัว STYLAGE Special Lips 9,990 บาทต่อ cc 10 สิทธิ์ ถึง 15 ธ.ค. / Vinfinity Clinic treatment room with launch text: STYLAGE Special Lips, 9,990 THB per cc, 10 places until 15 Dec.
 Graphic brief: Feed 1080×1350 — real photo assets/img/vivacy-paris.jpg (doctor with Vivacy, if the doctor is happy to use it) or treatment.jpg; dark navy gradient (#0B142E → #1A326B) from the bottom 55%; silver #EEF2F8 headline "STYLAGE Special Lips · ใหม่ที่ Vinfinity", sub "9,990.- / 1 cc · 10 สิทธิ์ · ถึง 15 ธ.ค." Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band. No "ปกติ 18,990" strike-through, no "1 ใน 3 คลินิกแรก", no lip PRE/POST (no consented lip case on the site). Story 9:16: reuse line-app/public/campaign/stylage-lips-2612/1-1x1.jpg on a navy background — but that card image may show the regular price; check it before posting.
 Checks: the Thai FDA (อย.) registration line for this specific product is NOT verified — doctor to confirm or delete that line before posting; no banned words; no result, duration or "pain" claims beyond the /filler/lips/ page; filler brand names are allowed (only toxin brands are banned); Vivacy is a current KOL role. Not for paid ads.
+
+### 2026-12-02
+- Wednesday: Marketing light + AEO deep. promos.ts / gifts.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec). Today's box per gifts.ts = Red Light programme (2 Dec) — Draft 28 usable as today's Story.
+- Today's slot Wed 2 Dec = Draft 17 (5 layers carousel) — re-checked: no banned words, no price; full TH caption in today's report. Next slot Thu 3 Dec = Draft 34 (Stylage) — still needs the doctor's OK on 3 points (backlog 1b); do not post without it.
+- Done: Draft 35 for Wed 6 Jan 2027 (tear-trough self-check reel) below — facts only from /articles/tear-trough-filler-candidates/ (5 types incl. vascular/thin skin, which Draft 3 left out). Calendar now runs to 6 Jan 2027.
+- No market watch (Mondays only).
+
+#### Draft 35 — Wed 6 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ดึงผิวใต้ตา 3 วินาที"
+Script (doctor talking-head, on-screen text in silver):
+0–3 s: "ใต้ตาคล้ำ ไม่ได้แปลว่าต้องเติมฟิลเลอร์ ลองดึงผิวใต้ตาเบา ๆ ดูก่อน"
+3–9 s: "สีจางลง → มักเป็นเงาจากร่อง · ยังเป็นสีน้ำตาล → เม็ดสี · สีม่วงชัดขึ้น → ผิวบาง เห็นเส้นเลือด"
+9–14 s: "มองขึ้นด้านบนแล้วนูนชัดขึ้น → อาจเป็นถุงไขมัน · บวมตอนเช้า ยุบตอนเย็น → บวมน้ำ" (graphic tear-trough-types-filler-candidate.jpg)
+14–20 s: "ฟิลเลอร์ช่วยได้ดีกับร่อง ช่วยจำกัดกับถุงไขมัน แทบไม่ช่วยเม็ดสี และมักทำให้บวมน้ำแย่ลง"
+20–25 s: "นี่แค่สังเกตเบื้องต้น ไม่ใช่การวินิจฉัย ส่งรูปให้หมอดูทาง LINE @vinfinityclinic"
+TH caption:
+ใต้ตาคล้ำ ลองดึงผิวเบา ๆ ดูก่อน 👀
+“ใต้ตาคล้ำ” ที่ดูคล้ายกัน ทางการแพทย์แยกได้ 5 แบบ และแต่ละแบบแก้คนละทาง
+
+✔️ ร่อง / เงาจากโครงสร้าง — ดึงผิวแล้วสีจางลง → ฟิลเลอร์ช่วยได้ดี
+➖ ถุงไขมันใต้ตา — มองขึ้นด้านบนแล้วนูนชัดขึ้น → ฟิลเลอร์ช่วยได้จำกัด
+➖ คล้ำจากเม็ดสี — ดึงผิวแล้วยังเป็นสีน้ำตาล → ฟิลเลอร์แทบไม่ช่วย ดูแลด้วยครีม เลเซอร์ และการดูแลผิว
+➖ ผิวบาง เห็นเส้นเลือด — ดึงแล้วสีม่วงชัดขึ้น → ช่วยได้บางส่วน ต้องประเมินความหนาผิวก่อน
+⚠️ บวมน้ำ — บวมมากตอนเช้า ยุบตอนเย็น → ฟิลเลอร์มักทำให้แย่ลง ต้องหาสาเหตุของการบวมก่อน
+
+หลายคนมีมากกว่าหนึ่งแบบในคนเดียวกัน วิธีนี้ใช้แยกคร่าว ๆ เท่านั้น ไม่ใช่การวินิจฉัย แพทย์ต้องดูจริงอีกครั้ง
+📖 อ่านฉบับเต็มพร้อมเอกสารอ้างอิง: vinfinityclinic.com/articles/tear-trough-filler-candidates/
+💬 ส่งรูปหน้าตรงในแสงธรรมชาติทาง LINE @vinfinityclinic ให้ นพ.เดโชวัต พรมดา (ว.48943) ดูเบื้องต้น · 📞 082-462-2963 · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Dark circles? Try a gentle 3-second pull before you think about filler. Look-alike under-eyes come in 5 types: a hollow/shadow (colour fades when you pull the skin) — filler can help; fat bags (bulge more when you look up) — filler helps only a little; brown pigment (colour stays) — filler barely helps, skincare or laser instead; thin skin with visible vessels (purple gets stronger) — partly, after checking skin thickness; fluid puffiness (worse in the morning) — filler often makes it worse. Many people have more than one type, and this is only a rough self-check, not a diagnosis. Full article: vinfinityclinic.com/en/articles/tear-trough-filler-candidates/ · Dr. Dechowat Promda (license 48943) · consultations in English · LINE @vinfinityclinic · Messenger m.me/Vinfinity.Clinic · closed Tuesdays. Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ใต้ตาคล้ำ #ใต้ตาโหล #ฟิลเลอร์ใต้ตา #VinfinityClinic #คลินิกอุดร #อุดรธานี #TearTrough #DarkCircles #UdonThani
+Alt text: คุณหมอสาธิตการดึงผิวใต้ตาเบา ๆ เพื่อแยกใต้ตาคล้ำ 5 แบบ พร้อมแผนภาพประกอบ / The doctor shows a gentle under-eye skin pull to tell apart 5 look-alike types of dark circles, with a diagram.
+Graphic brief: 9:16 1080×1920. Real footage of the doctor in the treatment room (cover frame assets/img/treatment.jpg if no video), dark navy gradient (#0B142E → #1A326B) on the lower third for silver #EEF2F8 text; insert assets/img/articles/tear-trough-types-filler-candidate.jpg at 9–14 s with a small "ภาพประกอบ / Illustration" label. Small text footer credit throughout: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no PRE/POST in the reel (Draft 3 carousel already used consented cases; reels get reshared more widely), no price, no promo, no product brands.
+Checks: no banned words (no ดีที่สุด/หายขาด/เห็นผลทันที/ไม่เจ็บ/เชี่ยวชาญ); every claim is in the article's table; "not a diagnosis" line kept; EN article exists.
