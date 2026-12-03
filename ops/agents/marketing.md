@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Wed 6 Jan 2027 are DRAFT READY (Draft 35 = tear-trough self-check reel). Next run: add Fri 8 Jan / Sun 10 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
+2. All slots to Fri 8 Jan 2027 are DRAFT READY (Draft 36 = skincare-after-injection reel). Next run: add Sun 10 Jan / Wed 13 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -22,7 +22,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = skincare-after-injection or filler-long-term (ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = filler-long-term or dissolve-filler (ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
@@ -65,6 +65,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Fri 1 Jan 2027 | FB + IG carousel | New Year evergreen: natural-looking filler — 5 principles (from /articles/natural-looking-filler/, live since 29 Nov); gift calendar over, claimed boxes usable to 31 Jan 2027; no price, no promo, no opening-hours claim (holiday hours not verified) — DRAFT READY (Draft 32) | "ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก" | /articles/natural-looking-filler + LINE ส่งรูป | articles/natural-looking-filler-principles.jpg |
 | Sun 3 Jan 2027 | FB + IG carousel | New-year evergreen, new service: thinning hair — what the research shows (from /articles/hair-loss-treatment-evidence/ + /hair/, live since 29 Nov); no drug brand/generic names in the post (prescription medicines may not be advertised to the public), no price, no promo — DRAFT READY (Draft 33) | "ผมบาง รักษาอะไรได้ผลจริง" | /articles/hair-loss-treatment-evidence + LINE ส่งรูปหนังศีรษะ | articles/hair-follicle-miniaturisation-timeline.jpg + hair-loss-treatment-evidence-map.jpg |
 | Wed 6 Jan 2027 | TikTok / Reels + FB (20–25 s) | Tear-trough: "ดึงผิวใต้ตา 3 วินาที" self-check — 5 look-alike types, which ones filler helps (backlog 6, from /articles/tear-trough-filler-candidates/); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned in the reel); no price, no promo, no PRE/POST in the reel — DRAFT READY (Draft 35) | "ใต้ตาคล้ำ ลองดึงผิวเบา ๆ ดูก่อน" | /articles/tear-trough-filler-candidates/ + LINE ส่งรูป | doctor talking-head (team films) + articles/tear-trough-types-filler-candidate.jpg |
+| Fri 8 Jan 2027 | TikTok / Reels + FB (20–25 s) | New-year skincare reset: "ฉีดฟิลเลอร์/สกินบูสเตอร์ แล้วกลับไปทาเรตินอลได้เมื่อไหร่" — what to keep, what to pause, when to call the clinic (backlog 6, from /articles/skincare-routine-filler-botox/); no toxin mention, no price, no promo, no PRE/POST — DRAFT READY (Draft 36) | "ฉีดหน้าแล้ว เรตินอลต้องงดนานแค่ไหน" | /articles/skincare-routine-filler-botox/ + LINE ส่งรายชื่อสกินแคร์ | doctor talking-head (team films) + articles/skincare-before-after-injection.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1236,3 +1237,38 @@ Hashtags: #ใต้ตาคล้ำ #ใต้ตาโหล #ฟิลเ�
 Alt text: คุณหมอสาธิตการดึงผิวใต้ตาเบา ๆ เพื่อแยกใต้ตาคล้ำ 5 แบบ พร้อมแผนภาพประกอบ / The doctor shows a gentle under-eye skin pull to tell apart 5 look-alike types of dark circles, with a diagram.
 Graphic brief: 9:16 1080×1920. Real footage of the doctor in the treatment room (cover frame assets/img/treatment.jpg if no video), dark navy gradient (#0B142E → #1A326B) on the lower third for silver #EEF2F8 text; insert assets/img/articles/tear-trough-types-filler-candidate.jpg at 9–14 s with a small "ภาพประกอบ / Illustration" label. Small text footer credit throughout: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no PRE/POST in the reel (Draft 3 carousel already used consented cases; reels get reshared more widely), no price, no promo, no product brands.
 Checks: no banned words (no ดีที่สุด/หายขาด/เห็นผลทันที/ไม่เจ็บ/เชี่ยวชาญ); every claim is in the article's table; "not a diagnosis" line kept; EN article exists.
+
+### 2026-12-03
+- Thursday: Marketing light + live-site check (no deep area). promos.ts / gifts.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec). Today's box per gifts.ts = off1000 (1,000 ฿ off a bill of 8,000+) — Draft 28 usable as today's Story.
+- Today's slot Thu 3 Dec = Draft 34 (Stylage Special Lips) — still waiting for the doctor's OK on backlog 1b (FDA line, regular-price mismatch, "first 3 clinics"); do not post without it. Next ready slot without open questions: Fri 4 Dec = Draft 18 (gel firmness vs layer reel) — full TH caption in today's report.
+- Done: Draft 36 for Fri 8 Jan 2027 (skincare-after-injection reel) below — facts only from /articles/skincare-routine-filler-botox/ (2025 ASJ Open Forum consensus; 2026 J Cosmet Dermatol consensus). Toxin left out on purpose (no toxin names in copy). Calendar now runs to 8 Jan 2027.
+- Live: production dpl_2yp9ankHFNTnpNPmKVTBxTDhZDh4 (commit 34b0985) READY; / 200 (title OK, gift bar present), /en/ 200 (title OK), /gifts 307 → LINE app gifts page (expected). Fetched via Vercel; direct curl is blocked by the proxy.
+- No market watch (Mondays only).
+
+#### Draft 36 — Fri 8 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ฉีดหน้าแล้ว เรตินอลต้องงดนานแค่ไหน"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "ฉีดฟิลเลอร์หรือสกินบูสเตอร์แล้ว เรตินอลต้องงดนานแค่ไหน?"
+3–10 s: "การฉีดไม่ได้ลอกผิวทั้งหน้าแบบเลเซอร์ สกินแคร์ส่วนใหญ่จึงกลับมาใช้ได้เร็ว วันฉีดงดแค่ตัวที่ระคายเคือง เช่น เรตินอล AHA BHA"
+10–17 s: "หลังฉีด งดแต่งหน้าหลายชั่วโมง ใช้มอยส์เจอไรเซอร์กับกันแดดได้ แล้วกลับมาใช้ตัวแรงเมื่อผิวไม่แดง ไม่แสบ สกินบูสเตอร์มีรอยเข็มหลายจุด อาจต้องรอนานกว่า"
+17–25 s: "ถ้าปวดมากขึ้น ผิวซีดหรือลายม่วงคล้ำ หรือตามัว ติดต่อคลินิกทันที · ก่อนนัด ส่งรายชื่อสกินแคร์ ยา และอาหารเสริมมาทางไลน์ได้เลย"
+TH caption:
+ปีใหม่ อยากรีเซ็ตสกินแคร์ แต่เพิ่งฉีดหน้ามา ต้องงดอะไรบ้าง? 🧴
+• วันฉีด: งดตัวที่ระคายเคือง เช่น เรตินอล AHA BHA เบนโซอิลเปอร์ออกไซด์ และมาหน้าสด
+• หลังฉีด: งดแต่งหน้าอย่างน้อยหลายชั่วโมง คลีนเซอร์อ่อนโยน มอยส์เจอไรเซอร์ กันแดด ใช้ต่อได้
+• กลับมาใช้เรตินอลและกรดผลัดผิว เมื่อผิวไม่แดง ไม่แสบ (สกินบูสเตอร์มีรอยเข็มหลายจุด มักต้องรอนานกว่า)
+• อาหารเสริมบางตัวทำให้ช้ำง่าย แต่ยาที่แพทย์สั่ง ห้ามหยุดเอง แจ้งแพทย์ผู้ฉีดก่อน
+• สกินแคร์ทั่วไปไม่ได้ทำให้ฟิลเลอร์สลายเร็วขึ้น เพราะฟิลเลอร์อยู่ลึกกว่าที่ครีมซึมถึง
+
+ถ้าปวดมากขึ้นเรื่อย ๆ ผิวบริเวณที่ฉีดซีดหรือเป็นลายม่วงคล้ำ หรือตามัว ให้ติดต่อคลินิกทันที
+อ่านตารางงด-ใช้ต่อฉบับเต็ม 👉 vinfinityclinic.com/articles/skincare-routine-filler-botox/
+ก่อนนัด ส่งรายชื่อสกินแคร์ ยา และอาหารเสริมที่ใช้อยู่ ทางไลน์ @vinfinityclinic แพทย์จะบอกว่าตัวไหนต้องปรับ
+นพ.เดโชวัต พรมดา (ว.48943) · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล
+
+EN caption:
+New year, new skincare routine, but you just had filler or a skin booster? On the day, pause irritating actives (retinoids, AHA/BHA, benzoyl peroxide) and come bare-faced. Afterwards, skip make-up for at least several hours; gentle cleanser, moisturiser and sunscreen are fine. Go back to retinoids and acids once the skin is no longer red or stinging (skin boosters leave many needle points, so this often takes longer). Some supplements make bruising easier, but never stop a medicine your doctor prescribed; tell the injecting doctor instead. Ordinary skincare does not make filler break down faster; filler sits deeper than creams reach. Call the clinic straight away for increasing pain, pale or purple-mottled skin, or blurred vision. Full table: vinfinityclinic.com/en/ · Consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Results vary from person to person.
+
+Hashtags: #สกินแคร์หลังฉีด #ฟิลเลอร์ #สกินบูสเตอร์ #เรตินอล #VinfinityClinic #คลินิกอุดร #อุดรธานี #SkincareAfterFiller #UdonThani
+Alt text: แพทย์อธิบายการใช้สกินแคร์ก่อนและหลังฉีดฟิลเลอร์หรือสกินบูสเตอร์ พร้อมตารางงด-ใช้ต่อ / Doctor explaining which skincare to pause and keep before and after filler or skin-booster injections, with a summary table.
+Graphic brief: 9:16 video, cover frame = real photo of the doctor (team films) over articles/skincare-before-after-injection.jpg; dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ฉีดหน้าแล้ว เรตินอลงดนานแค่ไหน?" Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no PRE/POST.
+Checks: no banned words; no toxin brand or toxin advice (article's toxin section left out); timings kept as the article states them ("หลายชั่วโมง", "เมื่อผิวไม่แดง ไม่แสบ") — no invented day counts; the EN article URL for this topic is not verified, so EN caption points to /en/. Not for paid ads.
+
