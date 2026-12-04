@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Fri 8 Jan 2027 are DRAFT READY (Draft 36 = skincare-after-injection reel). Next run: add Sun 10 Jan / Wed 13 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
+2. All slots to Sun 10 Jan 2027 are DRAFT READY (Draft 37 = after-dissolve re-fill timing reel). Next run: add Wed 13 Jan / Fri 15 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Every article on the site has now been used at least once — next ideas: Lao variant (backlog 7) or an EN-first foreign-patient post for the Expo (runs to 14 Mar 2027).
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -22,7 +22,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = filler-long-term or dissolve-filler (ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = filler-long-term or choosing-clinic (ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
@@ -66,6 +66,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Sun 3 Jan 2027 | FB + IG carousel | New-year evergreen, new service: thinning hair — what the research shows (from /articles/hair-loss-treatment-evidence/ + /hair/, live since 29 Nov); no drug brand/generic names in the post (prescription medicines may not be advertised to the public), no price, no promo — DRAFT READY (Draft 33) | "ผมบาง รักษาอะไรได้ผลจริง" | /articles/hair-loss-treatment-evidence + LINE ส่งรูปหนังศีรษะ | articles/hair-follicle-miniaturisation-timeline.jpg + hair-loss-treatment-evidence-map.jpg |
 | Wed 6 Jan 2027 | TikTok / Reels + FB (20–25 s) | Tear-trough: "ดึงผิวใต้ตา 3 วินาที" self-check — 5 look-alike types, which ones filler helps (backlog 6, from /articles/tear-trough-filler-candidates/); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned in the reel); no price, no promo, no PRE/POST in the reel — DRAFT READY (Draft 35) | "ใต้ตาคล้ำ ลองดึงผิวเบา ๆ ดูก่อน" | /articles/tear-trough-filler-candidates/ + LINE ส่งรูป | doctor talking-head (team films) + articles/tear-trough-types-filler-candidate.jpg |
 | Fri 8 Jan 2027 | TikTok / Reels + FB (20–25 s) | New-year skincare reset: "ฉีดฟิลเลอร์/สกินบูสเตอร์ แล้วกลับไปทาเรตินอลได้เมื่อไหร่" — what to keep, what to pause, when to call the clinic (backlog 6, from /articles/skincare-routine-filler-botox/); no toxin mention, no price, no promo, no PRE/POST — DRAFT READY (Draft 36) | "ฉีดหน้าแล้ว เรตินอลต้องงดนานแค่ไหน" | /articles/skincare-routine-filler-botox/ + LINE ส่งรายชื่อสกินแคร์ | doctor talking-head (team films) + articles/skincare-before-after-injection.jpg |
+| Sun 10 Jan 2027 | TikTok / Reels + FB (20–25 s) | After dissolving filler: how long before re-filling? — assess from 48 h, effect can keep showing up to 14 days, the clinic re-assesses at ~2 weeks, some people need no top-up; firmly cross-linked gels can need more than one session (backlog 6, from /articles/dissolve-filler-native-tissue/; reel angle differs from the 16 Dec carousel Draft 25); gift calendar over; no price, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 37) | "สลายฟิลเลอร์แล้ว ต้องรอนานแค่ไหนถึงฉีดใหม่" | /articles/dissolve-filler-native-tissue/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/hyaluronidase-native-ha-recovery.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1272,3 +1273,35 @@ Alt text: แพทย์อธิบายการใช้สกินแค�
 Graphic brief: 9:16 video, cover frame = real photo of the doctor (team films) over articles/skincare-before-after-injection.jpg; dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ฉีดหน้าแล้ว เรตินอลงดนานแค่ไหน?" Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no PRE/POST.
 Checks: no banned words; no toxin brand or toxin advice (article's toxin section left out); timings kept as the article states them ("หลายชั่วโมง", "เมื่อผิวไม่แดง ไม่แสบ") — no invented day counts; the EN article URL for this topic is not verified, so EN caption points to /en/. Not for paid ads.
 
+
+### 2026-12-04
+- Friday: Marketing light + Branding deep. promos.ts / gifts.ts / referral.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec). Today's box per gifts.ts = drip — Draft 28 usable as today's Story (team names only today's box).
+- Today's slot Fri 4 Dec = Draft 18 (gel firmness vs layer reel; caption sent in yesterday's report). Next slot Sun 6 Dec = Draft 19 (5 questions before filler carousel) — re-checked: no banned words, no price, no brand; full TH caption in today's report. Draft 34 (Stylage, Thu 3 Dec) still waits for the doctor's OK on backlog 1b.
+- Done: Draft 37 for Sun 10 Jan 2027 (after-dissolve re-fill timing reel) below — facts only from /articles/dissolve-filler-native-tissue/ (ACE Group guideline: assess from 48 h, repeat ≥48 h apart, effect can keep showing up to 14 days; ASJ Open Forum 2025: firmer cross-linked gels dissolve more slowly). Article's "ผู้เชี่ยวชาญ" wording and the emergency "ทันที" line left out. Calendar now runs to 10 Jan 2027.
+- No market watch (Mondays only).
+
+#### Draft 37 — Sun 10 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "สลายฟิลเลอร์แล้ว ต้องรอนานแค่ไหนถึงฉีดใหม่"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "สลายฟิลเลอร์แล้ว ต้องรอนานแค่ไหนถึงฉีดใหม่?"
+3–10 s: "เอนไซม์ทำงานต่อเนื่องราว 1–2 วัน เริ่มดูผลได้หลัง 48 ชั่วโมง แต่ผลยังค่อย ๆ ชัดขึ้นได้ถึง 14 วัน"
+10–18 s: "ที่คลินิกจึงมักรอให้บวมยุบ แล้วประเมินใหม่ราว 2 สัปดาห์ บางคนพบว่าไม่ต้องเติมอีกเลย"
+18–25 s: "ฟิลเลอร์บางชนิดเชื่อมโมเลกุลแน่น สลายช้ากว่า อาจต้องทำมากกว่าหนึ่งครั้ง · ส่งรูปและประวัติการฉีดมาทางไลน์ได้เลย"
+TH caption:
+สลายฟิลเลอร์แล้ว ต้องรอนานแค่ไหนถึงฉีดใหม่? ⏳
+• เอนไซม์สลายฟิลเลอร์ทำงานต่อเนื่องราว 24–48 ชั่วโมง เริ่มประเมินผลได้หลัง 48 ชั่วโมง
+• แต่ผลยังค่อย ๆ ชัดขึ้นได้ถึง 14 วัน ถ้ารีบเติมเร็วเกินไป อาจเติมมากกว่าที่จำเป็น
+• ที่ Vinfinity เราจึงมักรอให้บวมยุบและเนื้อเยื่อเข้าที่ราว 2 สัปดาห์ แล้วประเมินใหม่ก่อนตัดสินใจ บางคนพบว่าไม่ต้องเติมอีกเลย
+• ฟิลเลอร์ที่เชื่อมโมเลกุลแน่นจะสลายช้ากว่า บางเคสต้องทำมากกว่าหนึ่งครั้ง การรู้ว่าเคยฉีดอะไรไว้ช่วยให้แพทย์วางแผนได้แม่นขึ้น
+• ไฮยาลูรอนิกที่ผิวสร้างเอง ร่างกายสร้างใหม่ตลอดเวลา จึงกลับมาเองได้ในเวลาไม่นาน
+
+อ่านฉบับเต็มพร้อมเอกสารอ้างอิง 👉 vinfinityclinic.com/articles/dissolve-filler-native-tissue/
+อยากเอาฟิลเลอร์ออก หรือเพิ่งสลายมาแล้วไม่แน่ใจว่าควรเติมไหม ส่งรูปหน้าตรง ด้านข้าง และประวัติการฉีดเท่าที่จำได้ ทางไลน์ @vinfinityclinic
+นพ.เดโชวัต พรมดา (ว.48943) · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Had filler dissolved — how long before you can re-fill? Hyaluronidase keeps working for about 24–48 hours, so results can be assessed from 48 hours, but they can keep showing for up to 14 days. Re-filling too early risks adding more than you need. At Vinfinity we usually let swelling settle and re-assess at about two weeks; some people find they don't need a top-up at all. Firmly cross-linked gels break down more slowly, so some cases need more than one session — knowing which product you had helps the doctor plan. The hyaluronic acid your skin makes itself is renewed all the time, so it comes back on its own. Full article (Thai, with references): vinfinityclinic.com/articles/dissolve-filler-native-tissue/ · Send front and side photos plus your injection history. Consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #สลายฟิลเลอร์ #แก้ฟิลเลอร์ #ฟิลเลอร์ #ฟิลเลอร์อุดร #VinfinityClinic #คลินิกอุดร #อุดรธานี #FillerDissolving #UdonThani
+Alt text: แพทย์อธิบายระยะเวลาที่ควรรอหลังสลายฟิลเลอร์ก่อนประเมินและเติมใหม่ / Doctor explaining how long to wait after dissolving filler before re-assessing or re-filling.
+Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/hyaluronidase-native-ha-recovery.jpg (label "ภาพประกอบ / Illustration" on the illustration); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "สลายแล้ว รอนานแค่ไหนถึงฉีดใหม่?"; timeline graphic 48 ชม. → 14 วัน → ~2 สัปดาห์ ประเมินใหม่ in silver #D5DDEE. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no product brand, no PRE/POST, no complication photos.
+Checks: no banned words (article's "ผู้เชี่ยวชาญ" not used; no "ทันที"); timings exactly as the article states; unit doses (60–300 units) left out on purpose (dosing is the doctor's call). Not for paid ads.
