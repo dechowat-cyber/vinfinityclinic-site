@@ -1,7 +1,7 @@
 import { q, one } from "./db";
 import { logTouch } from "./crm";
 import { image, broadcastText } from "./messages";
-import { absImages } from "./campaignMedia";
+import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG } from "./campaignMedia";
 import { bookUrl } from "./link";
 import { thaiDate, thaiTime } from "./time";
 import { notifyStaff } from "./notify";
@@ -27,6 +27,10 @@ export type Promo = {
   kb: string;
   /** who is worth a personal message: treatment categories and words in what they asked */
   categories: string[]; interest: string;
+  /** only for a target group (sent by campaign): never shown for "โปร", a bare "สนใจ", or to new friends */
+  private?: boolean;
+  /** pay-in-full offer: a claim locks the offer and asks for payment by this time instead of a booking seat */
+  payBy?: string;
 };
 
 const NAVY = "#1E3470", MUTED = "#5A6480";
@@ -225,6 +229,52 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "Sculptra promotion 1–15 November 2026: 15,990 THB per vial (regular 24,995 THB), only 10 places, at most 2 vials per person, not combined with other promotions or packages. To get a place, tap 'กดรับสิทธิ์' in the clinic's LINE (@vinfinityclinic) and book within 48 hours. The doctor assesses first; results build gradually and vary.",
   categories: ["กระตุ้นคอลลาเจน", "ยกกระชับ", "ฟิลเลอร์"],
   interest: "sculptra|สกัลป์|สคัลป์|คอลลาเจน|plla|หย่อน|ริ้วรอย|ผิวบาง|กระชับ|ยกกระชับ|ร่องแก้ม|แก้มตอบ|ขมับ|ฟิลเลอร์|filler|hifu|ไฮฟู|lift",
+}, {
+  key: "sculptra-maint-2611",
+  label: "Sculptra Maintenance 15,990 · ลูกค้าเก่า Sculptra · ชำระเต็มภายใน 30 พ.ย.",
+  from: "2026-11-30T00:00:00+07:00",
+  until: "2026-11-30T23:59:59+07:00",
+  private: true,
+  payBy: "2026-11-30T23:59:59+07:00",
+  trigger: /maint|เมนเท|เมนเทแนนซ์|รับสิทธิ์\s*sculptra/i,
+  image: "/campaign/sculptra-maint-2611/1-1x1.jpg",
+  preview: "/campaign/sculptra-maint-2611/1-1x1-p.jpg",
+  card: {
+    hero: "/campaign/sculptra-maint-2611/1-1x1.jpg",
+    title: "Sculptra Maintenance",
+    price: "15,990 บาท / ขวด",
+    lines: ["แถม Glow Recovery Treatment 1 ครั้ง + Red Light 1 ครั้ง", "ชำระเต็มจำนวนภายในวันนี้ (30 พ.ย.) เท่านั้น", "เฉพาะลูกค้าที่เคยทำ Sculptra กับหมอบาส · แพทย์ประเมินก่อนฉีดทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · ใช้ร่วมกับโปรอื่นไม่ได้"],
+    claimText: "ขอรับสิทธิ์ Sculptra Maintenance 15,990 ค่ะ",
+    detailUrl: "https://vinfinityclinic.com/sculptra/?utm_source=line&utm_medium=promo",
+  },
+  text: SCULPTRA_MAINT_MSG,
+  ask: "ขอรับสิทธิ์ Sculptra Maintenance 15,990 ค่ะ",
+  kb: "Sculptra Maintenance, 30 November 2026 only, ONLY for clients who previously had Sculptra with Dr. Bas: 15,990 THB per vial, plus 1 free 'Glow Recovery Treatment' (facial treatment) and 1 free Red Light session. Must be paid in full by 23:59 on 30 November 2026. Do not offer it to anyone else. The doctor assesses before injecting; results vary.",
+  categories: ["กระตุ้นคอลลาเจน"],
+  interest: "sculptra|สกัลป์|สคัลป์|plla",
+}, {
+  key: "stylage-lips-2612",
+  label: "Stylage Special Lips 9,990 · เปิดตัว · 10 สิทธิ์ (ถึง 15 ธ.ค. 69)",
+  from: "2026-11-30T00:00:00+07:00",
+  until: "2026-12-15T23:59:59+07:00",
+  trigger: /stylage|สไตลาจ|สไตเลจ|special\s*lips|ฟิลเลอร์ปาก|ปากอิ่ม|ปากบาง|เติมปาก|lip\s*filler|filler\s*lip/i,
+  image: "/campaign/stylage-lips-2612/1-1x1.jpg",
+  preview: "/campaign/stylage-lips-2612/1-1x1-p.jpg",
+  limit: 10, holdHours: 48,
+  card: {
+    hero: "/campaign/stylage-lips-2612/1-1x1.jpg",
+    title: "STYLAGE Special Lips",
+    price: "9,990 บาท / 1 cc",
+    was: "ปกติ 18,990 บาท",
+    lines: ["เปิดตัวในไทย · 1 ใน 3 คลินิกแรก · 10 สิทธิ์ ถึง 15 ธ.ค.", "โควตาหมอบาสคัดเคสเพื่อนำเสนอในเวทีวิชาการนานาชาติ · ยินยอมให้บันทึกภาพก่อน–หลัง", "กดรับสิทธิ์ แล้วเลือกวันนัดภายใน 48 ชม. · แพทย์ประเมินก่อนทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล"],
+    claimText: "ขอรับสิทธิ์ Stylage Special Lips 9,990 ค่ะ",
+    detailUrl: "https://vinfinityclinic.com/filler/lips/?utm_source=line&utm_medium=promo",
+  },
+  text: STYLAGE_LIPS_MSG,
+  ask: "ขอรับสิทธิ์ Stylage Special Lips 9,990 ค่ะ",
+  kb: "Launch of STYLAGE Special Lips (Vivacy, France) lip filler, 30 Nov–15 Dec 2026: 9,990 THB per 1 cc (regular 18,990 THB), only 10 places, a special quota because Dr. Bas is selecting cases to present at international academic meetings, so the client agrees to before/after photos for academic use. Vinfinity is one of the first 3 clinics in Thailand to offer it. Claim with 'กดรับสิทธิ์' in LINE and book within 48 hours. The doctor assesses first; results vary; not combined with other promotions.",
+  categories: ["ฟิลเลอร์"],
+  interest: "ปาก|lip|stylage|สไตลาจ|ฟิลเลอร์|filler",
 }];
 
 export const activePromos = (now = new Date()) =>
@@ -310,6 +360,31 @@ export async function claimPromo(clientId: number, userId: string, p: Promo, now
   ], [bookBtn, callBtn, shareBtn])];
 }
 
+/** Pay-in-full offer: lock it for this person, ask for payment by p.payBy, tell the team. One lock per person. */
+export async function payClaim(clientId: number, p: Promo, now = new Date()): Promise<Msg[]> {
+  const by = new Date(p.payBy!);
+  const deadline = `${thaiDate(by)} ${thaiTime(by)}`;
+  const mine = await one("select seat from promo_claims where promo_key = $1 and client_id = $2 and status <> 'released' order by id desc limit 1", [p.key, clientId]);
+  let seat = mine?.seat as number | undefined;
+  if (!mine) {
+    seat = (await seatsUsed(p, now)) + 1;
+    await q("insert into promo_claims(promo_key, client_id, seat, expires_at, created_at) values ($1,$2,$3,$4,$5)", [p.key, clientId, seat, by.toISOString(), now.toISOString()]);
+    await logTouch(clientId, "in", "promo_claim", p.key);
+    await notifyStaff(`💳 ${p.label} · มีคนกดรับสิทธิ์ (รายที่ ${seat}) รอโอนภายใน ${deadline} · ส่งยอด/เลขบัญชีให้ลูกค้า · ${process.env.APP_URL || ""}/staff/leads?promo=${p.key}#promo`, `claim:${p.key}:${clientId}`).catch(() => false);
+  }
+  return [{ type: "flex", altText: "ล็อกสิทธิ์ให้แล้วค่ะ", contents: { type: "bubble",
+    body: { type: "box", layout: "vertical", spacing: "sm", paddingAll: "18px", contents: [
+      t(mine ? "ล็อกสิทธิ์ไว้ให้แล้วค่ะ ✨" : "รับทราบค่ะ ล็อกสิทธิ์ให้แล้ว ✨", { weight: "bold", size: "md", color: NAVY }),
+      t(`${p.card?.title ?? p.label} ${p.card?.price ?? ""}`.trim(), { size: "sm", color: MUTED }),
+      ...(p.card?.lines.slice(0, 1) ?? []).map((l) => t(l, { size: "sm", color: MUTED })),
+      t(`กรุณาชำระเต็มจำนวนภายใน ${deadline} แล้วส่งสลิปในแชตนี้ได้เลยค่ะ`, { size: "sm", color: NAVY, weight: "bold" }),
+      t("ทีมจะส่งยอดและเลขบัญชีให้ในแชตนี้ แล้วนัดวันฉีดให้หลังชำระค่ะ", { size: "sm", color: MUTED }),
+    ] },
+    footer: { type: "box", layout: "vertical", spacing: "sm", contents: [
+      { type: "button", style: "primary", color: NAVY, action: { type: "message", label: "ขอเลขบัญชีโอน", text: "ขอเลขบัญชีสำหรับโอนค่ะ" } },
+    ] } } }];
+}
+
 /**
  * Free replies for a running promo. Shows the promo once per person when they ask about it (always when they ask for
  * "โปร" directly, e.g. the rich-menu tile), takes a seat when they press the claim button. Never to a complaint.
@@ -322,12 +397,14 @@ export async function promoReply(clientId: number, text: string, now = new Date(
   const act = activePromos(now);
   const generic = GENERIC.test(x);
   if (!act.length) return generic ? [{ type: "text", text: "ตอนนี้ยังไม่มีโปรใหม่ค่ะ ติดตามได้ที่เมนูนี้เร็วๆ นี้นะคะ 😊 ระหว่างนี้ปรึกษาคุณหมอหรือดูราคาได้จากเมนูด้านล่างเลยค่ะ" }] : null;
-  const p = act.find((y) => y.trigger.test(x)) ?? (generic || CLAIM.test(x) || (x.length <= 24 && BARE.test(x)) ? act.find((y) => y.limit) ?? act[0] : undefined);
+  const pub = act.filter((y) => !y.private);
+  const p = act.find((y) => y.trigger.test(x)) ?? (generic || CLAIM.test(x) || (x.length <= 24 && BARE.test(x)) ? pub.find((y) => y.limit) ?? pub[0] : undefined);
   if (!p) return null;
+  if (p.payBy && CLAIM.test(x)) return payClaim(clientId, p, now);
   if (p.limit && CLAIM.test(x)) return claimPromo(clientId, userId, p, now);
   if (generic) { // asked for the promos: show every running one (max 2 so the reply stays within 5 messages)
-    const out = act.slice(0, 2).flatMap((y) => promoMessages(y));
-    for (const y of act.slice(0, 2)) await logTouch(clientId, "out", "promo", y.key);
+    const out = pub.slice(0, 2).flatMap((y) => promoMessages(y));
+    for (const y of pub.slice(0, 2)) await logTouch(clientId, "out", "promo", y.key);
     return out;
   }
   if (await one("select 1 from touchpoints where client_id = $1 and kind in ('promo','promo_manual') and body = $2", [clientId, p.key])) return null;
@@ -337,7 +414,8 @@ export async function promoReply(clientId: number, text: string, now = new Date(
 
 /** Added to the welcome message for new friends while a promo runs (max 2 messages). */
 export async function promoForWelcome(clientId: number, now = new Date()): Promise<Msg[]> {
-  const p = activePromos(now).find((y) => y.limit) ?? activePromos(now)[0];
+  const pub = activePromos(now).filter((y) => !y.private);
+  const p = pub.find((y) => y.limit) ?? pub[0];
   if (!p) return [];
   await logTouch(clientId, "out", "promo", p.key);
   return promoMessages(p).slice(-2);

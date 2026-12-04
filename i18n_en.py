@@ -30,7 +30,16 @@ EN_HOME_FAQ = [
      "Yes. We have a branch in Vientiane, Laos, as well as our Udon Thani branch. Patients from Laos can book ahead and travel to Udon Thani for treatment."),
 ]
 
+EN_NAT_FAQ = [
+    ("What is natural-looking filler?", "A result where the face looks fresher and more balanced at rest, smiling and talking, without others being able to tell where filler was placed. It comes from supporting the facial framework first, placing gel in the right layer, using only what is needed and reviewing before adding more."),
+    ("Will I see a result if the doctor uses less filler?", "Natural does not mean too little to notice. The amount depends on your facial structure. The doctor explains the plan and number of cc before starting and reviews at about two weeks; more is considered only if needed."),
+    ("My face looks overfilled from previous filler. Can it be corrected?", "Hyaluronic acid filler can be dissolved with an enzyme. The doctor assesses where the old gel sits and whether part or all of it should be dissolved before a new plan."),
+    ("Will filler make a man's face look too soft?", "The plan keeps a masculine jaw, chin and facial frame while making the face look less tired, so the areas and amounts differ from treatment for women."),
+    ("Where does Dr. Bas inject filler, and do you see international patients?", "Dechowat Promda, M.D. (Dr. Bas) assesses and injects every case at Vinfinity Clinic in central Udon Thani, Thailand, open daily 10:00–19:00 except Tuesdays. Consultations are available in English; message us on LINE @vinfinityclinic."),
+]
+
 EN_FILLER_FAQ = [
+    ("What does natural-looking filler mean at Vinfinity?", "Looking fresher without anyone being able to tell where filler went. The doctor supports the facial framework first, places gel in the right layer, uses only what is needed and reviews at about two weeks before adding more. See our article on natural-looking filler."),
     ("How much does dermal filler cost in Udon Thani?",
      "Dermal filler at Vinfinity Clinic Udon Thani starts at THB 9,990 per cc. The total depends on which areas are treated and how much product your face needs. The doctor assesses you first, explains the plan and confirms the full cost before any injection. The first consultation and skin analysis are free."),
     ("Does filler injection hurt?",
@@ -103,6 +112,14 @@ EN_PRICE_FAQ = [
      "The amount of product, the number of sessions and the areas treated vary with each person's facial structure and skin. The doctor uses only what is needed and explains the reasons for the plan before starting."),
 ]
 
+EN_HAIR_FAQ = [
+    ("How much is thinning hair treatment in Udon Thani?", "At Vinfinity Clinic Udon Thani the 6-month Hair Architecture course costs THB 24,900 / 39,900 / 59,900. Assessment with scalp camera is THB 1,500, credited when you book a course. Prescribed medicine is charged separately."),
+    ("How many PRP sessions do I need?", "Usually one a month for 3–4 sessions, then every 2–3 months. The number depends on the stage of hair loss and how you respond."),
+    ("When will I see results?", "Some temporary shedding is common in months 1–2. Shedding usually eases by months 3–4, and density is assessed at month 6 with PRE / POST photos."),
+    ("Do I need ongoing treatment?", "Pattern hair loss is ongoing. If treatment stops, thinning usually continues, so ongoing care with medicine and periodic treatments is needed."),
+    ("Can women be treated?", "Yes. The doctor chooses medicine suited to women and checks for other causes such as iron, thyroid or postpartum shedding."),
+    ("Does red light really help hair?", "Low-level red light boosts energy in follicle cells. Studies show a moderate gain in density, clearer when combined with medicine."),
+]
 EN_SCULPTRA_FAQ = [
     ("How much is Sculptra in Udon Thani?",
      "At Vinfinity Clinic Udon Thani, Sculptra is THB 24,995 per vial. You can also choose the Foundation Starter course at THB 29,900 or Skin Foundation 3 at THB 67,900."),
@@ -179,6 +196,11 @@ _FILLER = ("Dermal Filler", "/en/filler/")
 _SUFFIX = " | Vinfinity Clinic"
 
 _ARTICLES = {
+    "/articles/hair-loss-treatment-evidence/": (
+        "Thinning Hair: What Really Works According to the Latest Research",
+        "DHT blockers, topical and low-dose oral minoxidil, red light, PRP, exosomes and the new drug clascoterone: how strong the evidence is and how long results take.",
+        "thinning hair treatment, hair loss treatment evidence, does PRP work for hair, low-dose oral minoxidil, red light therapy hair, exosomes hair loss, clascoterone, hair loss Udon Thani",
+        "Thinning Hair: What Works"),
     "/articles/filler-safety-evidence/": (
         "Safer Filler Injections: What Research From 2021–2026 Tells Us",
         "Latest evidence on filler safety: midface blood vessels, needle vs cannula, aspiration, Doppler ultrasound and managing vascular occlusion, by Dr. Dechowat.",
@@ -219,6 +241,11 @@ _ARTICLES = {
         "Tear trough hollows, fat bags, pigmented or vascular dark circles and puffiness: who suits under-eye filler and who doesn't, with data from 2,048 patients.",
         "tear trough filler candidate, dark circles, under-eye bags, tear trough hollows, tear trough filler swelling, who should not get under-eye filler, tear trough filler Udon Thani",
         "Who Suits Tear Trough Filler"),
+    "/articles/natural-looking-filler/": (
+        "Natural-Looking Filler: What It Means and Why Some Faces Look “Done”",
+        "Natural-looking filler means looking fresher without anyone telling where filler went. Why faces look overfilled, five principles, and questions to ask. By Dr. Bas.",
+        "natural-looking filler, natural filler results, subtle filler, overfilled face, filler for men, filler doctor Udon Thani, English-speaking filler doctor Thailand, Dr. Bas filler",
+        "Natural-Looking Filler"),
     "/articles/sculptra-ellanse-vs-ha-filler/": (
         "Sculptra, Ellansé and HA Filler: How They Differ and Which Suits You",
         "Sculptra (PLLA), Ellansé (PCL) and HA filler compared: how they work, when results show, how long they last, reversibility and who suits each. By Dr. Bas.",
@@ -250,8 +277,8 @@ EN_PAGES = {
     },
     "/filler/": {
         "title": "Dermal Filler Udon Thani from THB 9,990/cc" + _SUFFIX,
-        "desc": "Dermal filler in Udon Thani, injected by a doctor: tear trough, temples, chin, jawline, lips. Thai FDA-registered HA filler from THB 9,990 per cc, city center.",
-        "keywords": "dermal filler Udon Thani, filler Udon Thani, HA filler Thailand, filler price Udon Thani, tear trough filler Udon Thani, chin filler Udon Thani, lip filler Udon Thani, temple filler, nasolabial fold filler, filler near Vientiane",
+        "desc": "Natural-looking dermal filler in Udon Thani, planned layer by layer and injected by Dr. Bas: tear trough, temples, chin, jawline, lips. Thai FDA-registered HA from THB 9,990/cc.",
+        "keywords": "dermal filler Udon Thani, natural-looking filler Udon Thani, English-speaking filler doctor Udon Thani, filler Udon Thani, HA filler Thailand, filler price Udon Thani, tear trough filler Udon Thani, chin filler Udon Thani, lip filler Udon Thani, temple filler, nasolabial fold filler, filler near Vientiane",
         "crumbs": [_FILLER],
     },
     "/filler/tear-trough/": {
@@ -296,6 +323,12 @@ EN_PAGES = {
         "keywords": "Sculptra Udon Thani, Sculptra Thailand, collagen stimulator Udon Thani, PLLA injection, Sculptra price Thailand, sagging skin treatment, Sculptra near Vientiane",
         "crumbs": [("Sculptra", "/en/sculptra/")],
     },
+    "/hair/": {
+        "title": "Thinning Hair Treatment Udon Thani: PRP & Prices" + _SUFFIX,
+        "desc": "Thinning hair treatment in Udon Thani: a 6-month doctor-led plan with scalp camera, PRP, Hair Meso and Red Light. Courses from THB 24,900.",
+        "keywords": "thinning hair treatment Udon Thani, PRP hair Udon Thani, hair loss clinic Udon Thani, female hair loss Thailand, PRP hair price Thailand, hair loss near Vientiane",
+        "crumbs": [("Thinning Hair", "/en/hair/")],
+    },
     "/toxin/": {
         "title": "Anti-Wrinkle & Jaw Slimming Udon Thani" + _SUFFIX,
         "desc": "Anti-wrinkle injections (botulinum toxin) in Udon Thani for forehead, frown and crow's feet lines, and jaw slimming. Units set per muscle. From THB 1,500/area.",
@@ -310,7 +343,7 @@ EN_PAGES = {
     },
     "/doctor/": {
         "title": "Dr. Dechowat Promda, The Filler Architect | Vinfinity Clinic",
-        "desc": "Dr. Dechowat Promda, Vinfinity Clinic founder: data-driven precision, art-driven result. Teaching, awards, KOL for Vivacy, MNB and IMCAS.",
+        "desc": "Dr. Dechowat Promda (Dr. Bas), Vinfinity Clinic founder focused on natural-looking, layer-by-layer filler. Teaching, awards, KOL for Vivacy, MNB and IMCAS.",
         "keywords": "Dr. Bas, Dr. Dechowat Promda, Dechowat Promda, The Filler Architect, filler doctor Udon Thani, aesthetic doctor Udon Thani",
         "crumbs": [("Our Doctor", "/en/doctor/")],
     },
@@ -324,6 +357,7 @@ EN_PAGES = {
 
 # Short <title> for search results (Google cuts ~60 chars); the on-page H1/headline stays the long one.
 _SEO_TITLES = {
+    "/articles/hair-loss-treatment-evidence/": "Thinning Hair Treatments: What the Research Shows",
     "/articles/filler-safety-evidence/": "Filler Safety: What 2021–2026 Research Shows",
     "/articles/layered-injection-anatomy/": "Facial Layers and Layered Filler Injection",
     "/articles/choosing-filler-clinic-udon/": "Filler Clinic in Udon Thani: 7 Things to Check",
@@ -332,6 +366,7 @@ _SEO_TITLES = {
     "/articles/dissolve-filler-native-tissue/": "Does Dissolving Filler Harm Your Own Tissue?",
     "/articles/same-filler-different-results/": "Same Filler, Different Results: Why It Happens",
     "/articles/tear-trough-filler-candidates/": "Who Suits Tear Trough Filler (and Who Doesn't)",
+    "/articles/natural-looking-filler/": "Natural-Looking Filler: Why Some Faces Look Done",
     "/articles/sculptra-ellanse-vs-ha-filler/": "Sculptra vs Ellansé vs HA Filler: Differences",
     "/articles/skincare-routine-filler-botox/": "Skincare Before and After Facial Injections",
     "/articles/facial-ligaments-aging/": "Do Facial Ligaments Loosen With Age?",

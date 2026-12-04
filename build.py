@@ -72,23 +72,24 @@ CLINIC_LD = {
         {"@type": "MedicalProcedure", "name": "โบทูลินัมท็อกซิน (Botulinum toxin)", "url": SITE + "/toxin/"},
         {"@type": "MedicalProcedure", "name": "สกินบูสเตอร์ (Skin booster)", "url": SITE + "/skin-booster/"},
         {"@type": "MedicalProcedure", "name": "สลายฟิลเลอร์ แก้ฟิลเลอร์ (Filler correction)", "url": SITE + "/filler/dissolve/"},
-        {"@type": "MedicalProcedure", "name": "ยกกระชับด้วยอัลตราซาวด์ HIFU (New Doublo 2.0)", "url": SITE + "/lifting/"}],
-    "knowsAbout": ["ฟิลเลอร์", "ฟิลเลอร์ใต้ตา", "ฟิลเลอร์ปาก", "ฟิลเลอร์คาง", "ฟิลเลอร์ขมับ", "ฟิลเลอร์ร่องแก้ม", "สลายฟิลเลอร์", "ยกกระชับ HIFU", "dermal filler Udon Thani", "สกินบูสเตอร์", "กายวิภาคใบหน้า", "facial anatomy", "hyaluronic acid filler"],
+        {"@type": "MedicalProcedure", "name": "ยกกระชับด้วยอัลตราซาวด์ HIFU (New Doublo 2.0)", "url": SITE + "/lifting/"},
+        {"@type": "MedicalProcedure", "name": "รักษาผมบาง Hair Architecture (PRP, Hair Meso, Red Light)", "url": SITE + "/hair/"}],
+    "knowsAbout": ["ฟิลเลอร์", "ฟิลเลอร์งานละมุน", "natural-looking filler", "ฟิลเลอร์ใต้ตา", "ฟิลเลอร์ปาก", "ฟิลเลอร์คาง", "ฟิลเลอร์ขมับ", "ฟิลเลอร์ร่องแก้ม", "สลายฟิลเลอร์", "ยกกระชับ HIFU", "dermal filler Udon Thani", "สกินบูสเตอร์", "กายวิภาคใบหน้า", "facial anatomy", "hyaluronic acid filler"],
     "areaServed": [{"@type": "City", "name": n} for n in ["อุดรธานี", "หนองคาย", "หนองบัวลำภู", "สกลนคร", "ขอนแก่น", "เลย", "เวียงจันทน์"]],
     "sameAs": ["https://www.facebook.com/Vinfinity.Clinic", "https://www.instagram.com/vinfinityclinic/", MAPS_URL],
     "founder": {"@id": SITE + "/#dr-dechowat"},
 }
 DOCTOR_LD = {
     "@context": "https://schema.org", "@type": "Physician", "@id": SITE + "/#dr-dechowat",
-    "name": "นพ.เดโชวัต พรมดา", "alternateName": "Dechowat Promda, M.D.",
-    "description": "แพทย์ผู้ก่อตั้ง Vinfinity Clinic ผู้ออกแบบแนวคิด The Filler Architect",
+    "name": "นพ.เดโชวัต พรมดา", "alternateName": ["Dechowat Promda, M.D.", "หมอบาส", "Dr. Bas", "The Filler Architect"],
+    "description": "แพทย์ผู้ก่อตั้ง Vinfinity Clinic อุดรธานี ผู้ออกแบบแนวคิด The Filler Architect ฉีดฟิลเลอร์งานละมุนโดยประเมินใบหน้าทีละชั้น เน้นผลลัพธ์ที่ดูเป็นธรรมชาติ",
     "image": SITE + "/assets/img/dr-bas.jpg",
     "alumniOf": [{"@type": "CollegeOrUniversity", "name": "มหาวิทยาลัยขอนแก่น"},
                  {"@type": "CollegeOrUniversity", "name": "National University of Singapore"}],
     "worksFor": {"@id": SITE + "/#clinic"},
     "url": SITE + "/doctor/",
     "medicalSpecialty": "Dermatology",
-    "knowsAbout": ["Aesthetic medicine", "Dermal filler", "Facial anatomy", "Digital health", "Health data interoperability", "AI in healthcare"],
+    "knowsAbout": ["Aesthetic medicine", "Dermal filler", "Natural-looking filler", "ฟิลเลอร์งานละมุน", "Male facial aesthetics", "Facial anatomy", "Digital health", "Health data interoperability", "AI in healthcare"],
     "award": ["Galderma Distinguished Award 2024 — Top 100", "Galderma Thailand — Best Result on Difficult Case (2021)",
               "ODESS Global South E-Health Observatory — Winner (2024)",
               "ASEAN Digital Awards, Public Sector — Silver (2024)",
@@ -223,10 +224,12 @@ PAGE_IMG = {
     "/articles/layered-injection-anatomy/": "/assets/img/articles/facial-anatomy-5-layers.jpg",
     "/articles/choosing-filler-clinic-udon/": "/assets/img/articles/filler-clinic-udon-checklist.jpg",
     "/articles/tear-trough-filler-candidates/": "/assets/img/articles/tear-trough-types-filler-candidate.jpg",
+    "/articles/natural-looking-filler/": "/assets/img/articles/natural-looking-filler-principles.jpg",
     "/articles/sculptra-ellanse-vs-ha-filler/": "/assets/img/articles/sculptra-ellanse-ha-filler-timeline.jpg",
     "/articles/skincare-routine-filler-botox/": "/assets/img/articles/skincare-before-after-injection.jpg",
     "/articles/facial-ligaments-aging/": "/assets/img/articles/facial-ligaments-aging-anchor.jpg",
     "/articles/ligament-lift-injection/": "/assets/img/articles/ligament-lift-injection-support.jpg",
+    "/articles/hair-loss-treatment-evidence/": "/assets/img/articles/hair-loss-treatment-evidence-map.jpg",
     "/doctor/": "/assets/img/doctor/stage-keynote.jpg",
 }
 
@@ -343,6 +346,7 @@ def footer_en():
 <p><a href="/en/skin-booster/">Skin boosters</a></p>
 <p><a href="/en/filler/dissolve/">Filler dissolving and correction</a></p>
 <p><a href="/en/lifting/">HIFU lifting</a></p>
+<p><a href="/en/hair/">Thinning hair treatment</a></p>
 <p><a href="/en/#programs">The Architect Rebuild</a></p>
 <p><a href="/en/articles/choosing-filler-clinic-udon/">Choosing a filler clinic in Udon Thani</a></p>
 <p><a href="/en/articles/">Advanced Injection articles</a></p>
@@ -394,6 +398,7 @@ def footer_th():
 <p><a href="/skin-booster/">สกินบูสเตอร์ อุดรธานี</a></p>
 <p><a href="/filler/dissolve/">สลายฟิลเลอร์ แก้ฟิลเลอร์</a></p>
 <p><a href="/lifting/">ยกกระชับ HIFU อุดรธานี</a></p>
+<p><a href="/hair/">รักษาผมบาง อุดรธานี</a></p>
 <p><a href="/#programs">The Architect Rebuild</a></p>
 <p><a href="/articles/choosing-filler-clinic-udon/">เลือกคลินิกฟิลเลอร์ในอุดร</a></p>
 <p><a href="/articles/">บทความ Advanced Injection</a></p>
@@ -466,7 +471,7 @@ def build_en_all():
     faq_map = {id(HOME_FAQ): EN.EN_HOME_FAQ, id(FILLER_FAQ): EN.EN_FILLER_FAQ, id(LIFT_FAQ): EN.EN_LIFT_FAQ,
                id(DISSOLVE_FAQ): EN.EN_DISSOLVE_FAQ, id(TT_FAQ): EN.EN_TT_FAQ, id(PRICE_FAQ): EN.EN_PRICE_FAQ,
                id(SCULPTRA_FAQ): EN.EN_SCULPTRA_FAQ, id(TOXIN_FAQ): EN.EN_TOXIN_FAQ, id(LIPS_FAQ): EN.EN_LIPS_FAQ,
-               id(CHIN_FAQ): EN.EN_CHIN_FAQ, id(BOOSTER_FAQ): EN.EN_BOOSTER_FAQ, id(DOCTOR_FAQ): EN.EN_DOCTOR_FAQ}
+               id(CHIN_FAQ): EN.EN_CHIN_FAQ, id(HAIR_FAQ): EN.EN_HAIR_FAQ, id(BOOSTER_FAQ): EN.EN_BOOSTER_FAQ, id(DOCTOR_FAQ): EN.EN_DOCTOR_FAQ, id(NAT_FAQ): EN.EN_NAT_FAQ}
     for out, path, body_file, faqs, extra in REGISTRY:
         meta = EN.EN_PAGES.get(path)
         if not meta or not (ROOT / "pages" / "en" / body_file).exists():
@@ -506,7 +511,16 @@ HOME_FAQ = [
     ("Vinfinity Clinic อุดรธานี อยู่ที่ไหน เปิดกี่โมง", f"คลินิกอยู่ที่ {ADDR_LINE} {HOURS_TEXT} โทร {TEL} หรือนัดทาง LINE @vinfinityclinic"),
     ("มีสาขาที่ลาวไหม", "มีสาขาเวียงจันทน์ สปป.ลาว และสาขาอุดรธานี ลูกค้าจากลาวสามารถนัดล่วงหน้าเพื่อเดินทางมาทำที่อุดรธานีได้"),
 ]
+NAT_FAQ = [
+    ("ฟิลเลอร์งานละมุนคืออะไร", "คือผลลัพธ์ที่หน้าดูสดชื่นและสมดุลขึ้น ทั้งตอนนิ่ง ตอนยิ้ม และตอนพูด โดยคนรอบตัวดูไม่ออกว่าเติมตรงไหน มาจากการเริ่มที่โครงที่รองรับใบหน้า วางให้ถูกชั้น ใช้เท่าที่จำเป็น และนัดดูผลก่อนเติมเพิ่ม"),
+    ("ฉีดฟิลเลอร์แบบละมุน จะเห็นผลไหม", "งานละมุนไม่ได้แปลว่าฉีดน้อยจนไม่เห็นผล ปริมาณขึ้นกับโครงหน้าของแต่ละคน แพทย์จะแจ้งแผนและจำนวน cc ก่อนเริ่ม และนัดดูผลราว 2 สัปดาห์ ถ้ายังไม่พอจึงพิจารณาเติมเพิ่ม"),
+    ("เคยฉีดแล้วหน้าดูเต็มเกิน แก้ได้ไหม", "ถ้าเป็นฟิลเลอร์ไฮยาลูรอนิก สลายได้ด้วยเอนไซม์ แพทย์จะประเมินว่าเจลเดิมอยู่ตรงไหน ควรสลายบางส่วนหรือทั้งหมด ก่อนวางแผนใหม่"),
+    ("ผู้ชายฉีดฟิลเลอร์แล้วหน้าจะดูหวานไหม", "แพทย์วางแผนให้หน้าดูสดชื่นขึ้น โดยคงกรอบหน้า คาง และแนวกรามแบบผู้ชายไว้ จุดและปริมาณจึงต่างจากการฉีดในผู้หญิง"),
+    ("หมอบาส Vinfinity ฉีดฟิลเลอร์ที่ไหน", "นพ.เดโชวัต พรมดา (หมอบาส) ประเมินและฉีดเองที่ Vinfinity Clinic ในตัวเมืองอุดรธานี เปิดทุกวัน 10:00–19:00 น. ปิดวันอังคาร นัดหมายทาง LINE @vinfinityclinic"),
+]
+
 FILLER_FAQ = [
+    ("ฟิลเลอร์งานละมุนคืออะไร", "คือผลลัพธ์ที่หน้าดูสดชื่นและสมดุลขึ้น โดยคนรอบตัวดูไม่ออกว่าเติมตรงไหน ที่ Vinfinity แพทย์เริ่มจากโครงที่รองรับใบหน้า วางให้ถูกชั้น ใช้เท่าที่จำเป็น และนัดดูผลราว 2 สัปดาห์ก่อนเติมเพิ่ม อ่านเพิ่มที่บทความฟิลเลอร์งานละมุน"),
     ("ฟิลเลอร์อุดร ราคาเท่าไหร่", "ราคาขึ้นกับตำแหน่งและปริมาณที่ใช้ แพทย์จะแจ้งแผนและค่าใช้จ่ายทั้งหมดก่อนเริ่มทุกครั้ง ราคาเริ่มต้น 9,990 บาทต่อ cc"),
     ("ฉีดฟิลเลอร์เจ็บไหม", "ส่วนใหญ่ใช้ยาชาทาก่อนฉีด และผลิตภัณฑ์หลายชนิดมียาชาผสม ความรู้สึกขึ้นกับตำแหน่งและแต่ละบุคคล"),
     ("หลังฉีดฟิลเลอร์ต้องพักฟื้นไหม", "ส่วนใหญ่กลับไปใช้ชีวิตได้ทันที อาจมีบวมหรือช้ำเล็กน้อยได้ 2–7 วัน แพทย์จะให้คำแนะนำหลังทำเป็นรายบุคคล"),
@@ -558,6 +572,14 @@ SCULPTRA_FAQ = [
     ("Sculptra อยู่ได้นานแค่ไหน", "ผลอยู่ได้ถึงประมาณ 2 ปี ขึ้นกับอายุ สภาพผิว และการดูแลของแต่ละคน"),
     ("Sculptra เป็นก้อนไหม", "มีโอกาสเกิดก้อนได้ถ้าผสมหรือฉีดไม่เหมาะสม แพทย์ผสมตามมาตรฐาน ฉีดในชั้นที่เหมาะสม และให้นวดตามหลัก 5-5-5 หลังฉีดเพื่อลดความเสี่ยง"),
     ("Sculptra ต่างจากฟิลเลอร์อย่างไร", "ฟิลเลอร์เติมเจลให้เห็นการเปลี่ยนแปลงหลังฉีดเฉพาะจุด ส่วน Sculptra กระตุ้นให้ผิวสร้างคอลลาเจนเองทั้งหน้า ผลค่อย ๆ ขึ้นและอยู่นานกว่า หลายคนใช้ร่วมกัน"),
+]
+HAIR_FAQ = [
+    ("รักษาผมบาง อุดรธานี ราคาเท่าไหร่", "ที่ Vinfinity Clinic อุดรธานี คอร์ส Hair Architecture 6 เดือน ราคา 24,900 / 39,900 / 59,900 บาท ประเมินพร้อมส่องกล้องหนังศีรษะ 1,500 บาท หักเป็นส่วนลดเมื่อซื้อคอร์ส ยาตามแพทย์สั่งคิดตามจริง"),
+    ("PRP ผมต้องทำกี่ครั้ง", "ส่วนใหญ่เริ่มเดือนละครั้ง 3–4 ครั้ง แล้วเว้นระยะเป็นทุก 2–3 เดือน จำนวนครั้งขึ้นกับระยะของผมบางและการตอบสนองของแต่ละคน"),
+    ("รักษาผมบางกี่เดือนเห็นผล", "ช่วง 1–2 เดือนแรกอาจมีผมร่วงชั่วคราว ผมร่วงมักลดลงในเดือนที่ 3–4 และประเมินความหนาแน่นที่เดือนที่ 6 ด้วยภาพ PRE / POST"),
+    ("รักษาผมบางแล้วต้องทำต่อเนื่องไหม", "ผมบางจากพันธุกรรมเป็นภาวะต่อเนื่อง ถ้าหยุดรักษามักกลับมาบางลงอีก จึงต้องดูแลต่อเนื่องด้วยยาและหัตถการเป็นระยะ"),
+    ("ผู้หญิงผมบางรักษาได้ไหม", "ได้ แพทย์จะเลือกยาที่เหมาะกับผู้หญิง และตรวจหาสาเหตุอื่นร่วม เช่น ธาตุเหล็ก ไทรอยด์ หรือหลังคลอด"),
+    ("Red Light ช่วยเรื่องผมได้จริงไหม", "แสงสีแดงพลังงานต่ำช่วยเพิ่มพลังงานในเซลล์รากผม งานวิจัยพบว่าช่วยเพิ่มความหนาแน่นได้ในระดับปานกลาง ได้ผลชัดเมื่อใช้ร่วมกับยา"),
 ]
 TOXIN_FAQ = [
     ("โบท็อก อุดร ราคาเท่าไหร่", "ที่ Vinfinity Clinic ราคาเริ่มต้น 1,500 บาทต่อตำแหน่ง เช่น ระหว่างคิ้ว 1,900 บาท กรามปรับหน้าเรียว 4,900 บาท (Standard) หรือเลือกผลิตภัณฑ์ Premium จากยุโรป/อเมริกา"),
@@ -611,8 +633,8 @@ def article_ld(path, headline, desc, cites, date="2026-10-03"):
 if __name__ == "__main__":
     build("index.html",
           "คลินิกความงาม อุดรธานี ฟิลเลอร์ สกินบูสเตอร์ ยกกระชับ | Vinfinity Clinic",
-          "Vinfinity Clinic อุดรธานี คลินิกฟิลเลอร์ สกินบูสเตอร์ และยกกระชับในตัวเมืองอุดร แพทย์ประเมินและฉีดเองทุกเคส เปิด 10:00–19:00 (ปิดวันอังคาร) นัดทาง LINE @vinfinityclinic",
-          "/", "ฟิลเลอร์ อุดร, ฟิลเลอร์ อุดรธานี, สกินบูสเตอร์ อุดร, สกินบูสเตอร์ อุดรธานี, คลินิกความงาม อุดรธานี, ยกกระชับ อุดร, Doublo อุดร, หมอบาส Vinfinity",
+          "Vinfinity Clinic อุดรธานี คลินิกฟิลเลอร์งานละมุน สกินบูสเตอร์ และยกกระชับในตัวเมืองอุดร แพทย์ประเมินและฉีดเองทุกเคส เปิด 10:00–19:00 (ปิดวันอังคาร) นัดทาง LINE @vinfinityclinic",
+          "/", "ฟิลเลอร์ อุดร, ฟิลเลอร์ อุดรธานี, ฟิลเลอร์งานละมุน อุดร, สกินบูสเตอร์ อุดร, สกินบูสเตอร์ อุดรธานี, คลินิกความงาม อุดรธานี, ยกกระชับ อุดร, Doublo อุดร, หมอบาส Vinfinity",
           "home.html", HOME_FAQ)
     build("filler/tear-trough/index.html",
           "ฟิลเลอร์ใต้ตา อุดรธานี ราคา ขั้นตอน ใครเหมาะ | Vinfinity Clinic",
@@ -642,9 +664,9 @@ if __name__ == "__main__":
               "https://hosp.hss.moph.go.th/", "https://www.tmc.or.th/", "https://oryor.com/check-product-serial"]),
               crumb_ld(("บทความ", "/articles/"), ("เลือกคลินิกฟิลเลอร์", "/articles/choosing-filler-clinic-udon/"))])
     build("filler/index.html",
-          "ฟิลเลอร์อุดร ราคาเริ่ม 9,990 บาท ฉีดโดยแพทย์ | Vinfinity Clinic อุดรธานี",
-          "ฟิลเลอร์อุดร ฉีดโดยแพทย์ทุกเคส ใต้ตา ขมับ คาง กรอบหน้า ร่องแก้ม ปาก ออกแบบโดย นพ.เดโชวัต พรมดา ฟิลเลอร์ HA ขึ้นทะเบียน อย. เริ่มต้น 9,990 บาท/cc",
-          "/filler/", "ฟิลเลอร์อุดร, ฟิลเลอร์ อุดร, ฟิลเลอร์ อุดรธานี, ฉีดฟิลเลอร์ อุดร, ฉีดฟิลเลอร์ อุดรธานี, ฟิลเลอร์ ราคา อุดร, ฟิลเลอร์ใต้ตา อุดร, ฟิลเลอร์คาง อุดร, ฟิลเลอร์ปาก อุดร, ฟิลเลอร์ขมับ, ฟิลเลอร์ร่องแก้ม, คลินิกฟิลเลอร์ อุดร",
+          "ฟิลเลอร์อุดร งานละมุน ฉีดโดยแพทย์ ราคาเริ่ม 9,990 บาท | Vinfinity Clinic อุดรธานี",
+          "ฟิลเลอร์อุดร งานละมุน ดูเป็นธรรมชาติ ฉีดโดยแพทย์ทุกเคส ใต้ตา ขมับ คาง กรอบหน้า ปาก ออกแบบทีละชั้นโดย นพ.เดโชวัต พรมดา (หมอบาส) ฟิลเลอร์ HA ขึ้นทะเบียน อย. เริ่มต้น 9,990 บาท/cc",
+          "/filler/", "ฟิลเลอร์อุดร, ฟิลเลอร์งานละมุน, ฟิลเลอร์ละมุน อุดร, ฟิลเลอร์ธรรมชาติ, ฟิลเลอร์ อุดร, ฟิลเลอร์ อุดรธานี, ฉีดฟิลเลอร์ อุดร, ฉีดฟิลเลอร์ อุดรธานี, ฟิลเลอร์ ราคา อุดร, ฟิลเลอร์ใต้ตา อุดร, ฟิลเลอร์คาง อุดร, ฟิลเลอร์ปาก อุดร, ฟิลเลอร์ขมับ, ฟิลเลอร์ร่องแก้ม, คลินิกฟิลเลอร์ อุดร",
           "filler.html", FILLER_FAQ, [crumb_ld(("ฟิลเลอร์อุดร", "/filler/"))])
     build("skin-booster/index.html",
           "สกินบูสเตอร์ อุดร ฉีดผิวฉ่ำ ฟื้นฟูคุณภาพผิว | Vinfinity Clinic อุดรธานี",
@@ -675,6 +697,11 @@ if __name__ == "__main__":
           "Sculptra อุดร กระตุ้นคอลลาเจนให้ผิวกลับมาแน่น ผลค่อย ๆ ขึ้นและอยู่ได้ถึง 2 ปี ราคา 24,995 บาท/ขวด แพทย์ประเมินจำนวนขวดและจำนวนครั้งก่อนทุกเคส",
           "/sculptra/", "Sculptra อุดร, Sculptra อุดรธานี, สกัลป์ตร้า อุดร, ฉีดกระตุ้นคอลลาเจน อุดร, PLLA อุดร, Sculptra ราคา, หน้าหย่อน อุดร",
           "sculptra.html", SCULPTRA_FAQ, [crumb_ld(("Sculptra", "/sculptra/")), {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": 'Sculptra อุดรธานี', "url": SITE + '/sculptra/', "inLanguage": "th", "lastReviewed": "2026-10-06", "reviewedBy": {"@id": SITE + "/#dr-dechowat"}, "about": {"@type": "MedicalProcedure", "name": 'Poly-L-lactic acid injection (Sculptra)', "alternateName": 'Sculptra อุดรธานี', "procedureType": 'https://schema.org/NoninvasiveProcedure'}}])
+    build("hair/index.html",
+          "รักษาผมบาง อุดรธานี PRP ผม ราคา | Vinfinity Clinic",
+          "รักษาผมบาง ผมร่วง อุดรธานี โปรแกรม Hair Architecture 6 เดือน แพทย์ส่องกล้องหาสาเหตุ PRP, Hair Meso, Red Light คอร์สเริ่มต้น 24,900 บาท",
+          "/hair/", "รักษาผมบาง อุดร, ผมบาง อุดรธานี, PRP ผม อุดร, ผมร่วง อุดรธานี, ปลูกผม อุดร, รักษาผมร่วง ราคา, ผมบางผู้หญิง, PRP ผม ราคา",
+          "hair.html", HAIR_FAQ, [crumb_ld(("ผมบาง", "/hair/")), {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": 'รักษาผมบาง อุดรธานี', "url": SITE + '/hair/', "inLanguage": "th", "lastReviewed": "2026-11-29", "reviewedBy": {"@id": SITE + "/#dr-dechowat"}, "about": {"@type": "MedicalCondition", "name": 'Androgenetic alopecia', "alternateName": 'ผมบางจากพันธุกรรม'}}])
     build("toxin/index.html",
           "โบท็อก อุดรธานี ราคา ลดริ้วรอย กรามเล็ก หน้าเรียว | Vinfinity Clinic",
           "ฉีดโบท็อก อุดร ลดริ้วรอยหน้าผาก ระหว่างคิ้ว หางตา และปรับกรามให้หน้าเรียว แพทย์กำหนดยูนิตตามกล้ามเนื้อแต่ละคน เริ่มต้น 1,500 บาท/ตำแหน่ง",
@@ -732,6 +759,14 @@ if __name__ == "__main__":
               "https://doi.org/10.2147/CCID.S301117", "https://doi.org/10.1055/s-0041-1731348", "https://doi.org/10.3390/jpm14111096",
               "https://jcadonline.com/periorbital-hyperpigmentation-a-comprehensive-review/", "https://doi.org/10.20517/2347-9264.2022.28"], "2026-10-07"),
               crumb_ld(("บทความ", "/articles/"), ("ใต้ตาแบบไหนฉีดฟิลเลอร์ได้", "/articles/tear-trough-filler-candidates/"))])
+    a_nat = "ฟิลเลอร์งานละมุน คืออะไร ทำไมบางคนฉีดแล้วดูเหมือนทำมา"
+    d_nat = "ฟิลเลอร์งานละมุนคือหน้าที่ดูสดชื่นขึ้นแต่ดูไม่ออกว่าเติมตรงไหน สาเหตุที่หน้าดูเหมือนทำมา หลัก 5 ข้อของงานละมุน และคำถามที่ควรถามแพทย์ โดย นพ.เดโชวัต พรมดา (หมอบาส)"
+    build("articles/natural-looking-filler/index.html", "ฟิลเลอร์งานละมุน คืออะไร ฉีดแล้วไม่ดูเหมือนทำมา | Vinfinity Clinic", d_nat,
+          "/articles/natural-looking-filler/", "ฟิลเลอร์งานละมุน, ฟิลเลอร์ละมุน, ฟิลเลอร์ธรรมชาติ, ฟิลเลอร์ไม่ดูเหมือนทำมา, หน้าเต็มเกิน, overfilled face, ฟิลเลอร์ผู้ชาย, หมอบาส ฟิลเลอร์, ฟิลเลอร์ อุดรธานี",
+          "article-natural-filler.html", NAT_FAQ, [article_ld("/articles/natural-looking-filler/", a_nat, d_nat, [
+              "https://doi.org/10.2147/CCID.S539888", "https://doi.org/10.1177/30499240251376908", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931948/",
+              "https://doi.org/10.1097/GOX.0000000000005934", "https://doi.org/10.1055/s-0036-1582234"], "2026-11-29"),
+              crumb_ld(("บทความ", "/articles/"), ("ฟิลเลอร์งานละมุน", "/articles/natural-looking-filler/"))])
     a9 = "Sculptra, Ellansé กับฟิลเลอร์ HA ต่างกันอย่างไร เลือกแบบไหนดี"
     d9 = "เทียบ Sculptra (PLLA) Ellansé (PCL) และฟิลเลอร์ HA เรื่องการทำงาน เห็นผลเมื่อไร อยู่ได้นานแค่ไหน สลายได้ไหม และเหมาะกับใคร สรุปจากงานวิจัยโดย นพ.เดโชวัต พรมดา"
     build("articles/sculptra-ellanse-vs-ha-filler/index.html", "Sculptra, Ellansé กับฟิลเลอร์ HA ต่างกันอย่างไร | Vinfinity Clinic", d9,
@@ -766,6 +801,16 @@ if __name__ == "__main__":
               "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202259/", "https://pubmed.ncbi.nlm.nih.gov/33300562/",
               "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10082303/", "https://doi.org/10.1007/s00266-025-05060-y"], "2026-10-10"),
               crumb_ld(("บทความ", "/articles/"), ("ฉีดยกเอ็น", "/articles/ligament-lift-injection/"))])
+    a13 = "ผมบาง รักษาอะไรได้ผลจริง สรุปจากงานวิจัยล่าสุด"
+    d13 = "ยาต้านฮอร์โมน minoxidil แบบทาและกินขนาดต่ำ แสงสีแดง PRP เอ็กโซโซม และยาใหม่ clascoterone แต่ละวิธีมีหลักฐานแค่ไหน ต้องรอนานเท่าไร สรุปจากงานวิจัยโดย นพ.เดโชวัต พรมดา"
+    build("articles/hair-loss-treatment-evidence/index.html", "ผมบาง รักษาอะไรได้ผลจริง งานวิจัยล่าสุด | Vinfinity Clinic", d13,
+          "/articles/hair-loss-treatment-evidence/", "ผมบาง รักษาอย่างไร, ผมร่วง ผมบาง, PRP ผม ได้ผลไหม, minoxidil กิน, แสงสีแดง ผม, exosome ผม, clascoterone, รักษาผมบาง อุดรธานี",
+          "article-hair-loss-evidence.html", [], [article_ld("/articles/hair-loss-treatment-evidence/", a13, d13, [
+              "https://doi.org/10.1001/jamadermatol.2021.5743", "https://doi.org/10.1111/ijd.14933", "https://doi.org/10.1111/dth.14106",
+              "https://doi.org/10.1371/journal.pone.0308986", "https://doi.org/10.1080/09546634.2019.1688755",
+              "https://www.healio.com/news/dermatology/20260422/male-pattern-hair-loss-drug-regrows-hair-up-to-1-year-without-plateau",
+              "https://doi.org/10.1186/s13287-026-05016-2", "https://doi.org/10.1016/j.jpra.2025.11.011"], "2026-11-29"),
+              crumb_ld(("บทความ", "/articles/"), ("ผมบาง รักษาอะไรได้ผล", "/articles/hair-loss-treatment-evidence/"))])
     build("doctor/index.html", "นพ.เดโชวัต พรมดา The Filler Architect | ประวัติแพทย์ Vinfinity Clinic",
           "ประวัติ นพ.เดโชวัต พรมดา แพทย์ผู้ก่อตั้ง Vinfinity Clinic แนวคิด Data-driven precision, Art-driven result การสอนแพทย์ รางวัล และบทบาท KOL Vivacy MNB IMCAS",
           "/doctor/", "หมอบาส, นพ.เดโชวัต พรมดา, Dechowat Promda, The Filler Architect, หมอฉีดฟิลเลอร์ อุดร, แพทย์ความงาม อุดรธานี",
@@ -848,7 +893,7 @@ def write_kb():
                         ("ฟิลเลอร์ใต้ตา", "filler/tear-trough/index.html"), ("ฟิลเลอร์ปาก", "filler/lips/index.html"),
                         ("ฟิลเลอร์คาง", "filler/chin/index.html"), ("สลายฟิลเลอร์", "filler/dissolve/index.html"),
                         ("สกินบูสเตอร์", "skin-booster/index.html"), ("Sculptra", "sculptra/index.html"), ("โบท็อก/ท็อกซิน", "toxin/index.html"),
-                        ("ยกกระชับ", "lifting/index.html"), ("แพทย์", "doctor/index.html")]:
+                        ("ยกกระชับ", "lifting/index.html"), ("ผมบาง", "hair/index.html"), ("แพทย์", "doctor/index.html")]:
         if os.path.exists(path):
             parts.append(f"=== {title} ({SITE}/{path.replace('index.html', '')}) ===\n" + text_of(path)[:9000])
     out = "\n\n".join(parts)

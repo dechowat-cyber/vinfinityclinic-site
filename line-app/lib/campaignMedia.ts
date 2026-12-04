@@ -2,7 +2,7 @@ import { GIFTS } from "./gifts";
 // Ready-made image sets for LINE campaigns. Files live in /public/campaign/<key>/ so LINE can fetch them over https.
 // Add a set here when marketing hands over a new broadcast; staff pick it on the segments page.
 
-export type MediaSet = { key: string; label: string; images: string[]; previews: string[]; message: string; segment?: string; promo?: string; liveLeft?: boolean; invite?: boolean; comeback?: "A" | "B" | "C"; from?: string; until?: string };
+export type MediaSet = { key: string; label: string; images: string[]; previews: string[]; message: string; segment?: string; promo?: string; liveLeft?: boolean; invite?: boolean; comeback?: "A" | "B" | "C"; from?: string; until?: string; segmentLabel?: string };
 
 const set = (key: string, label: string, dir: string, n: number, size: string, message: string, segment?: string): MediaSet => ({
   key, label, message, segment,
@@ -29,6 +29,29 @@ const HACA_MSG = `✨ HArmonyCa (HA + CaHA) ฟิลเลอร์ไฮบร
 
 แพทย์ประเมินโครงหน้าก่อนทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล
 กดจองคิว หรือพิมพ์ทักแชทนี้ได้เลยค่ะ`;
+
+export const SCULPTRA_MAINT_MSG = `✨ Sculptra Maintenance · สำหรับลูกค้าที่เคยทำ Sculptra กับหมอบาส
+
+💙 15,990.- / ขวด
+🎁 แถม Glow Recovery Treatment 1 ครั้ง + Red Light 1 ครั้ง
+
+⏰ ชำระเต็มจำนวนภายในวันนี้ (30 พ.ย.) เท่านั้น
+ชำระแล้วนัดวันฉีดกับทีมได้ตามสะดวกค่ะ
+
+แพทย์ประเมินก่อนฉีดทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · ใช้ร่วมกับโปรอื่นไม่ได้
+👉 กด "กดรับสิทธิ์" ในการ์ดด้านล่าง ทีมจะส่งยอดชำระให้ทันทีค่ะ`;
+
+export const STYLAGE_LIPS_MSG = `💋 NEW IN THAILAND · เปิดตัวฟิลเลอร์ปากตัวใหม่
+STYLAGE Special Lips จาก Vivacy ฝรั่งเศส
+Vinfinity เป็น 1 ใน 3 คลินิกแรกในประเทศไทย
+
+✨ โควตาพิเศษ: หมอบาสคัดเคสเพื่อนำเสนอในเวทีวิชาการนานาชาติ
+💙 9,990.- / 1 cc (ปกติ 18,990.-)
+จำนวนจำกัด {สิทธิ์} สิทธิ์ · ถึง 15 ธ.ค. หรือจนกว่าสิทธิ์จะหมด
+
+ผู้รับสิทธิ์ยินยอมให้บันทึกภาพก่อน–หลังเพื่องานวิชาการ
+แพทย์ประเมินก่อนฉีดทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · ใช้ร่วมกับโปรอื่นไม่ได้
+👉 กด "กดรับสิทธิ์" ในการ์ดด้านล่าง ระบบจะบอกทันทีว่าได้สิทธิ์ที่เท่าไรค่ะ`.replace("{สิทธิ์}", "10");
 
 const SCULPTRA_MSG = `✨ SCULPTRA 15,990.- / ขวด (ปกติ 24,995.-)
 เพียง 10 สิทธิ์ · 1–15 พ.ย. นี้ · คนละไม่เกิน 2 ขวด
@@ -100,6 +123,9 @@ export const MEDIA: MediaSet[] = [
   giftSet("11-25", "เปิดแล้ว! ปฏิทินของขวัญ สวยก่อนปีใหม่ (25 พ.ย. – 31 ธ.ค.) เปิดได้วันละ 1 กล่อง"), giftSet("12-01", "กล่องใหญ่ต้อนรับเดือนธันวา"),
   giftSet("12-12", "12.12 กล่องใหญ่"), giftSet("12-21", "กล่องใหญ่กลางเดือน"), giftSet("12-25", "Merry Christmas"), giftSet("12-31", "กล่องสุดท้ายของปี"),
   { ...set("friends-2611", "ชวนเพื่อนมาสวยด้วยกัน · ข้อความ + การ์ด (3 พ.ย. – 15 ธ.ค.)", "friends-2611", 1, "1x1", FRIENDS_MSG, "reachable=1"), invite: true, from: "2026-11-03T00:00:00+07:00", until: "2026-12-15T23:59:59+07:00" },
+  { ...set("stylage-lips-2612-card", "Stylage Special Lips 9,990 · เปิดตัว · การ์ดกดรับสิทธิ์ (10 สิทธิ์)", "stylage-lips-2612", 1, "1x1", STYLAGE_LIPS_MSG, "reachable=1"), promo: "stylage-lips-2612", from: "2026-11-30T00:00:00+07:00", until: "2026-12-15T23:59:59+07:00" },
+  { ...set("sculptra-maint-2611", "Sculptra Maintenance 15,990 · โทนคอรัล (เวอร์ชัน A)", "sculptra-maint-2611", 1, "1x1", SCULPTRA_MAINT_MSG, "treated_cat=%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B8%E0%B9%89%E0%B8%99%E0%B8%84%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B8%99&reachable=1"), segmentLabel: "เคยทำ Sculptra (กระตุ้นคอลลาเจน)", promo: "sculptra-maint-2611", from: "2026-11-30T00:00:00+07:00", until: "2026-11-30T23:59:59+07:00" },
+  { ...set("sculptra-maint-2611b", "Sculptra Maintenance 15,990 · โทนชมพูเบอร์รี (สีกล่อง Sculptra · เวอร์ชัน B)", "sculptra-maint-2611b", 1, "1x1", SCULPTRA_MAINT_MSG, "treated_cat=%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B8%E0%B9%89%E0%B8%99%E0%B8%84%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B8%99&reachable=1"), segmentLabel: "เคยทำ Sculptra (กระตุ้นคอลลาเจน)", promo: "sculptra-maint-2611", from: "2026-11-30T00:00:00+07:00", until: "2026-11-30T23:59:59+07:00" },
   { ...set("sculptra-2611-card", "Sculptra 15,990 · ข้อความ + การ์ดกดรับสิทธิ์ (10 สิทธิ์)", "sculptra-2611", 1, "1x1", SCULPTRA_MSG, "reachable=1"), promo: "sculptra-2611", from: "2026-11-01T00:00:00+07:00", until: "2026-11-15T23:59:59+07:00" },
   { ...set("sculptra-2611-r2", "Sculptra รอบ 2 · เหลือ X สิทธิ์ (ใส่ตัวเลขจริงตอนส่ง)", "sculptra-2611", 1, "1x1", SCULPTRA_R2, "reachable=1"), promo: "sculptra-2611", liveLeft: true, from: "2026-11-01T00:00:00+07:00", until: "2026-11-15T23:59:59+07:00" },
   { ...set("haca-2610-1x1", "HArmonyCa Early Bird (ถึง 31 ต.ค. 69) · 1:1", "haca-2610", 1, "1x1", HACA_MSG, "reachable=1"), until: "2026-10-31T23:59:59+07:00" },

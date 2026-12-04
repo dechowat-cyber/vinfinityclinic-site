@@ -10,6 +10,8 @@ export type ScheduledBroadcast = { id: string; set: string; at: string; until: s
 export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   // doctor 25 Nov 2026 00:55: "ตั้งบอร์ดแคสพรุ่งนี้เช้าอัตโนมัติ" — launch of the gift calendar, box 25 Nov (laser) closes 23:59 the same day
   { id: "gift-launch-2611-25", set: "gift-2611-25-card", at: "2026-11-25T10:00:00+07:00", until: "2026-11-25T12:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 25 พ.ย. 00:55)" },
+  // doctor 30 Nov 2026 11:47: "บอร์ดวันนี้ 14.00 เลยครับ" — Stylage Special Lips launch
+  { id: "stylage-lips-2611-30", set: "stylage-lips-2612-card", at: "2026-11-30T14:00:00+07:00", until: "2026-11-30T15:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 30 พ.ย. 11:47)" },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
