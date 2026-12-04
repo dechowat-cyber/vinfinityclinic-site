@@ -137,7 +137,7 @@ export default async function Segments({ searchParams }: { searchParams: Promise
                 href={`?${fq}${m ? `${fq ? "&" : ""}media=${m.key}` : ""}#send`}>{m ? m.label : "ไม่มีรูป"}</a>)}</div>
               {media && <><input type="hidden" name="media" value={media.key} />
                 <div className="row" style={{ marginTop: 8 }}>{media.previews.map((u) => <img key={u} src={u} alt="" style={{ width: 96, borderRadius: 8, border: "1px solid var(--line, #ddd)" }} />)}</div>
-                {media.segment && media.segment !== fq && <p className="muted" style={{ margin: "6px 0 0" }}>กลุ่มที่แนะนำสำหรับชุดนี้: <a href={`?${media.segment}&media=${media.key}#send`}>เคยทำผิว / สนใจงานผิว</a></p>}</>}
+                {media.segment && media.segment !== fq && <p className="muted" style={{ margin: "6px 0 0" }}>กลุ่มที่แนะนำสำหรับชุดนี้: <a href={`?${media.segment}&media=${media.key}#send`}>{media.segmentLabel ?? "เคยทำผิว / สนใจงานผิว"}</a></p>}</>}
             </div>
             <div className="field"><label>ชื่อแคมเปญ (ภายใน)</label><input name="campaign_name" placeholder="เช่น ชวนกลับ ต.ค." defaultValue={media ? media.label : ""} /></div>
             {media?.comeback && <p className="muted" style={{ margin: 0 }}>{"{ชื่อ}"} และ {"{ห่าง}"} ระบบใส่ชื่อลูกค้าและระยะเวลาที่ห่างหายให้รายคน · การ์ดมีกล่องของขวัญ ({"โบทูลินัม Standard 1 จุด เมื่อทำ 5,000+ ภายใน 30 วัน"}) ปุ่มเลือกวันนัดส่วนตัว และปุ่มชวนเพื่อน · ส่งกลุ่ม A ก่อน แล้ว B และ C (คนที่ได้ข้อความแล้วจะถูกตัดออกจากกลุ่มถัดไปเอง)</p>}

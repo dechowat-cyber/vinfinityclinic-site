@@ -1,12 +1,13 @@
 # seo agent
 
 ## Backlog (top = next)
+0a. Doctor to approve branch agent/seo-20261130 (layered-anatomy article TH+EN: ligaments stiffen, not loosen + link to the ligament article; EN hair article "best used as" → "used as").
 0b. EM Lift (new, promo to 30 Nov) is not on the site (/lifting/, /price/, kb.txt, llms.txt). Propose a branch (lifting section + price rows TH/EN) once the doctor gives the device name + Thai FDA wording; no result/duration/downtime claims.
 1. Content: TH+EN "ฟิลเลอร์ขมับ อุดร" page (/filler/temple/). 2026-11-02: NOT drafted — the site has only 3 sentences on temples (pages/filler.html table row + h3 "ฟิลเลอร์ขมับ และแก้มตอบ"), too thin to write a page from site facts without inventing. Need from the doctor (5 lines is enough): who suits it / not, usual amount range, which layer/technique in plain words, downtime, any consented temple PRE/POST case. Then build as branch agent/seo-<date> modelled on pages/filler-chin.html (CHIN_FAQ + crumb_ld + MedicalWebPage in build.py, EN twin in i18n_en.py).
 2. Ask doctor (strategy, do not change): titles/URLs use "โบท็อก" (brand-derived word) while the mission says toxin without brand names. Thai search volume is on "โบท็อก"; keep or switch to "ฉีดลดริ้วรอย/โบทูลินัมท็อกซิน"?
 3. Set up Google Search Console access so this agent can read real queries/impressions (Adspirer connector has a google_search_console tool — check if the account is linked). Meta/TikTok pixel IDs still empty in `window.VF`.
 4. Remaining TH meta descriptions 164–168 codepoints (home, lifting, dissolve page, same-filler article, price 165 incl. prices) — fine visually, trim only if Search Console shows truncation.
-5. Remaining long titles (visible chars, tone marks not counted): TH 62–67 (pn article 67, layered 66, price 65, safety 65, doctor 65). EN 61–67 (skin-booster 67, lips 66). Trim only if Search Console shows truncation.
+5. Remaining long titles (visible chars, tone marks not counted): TH 62–67 (pn article 67, layered 66, price 65, safety 65, doctor 65). EN 61–68 (skin-booster 67, lips 66, hair-evidence 68, hair 67, natural-filler 67). Trim only if Search Console shows truncation.
 6. Off-site: Thai SERPs for "ฟิลเลอร์ใต้ตา อุดรธานี" / "ฟิลเลอร์ขมับ อุดรธานี" dominated by HDmall; EN by WhatClinic/Thaiger. Hand to marketing agent: claim/verify listings (no paid ads).
 7. EN "botox Udon Thani"/"anti-wrinkle Udon Thani" — check SERPs, consider after temple page.
 8. Lao (LO) pages do not exist yet — build only has TH/EN. If Vientiane patients matter, plan /lo/ with hreflang lo.
@@ -76,3 +77,12 @@
 - Expired promo check: no "15,990" (Sculptra) anywhere on built pages / kb.txt / llms.txt. EM Lift still absent from site (backlog 0b, waits for device + FDA wording).
 - Live: production dpl_46S9uUPwMghdGZcnMReXUUCypJWY (commit cf4db45) READY; /articles/ligament-lift-injection/ 200 with title, canonical, hreflang th/en/x-default, 4 JSON-LD blocks.
 - Weekly page proposal: none — temple page still waits for the doctor's 5 lines (backlog 1), EM Lift for device/FDA wording (backlog 0b). LO pages still none (backlog 8).
+
+### 2026-11-30
+- Rebuild on main (8284674, shallow clone): `python3 build.py` → 0 file changes; sitemap 56 URLs (hair + hair-evidence + natural-filler added since 11-23), xmllint OK.
+- Audit of built pages: 58 HTML files, 356 images (0 missing alt), 0 duplicate titles/descriptions, all JSON-LD parses, canonical + hreflang th/en/x-default on every indexable page, 1 H1 per page, 0 broken internal links/assets (2 false positives: 404 has no description; JS string in /menu/), every sitemap URL exists, robots.txt OK (AI bots allowed). Largest assets unchanged: vivacy-paris.jpg 310 KB, gain-2021-trophy.jpg 280 KB (JPG fallbacks). No technical fix needed on main.
+- New pages checked: /hair/ TH title 47 / EN 67 visible chars; /articles/hair-loss-treatment-evidence/ TH 51 / EN 68; /articles/natural-looking-filler/ TH 57 / EN 67 — EN over 60 added to backlog 5 (trim only if Search Console shows truncation).
+- Banned-word sweep of new pages: EN hair article "PRP is best used as an add-on" → fixed on branch; "61–100%" = study statistic (kept); "Best Result on Difficult Case" = past award name in Physician JSON-LD (kept, backlog 10).
+- Weekly content proposal: branch agent/seo-20261130 (56cda94) — /articles/layered-injection-anatomy/ TH+EN now says ligaments stiffen rather than loosen, with a link to /articles/facial-ligaments-aging/ (closes marketing backlog 2d once approved). Not merged.
+- Live: production dpl_gAN7V6BzbW6Ldpa8koUQmNvnCnFf (commit 8284674) READY; /articles/hair-loss-treatment-evidence/ 200 with title, canonical, hreflang, 4 JSON-LD blocks. Temple page (backlog 1) and EM Lift section (0b) still wait for the doctor. LO pages still none (backlog 8).
+

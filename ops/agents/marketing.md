@@ -2,7 +2,7 @@
 
 Plans and prepares organic posts only (FB / IG / TikTok / LINE). Never posts, never sends broadcasts, never touches ads.
 Graphic style for every brief: real photo + dark navy gradient (#0B142E → #1A326B) + small text footer credit "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band.
-Running promotions (updated 2026-11-25): (a) Gift calendar "ปฏิทินของขวัญ สวยก่อนปีใหม่" (line-app/lib/gifts.ts, 25 Nov – 31 Dec 2026, one box per day, same offer for everyone that day, not a lucky draw; seats limited per day, claim that day, use by 31 Jan 2027; page vinfinityclinic.com/gifts). Posts may name only TODAY's box — never reveal future days' gifts (the bot doesn't either); services written as "โปรแกรม…"; always add conditions + "ใช้ร่วมกับโปรอื่นไม่ได้". "โปรเดือนนี้" now shows the running ones. (b) EM Lift Early Bird (promos.ts key emlift-2611, 15–30 Nov 2026) — 4,500 ฿ per area per session (regular 5,990), 4-session course 18,000 ฿ per area (regular 23,960); promo posts end with the โปรเดือนนี้ CTA (the bot shows EM Lift for it). See the EM Lift brief at the end of this file: no specific results, duration or downtime claims.
+Running promotions (updated 2026-12-01): (c) NEW since 30 Nov 11:45 — Stylage Special Lips launch (promos.ts key stylage-lips-2612, 30 Nov – 15 Dec 2026): 9,990 ฿ / 1 cc (promos.ts says "ปกติ 18,990"), 10 places, 48 h hold, client agrees to PRE/POST photos for academic use, not combined with other promos; LINE broadcast went out 30 Nov 14:00. Bot answers lip/stylage words and "โปรเดือนนี้". Caution: /price/ and /filler/lips/ say lip filler starts at 9,990 ฿/cc, so do not print "ปกติ 18,990" in public posts until the doctor reconciles; "1 ใน 3 คลินิกแรกในไทย" is not verified — keep it out of public posts. Sculptra Maintenance (30 Nov only, private) is over. Earlier: (a) Gift calendar "ปฏิทินของขวัญ สวยก่อนปีใหม่" (line-app/lib/gifts.ts, 25 Nov – 31 Dec 2026, one box per day, same offer for everyone that day, not a lucky draw; seats limited per day, claim that day, use by 31 Jan 2027; page vinfinityclinic.com/gifts). Posts may name only TODAY's box — never reveal future days' gifts (the bot doesn't either); services written as "โปรแกรม…"; always add conditions + "ใช้ร่วมกับโปรอื่นไม่ได้". "โปรเดือนนี้" now shows the running ones. (b) EM Lift Early Bird (promos.ts key emlift-2611, 15–30 Nov 2026) — 4,500 ฿ per area per session (regular 5,990), 4-session course 18,000 ฿ per area (regular 23,960); promo posts end with the โปรเดือนนี้ CTA (the bot shows EM Lift for it). See the EM Lift brief at the end of this file: no specific results, duration or downtime claims.
 Standing price (not a promo): Vitaran (PN skin booster) — 1 box 9,990 ฿ · 4+ boxes 8,990 ฿/box · 2 cc/box (matches /price/).
 Promotion 1–15 Nov 2026 (doctor approved 2026-10-31): Sculptra 15,990 ฿/vial (regular 24,995), only 10 places, max 2 vials/person, not combined with other promos/packages; place is held 48 h until the person books. Defined in line-app/lib/promos.ts (key sculptra-2611). Every post about it should end with the call to action "ทักไลน์ @vinfinityclinic พิมพ์ “โปรเดือนนี้” หรือกดเมนู 🎁 โปรเดือนนี้" — the bot answers that for free and shows the live seat counter. HArmonyCa Early Bird ended 31 Oct.
 LINE broadcast plan (doctor upgraded the LINE OA plan on 2 Nov, quota no longer the limit): Mon 2 Nov 12:00 — Sculptra text + claim card to all friends (media set "Sculptra 15,990 · ข้อความ + การ์ดกดรับสิทธิ์"). UPDATE 2 Nov 23:47 (doctor): two broadcasts sent, 8 of 10 places taken on day 1. Round 2 moved to Wed 4 Nov ~12:30 (after the 48 h holds from Monday expire, so the live number is true) — only if places are left. Once 10 are taken: no more Sculptra posts at 15,990; collect a waitlist for a later batch. (was: Fri 6 Nov ~12:00 — round 2 "เหลืออีก X สิทธิ์" (media set "Sculptra รอบ 2", the number is filled in live; the system refuses if all 10 are taken). Not on Tuesdays (clinic closed). In the daily report, remind the doctor of the next broadcast slot the day before.
@@ -13,18 +13,20 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Fri 25 Dec are DRAFT READY (Draft 29 = PN reel). Next run: add Sun 27 Dec slot — candidates: New Year closing-hours Story once the doctor gives holiday hours (not verified), or gift-calendar "last days" Story (today's box only, no future gift). Dec slots may add the gift-calendar line + โปรเดือนนี้ CTA.
+2. All slots to Fri 8 Jan 2027 are DRAFT READY (Draft 36 = skincare-after-injection reel). Next run: add Sun 10 Jan / Wed 13 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Note: there is no /articles/collagen-stimulators/ page — the collagen-stimulator article is /articles/sculptra-ellanse-vs-ha-filler/.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
-3. Sculptra promo ended Sun 15 Nov 23:59 — never quote 15,990 again. "โปรเดือนนี้" shows EM Lift to 30 Nov (last-call Story = Draft 21). Check promos.ts for a December promo before 1 Dec; from 1 Dec never quote 4,500 / 18,000 as Early Bird.
+1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
+3. EM Lift Early Bird ended 30 Nov — never quote 4,500 / 18,000 (regular 5,990/area/session). Sculptra 15,990 ended 15 Nov — never quote. December running promos = gift calendar + Stylage Special Lips (to 15 Dec) + referral (to 15 Dec).
+2d. Doctor to approve branch agent/seo-20261130 (30 Nov): /articles/layered-injection-anatomy/ TH+EN now says ligaments stiffen, not loosen (matches the ligament articles). Remove this item once merged.
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = tear-trough types or skincare-after-injection (ligaments Draft 11, layers Draft 18, PN Draft 29 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = filler-long-term or dissolve-filler (ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
-## 2-week content calendar (1 Nov – 25 Dec 2026)
+## 2-week content calendar (1 Nov – 30 Dec 2026)
 Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day off — dates unchanged). Clinic closed Tuesdays.
 | Date | Channel | Topic | Hook | CTA | Asset |
 |---|---|---|---|---|---|
@@ -47,6 +49,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Sat 28 Nov | FB + IG Story | EM Lift Early Bird last call (ends Mon 30 Nov; no "last chance" pressure wording, no result claims) — DRAFT READY (Draft 21) | "Early Bird ถึง 30 พ.ย." | ทักไลน์ พิมพ์ “โปรเดือนนี้” | emlift-2611 card image |
 | Sun 29 Nov | FB + IG | Vitaran PN cool-season skin (prices from /price/: 9,990 · 4+ boxes 8,990/box) — DRAFT READY (Draft 16) | "ลมหนาวมา ผิวแห้งง่าย" | LINE ประเมินผิว | treatment.jpg |
 | Wed 2 Dec | FB + IG carousel | Authority: "The Filler Architect" plans by layer — face has 5 layers (from /articles/layered-injection-anatomy/) — DRAFT READY (Draft 17) | "หน้าเรามี 5 ชั้น หมอวางแผนทีละชั้น" | /articles/layered-injection-anatomy + LINE | articles/facial-anatomy-5-layers.jpg |
+| Thu 3 Dec | FB + IG feed (+ Story) | Stylage Special Lips launch — 9,990 ฿/cc · 10 places · to 15 Dec (promos.ts stylage-lips-2612) — DRAFT READY (Draft 34), NEEDS DOCTOR OK (regular-price line + "first 3 clinics" claim left out) | "ฟิลเลอร์ปากตัวใหม่ จาก Vivacy ฝรั่งเศส" | ทักไลน์ พิมพ์ “โปรเดือนนี้” / เมนู 🎁 | Story: line-app/public/campaign/stylage-lips-2612/1-1x1.jpg · feed: assets/img/vivacy-paris.jpg or treatment.jpg |
 | Fri 4 Dec | TikTok / Reels + FB | "หน้านิ่งสวย แต่ยิ้มแล้วแปลก" — gel firmness vs layer (from /articles/layered-injection-anatomy/), 20 s — DRAFT READY (Draft 18) | "หน้านิ่งสวย แต่ยิ้มแล้วแปลก เพราะอะไร" | /articles/layered-injection-anatomy + LINE | doctor talking-head (team films) + articles/facial-anatomy-5-layers.jpg |
 | Sun 6 Dec | FB + IG carousel | Filler safety by evidence — 5 questions to ask before filler (from /articles/filler-safety-evidence/; no December promo in promos.ts on 15 Nov) — DRAFT READY (Draft 19) | "ก่อนฉีดฟิลเลอร์ ถามหมอ 5 ข้อนี้" | /articles/filler-safety-evidence + LINE | articles/filler-safety-vascular-midface.jpg |
 | Wed 9 Dec | FB + IG (EN-first) | Foreign patients: "Visiting the Expo? See the doctor in English" — 4 steps to book from photos (Expo runs to 14 Mar 2027) — DRAFT READY (Draft 22) | "In Udon Thani for the Expo? See an aesthetic doctor in English." | Messenger + LINE | reception.jpg |
@@ -57,6 +60,12 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Sun 20 Dec | FB + IG carousel | Evergreen year-end: filler stays longer than you think — MRI found it ≥2 years in all 33 people; check before a "top-up" (from /articles/filler-long-term/; no December promo in promos.ts on 24 Nov) — DRAFT READY (Draft 27) | "ฟิลเลอร์ที่ฉีดไว้ ยังอยู่ไหม ก่อนเติมรอบใหม่" | /articles/filler-long-term + LINE ส่งรูป + ประวัติการฉีด | articles/filler-mri-longevity-timeline.jpg |
 | Wed 23 Dec | FB + IG feed (+ Story) | Gift calendar "ปฏิทินของขวัญ สวยก่อนปีใหม่" — 9 days left, today's box only, no future gifts named (gifts.ts) — DRAFT READY (Draft 28; also usable as a Story any day 26 Nov–30 Dec) | "เปิดกล่องของขวัญวันนี้หรือยัง" | ทักไลน์ พิมพ์ “โปรเดือนนี้” / เมนู 🎁 + vinfinityclinic.com/gifts | clinic-lounge.jpg (feed) · assets/img/gift-calendar.jpg (Story) |
 | Fri 25 Dec | TikTok / Reels + FB | PN gel vs liquid — "which PN works better?" 4 questions to ask before PN, 25 s (backlog 6, from /articles/pn-molecular-weight/; no price, no brand) — DRAFT READY (Draft 29) | "PN ยี่ห้อไหนได้ผลกว่า? ถามหมอ 4 ข้อนี้ก่อน" | /articles/pn-molecular-weight + LINE ประเมินผิว | doctor talking-head (team films) + articles/pn-hmw-lmw-polynucleotide.jpg |
+| Sun 27 Dec | FB + IG Story (+ LINE VOOM) | Gift calendar — still open to 31 Dec; today's box only (team fills it in from the page that morning), no future box named, no countdown (gifts.ts) — DRAFT READY (Draft 30) | "กล่องของขวัญวันนี้ เปิดแล้ว" | ทักไลน์ พิมพ์ “โปรเดือนนี้” / เมนู 🎁 + vinfinityclinic.com/gifts | assets/img/gift-calendar.jpg + clinic-lounge.jpg |
+| Wed 30 Dec | FB + IG carousel | Year-end evergreen: "plan your 2027 face by timeline" — HA vs Sculptra vs Ellansé: when you see it, how many sessions, can it be dissolved (from /articles/sculptra-ellanse-vs-ha-filler/; no price, no promo) — DRAFT READY (Draft 31) | "อยากสวยทันงานปีหน้า ต้องเริ่มเมื่อไหร่" | /articles/sculptra-ellanse-vs-ha-filler + LINE ส่งรูป | articles/sculptra-ellanse-ha-filler-timeline.jpg + treatment.jpg |
+| Fri 1 Jan 2027 | FB + IG carousel | New Year evergreen: natural-looking filler — 5 principles (from /articles/natural-looking-filler/, live since 29 Nov); gift calendar over, claimed boxes usable to 31 Jan 2027; no price, no promo, no opening-hours claim (holiday hours not verified) — DRAFT READY (Draft 32) | "ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก" | /articles/natural-looking-filler + LINE ส่งรูป | articles/natural-looking-filler-principles.jpg |
+| Sun 3 Jan 2027 | FB + IG carousel | New-year evergreen, new service: thinning hair — what the research shows (from /articles/hair-loss-treatment-evidence/ + /hair/, live since 29 Nov); no drug brand/generic names in the post (prescription medicines may not be advertised to the public), no price, no promo — DRAFT READY (Draft 33) | "ผมบาง รักษาอะไรได้ผลจริง" | /articles/hair-loss-treatment-evidence + LINE ส่งรูปหนังศีรษะ | articles/hair-follicle-miniaturisation-timeline.jpg + hair-loss-treatment-evidence-map.jpg |
+| Wed 6 Jan 2027 | TikTok / Reels + FB (20–25 s) | Tear-trough: "ดึงผิวใต้ตา 3 วินาที" self-check — 5 look-alike types, which ones filler helps (backlog 6, from /articles/tear-trough-filler-candidates/); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned in the reel); no price, no promo, no PRE/POST in the reel — DRAFT READY (Draft 35) | "ใต้ตาคล้ำ ลองดึงผิวเบา ๆ ดูก่อน" | /articles/tear-trough-filler-candidates/ + LINE ส่งรูป | doctor talking-head (team films) + articles/tear-trough-types-filler-candidate.jpg |
+| Fri 8 Jan 2027 | TikTok / Reels + FB (20–25 s) | New-year skincare reset: "ฉีดฟิลเลอร์/สกินบูสเตอร์ แล้วกลับไปทาเรตินอลได้เมื่อไหร่" — what to keep, what to pause, when to call the clinic (backlog 6, from /articles/skincare-routine-filler-botox/); no toxin mention, no price, no promo, no PRE/POST — DRAFT READY (Draft 36) | "ฉีดหน้าแล้ว เรตินอลต้องงดนานแค่ไหน" | /articles/skincare-routine-filler-botox/ + LINE ส่งรายชื่อสกินแคร์ | doctor talking-head (team films) + articles/skincare-before-after-injection.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -610,7 +619,7 @@ Graphic brief: 1080×1350. Real photo assets/img/treatment.jpg, dark navy gradie
 TH caption:
 หน้าเรามี 5 ชั้น ทำไมหมอวางแผนทีละชั้น? 🏛️
 จากผิวลงไปถึงกระดูก ใบหน้าเรียงเป็นชั้น: ผิวหนัง · ไขมันชั้นตื้น · SMAS (พังผืดกับกล้ามเนื้อ) · ไขมันชั้นลึกกับเอ็นยึด · กระดูก
-เมื่ออายุมากขึ้น ทุกชั้นเปลี่ยนไปพร้อมกัน กระดูกบางลง ไขมันชั้นลึกยุบ เอ็นยึดหย่อน ผิวด้านบนจึงตกตาม
+เมื่ออายุมากขึ้น ทุกชั้นเปลี่ยนไปพร้อมกัน กระดูกบางลง ไขมันชั้นลึกยุบ ผิวด้านบนจึงตกตาม
 
 • ไขมันชั้นลึกทำหน้าที่ค้ำโครง ไขมันชั้นตื้นขยับตามสีหน้า
 • เจลแต่ละชนิดแข็งและยืดหยุ่นต่างกัน เจลที่แข็งเหมาะกับชั้นลึก ถ้าวางในชั้นตื้น หน้าอาจดูเต็มเกินไปเวลายิ้ม
@@ -1030,3 +1039,236 @@ EN caption:
 Hashtags: #PN #สกินบูสเตอร์ #Polynucleotide #SalmonDNA #VinfinityClinic #คลินิกอุดร #อุดรธานี #SkinBooster #UdonThani
 Alt text: คุณหมออธิบายความต่างของ PN ชนิดเจลและชนิดน้ำ พร้อมกราฟิกสาย DNA ยาวและสั้น / The doctor explains the difference between gel and liquid PN, with a graphic of long and short DNA chains.
 Graphic brief: 9:16 1080×1920. Real footage of the doctor in the treatment room (assets/img/treatment.jpg as cover frame if no video), dark navy gradient (#0B142E → #1A326B) on the lower third for silver #EEF2F8 text; insert article graphic assets/img/articles/pn-hmw-lmw-polynucleotide.jpg at 3–10 s. Small text footer credit throughout: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no product brand names, no price, no before/after, no Christmas discount invented.
+
+### 2026-11-27
+- Friday: Marketing light + Branding deep area. Production dpl_4NicbLbTZyEFJj4TUHUUyVHrvZKN (commit 46a2787, Meta pixel) READY; /price/ renders 200 with title, canonical, hreflang, 4 JSON-LD blocks, gift bar. (vinfinityclinic.com itself is blocked by this run's network proxy, so the check used the production deployment URL.)
+- promos.ts / gifts.ts unchanged: EM Lift Early Bird to Mon 30 Nov 23:59, gift calendar to 31 Dec. No other December promo in promos.ts — from 1 Dec never quote 4,500 / 18,000 as Early Bird (except the gift-calendar box that day, if the box itself says so).
+- Today's slot Fri 27 Nov = Draft 15 (clinic checklist). Next slot Sat 28 Nov = Draft 21 (EM Lift Early Bird last call) — re-checked: prices match promos.ts emlift-2611, no banned words, no countdown; full TH caption in today's report.
+- Done: Draft 30 for Sun 27 Dec (gift-calendar Story) below. Calendar now runs to 27 Dec.
+
+#### Draft 30 — Sun 27 Dec · FB + IG Story (9:16, 2 frames) + LINE VOOM · Gift calendar still open to 31 Dec
+Frame 1 text: "🎁 ปฏิทินของขวัญ สวยก่อนปีใหม่" / "กล่องวันนี้ (27 ธ.ค.): [ชื่อของขวัญวันนี้ จากหน้า vinfinityclinic.com/gifts]" / "[เงื่อนไขของกล่องวันนี้ ตามที่เขียนในกล่อง]"
+Frame 2 text: "เปิดได้วันละ 1 กล่อง ถึง 31 ธ.ค." / "ทุกคนได้ของขวัญเดียวกัน ไม่ใช่การสุ่ม" / "คลินิกปิดวันอังคาร 29 ธ.ค." / link sticker → LINE @vinfinityclinic + chip "พิมพ์ “โปรเดือนนี้”"
+Team note: fill frame 1 on the morning of 27 Dec from the live page only (the doctor may change the schedule; never copy a box from gifts.ts in advance, never name tomorrow's box). If today's box has a "ฟรี" or discount, keep its written condition on the same frame.
+TH caption:
+🎁 ปฏิทินของขวัญ สวยก่อนปีใหม่ ยังเปิดอยู่ถึง 31 ธ.ค. นะคะ
+กล่องวันนี้คืออะไร เปิดดูได้ที่ vinfinityclinic.com/gifts หรือทักไลน์ได้เลย
+✔️ เปิดได้วันละ 1 กล่อง ทุกคนที่เปิดวันนั้นได้ของขวัญเดียวกัน ไม่ใช่การสุ่ม
+✔️ สิทธิ์มีจำนวนจำกัดต่อวัน กดรับได้เฉพาะวันนั้น คนละ 1 สิทธิ์ · เลือกวันนัดภายใน 48 ชม. · ใช้ได้ถึง 31 ม.ค. 70
+✔️ แพทย์ประเมินก่อนทุกครั้ง
+📍 Vinfinity Clinic อุดรธานี · นพ.เดโชวัต พรมดา (ว.48943) · ปิดวันอังคาร 29 ธ.ค. · วันเวลาเปิดช่วงปีใหม่ สอบถามทาง LINE
+ใช้ร่วมกับโปรโมชั่น/แพ็กเกจอื่นไม่ได้ · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+ทักไลน์ @vinfinityclinic พิมพ์ “โปรเดือนนี้” หรือกดเมนู 🎁 โปรเดือนนี้
+
+EN caption:
+Our year-end gift calendar is open until 31 Dec: one box a day, the same gift for everyone who opens it that day — not a lucky draw. See today's box at vinfinityclinic.com/gifts. Places are limited each day, one per person, claimed in LINE that day; book within 48 hours and use by 31 Jan 2027. The doctor assesses you first every time. Closed Tuesday 29 Dec; ask us on LINE for New Year opening hours. Not combined with other promotions. Results vary from person to person. All procedures carry possible side effects. Consultations in English · LINE @vinfinityclinic · Messenger m.me/Vinfinity.Clinic
+
+Hashtags: #VinfinityClinic #ปฏิทินของขวัญ #สวยก่อนปีใหม่ #คลินิกอุดร #อุดรธานี #UdonThani
+Alt text: กราฟิกปฏิทินของขวัญของ Vinfinity Clinic บนพื้นน้ำเงินกรมท่า พร้อมข้อความ "เปิดได้วันละ 1 กล่อง ถึง 31 ธ.ค." / Vinfinity Clinic gift-calendar graphic on navy with the text "one box a day until 31 Dec".
+Graphic brief: 1080×1920, 2 frames. Frame 1: assets/img/gift-calendar.jpg (site graphic) top 55%, dark navy gradient (#0B142E → #1A326B) below, silver #EEF2F8 headline, today's box name + condition in #D5DDEE. Frame 2: real photo assets/img/clinic-lounge.jpg with the same gradient, three short lines + LINE link sticker. Small text footer credit on both: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ใช้ร่วมกับโปรอื่นไม่ได้". No white logo band, no countdown timer or "เหลืออีก X วัน", no "โอกาสสุดท้าย", no future box, no brand names, no before/after.
+
+### 2026-11-28
+- Saturday: Marketing light + live-site check only. vinfinityclinic.com is blocked by this run's network proxy, so the check used the production deployment (dpl_2K1WU1Hi4oTCDLBMqcz3U44QjxD8, commit 27248c3, READY): TH home and /en/ return 200 with title, canonical, hreflang, 3 JSON-LD blocks; /gifts/ redirects (307) to the LINE-app gift page as intended.
+- promos.ts / gifts.ts unchanged since 26 Nov: EM Lift Early Bird ends Mon 30 Nov 23:59; gift calendar to 31 Dec; no other December promo.
+- Today's slot Sat 28 Nov = Draft 21 (EM Lift last call). Next slot Sun 29 Nov = Draft 16 (Vitaran PN cool season) — re-checked: prices 9,990 / 4+ boxes 8,990 match /price/ and the standing price; no banned words; full TH caption in today's report.
+- Found: backlog pointed to /articles/collagen-stimulators/, which does not exist — corrected to /articles/sculptra-ellanse-vs-ha-filler/.
+- Done: Draft 31 for Wed 30 Dec (timeline carousel) below. Calendar now runs to 30 Dec.
+
+#### Draft 31 — Wed 30 Dec · FB + IG carousel (5 slides) · Plan your 2027 face by timeline
+Slide 1: "อยากสวยทันงานปีหน้า ต้องเริ่มเมื่อไหร่?" / "ฉีดเหมือนกัน แต่ใช้เวลาไม่เท่ากัน"
+Slide 2: "ฟิลเลอร์ HA" · เห็นรูปทรงหลังฉีด รอบวมยุบราว 2 สัปดาห์ · มักครั้งเดียว · สลายได้ด้วยเอนไซม์
+Slide 3: "Sculptra (PLLA)" · กระตุ้นให้ผิวสร้างคอลลาเจนเอง ค่อย ๆ ชัดในหลายสัปดาห์ถึงหลายเดือน · มัก 2–4 ครั้ง ห่างกัน 4–6 สัปดาห์ · สลายไม่ได้
+Slide 4: "Ellansé (PCL)" · ได้ปริมาตรบางส่วนจากเจล แล้วคอลลาเจนค่อย ๆ ก่อตัว · เลี่ยงปาก หว่างคิ้ว รอบตา · สลายไม่ได้
+Slide 5: "ฉีดครั้งแรก มักเริ่มจาก HA ที่แก้ไขได้ก่อน" / "ส่งรูปให้คุณหมอวางแผนตามวันงานของคุณ" / LINE @vinfinityclinic
+TH caption:
+ปีใหม่นี้มีงานแต่ง รับปริญญา หรือทริปสำคัญรออยู่ไหมคะ? 🗓️
+ฟิลเลอร์ HA, Sculptra และ Ellansé ฉีดเหมือนกัน แต่ใช้เวลาให้เห็นผลไม่เท่ากัน
+• ฟิลเลอร์ HA: เห็นรูปทรงหลังฉีด รอบวมยุบราว 2 สัปดาห์ มักทำครั้งเดียว และสลายได้ด้วยเอนไซม์ถ้าไม่พอใจ
+• Sculptra (PLLA): กระตุ้นให้ผิวสร้างคอลลาเจนเอง ผลค่อย ๆ ชัดในหลายสัปดาห์ถึงหลายเดือน มักทำ 2–4 ครั้ง ห่างกัน 4–6 สัปดาห์ สลายด้วยเอนไซม์ไม่ได้
+• Ellansé (PCL): ได้ปริมาตรบางส่วนจากเจล แล้วคอลลาเจนค่อย ๆ ก่อตัวรอบอนุภาค สลายด้วยเอนไซม์ไม่ได้ จึงเลี่ยงปาก หว่างคิ้ว และรอบดวงตา
+ถ้าอยากเห็นผลทันวันงาน ควรวางแผนล่วงหน้า และเผื่อเวลาให้รอบวมยุบ
+คนที่ฉีดครั้งแรกมักเริ่มจาก HA ที่แก้ไขได้ก่อน หลายแผนใช้มากกว่าหนึ่งชนิด วางคนละชั้นตามการประเมิน
+อ่านฉบับเต็มพร้อมเอกสารอ้างอิง: vinfinityclinic.com/articles/sculptra-ellanse-vs-ha-filler/
+💬 ส่งรูปหน้าตรงและวันงานของคุณทาง LINE @vinfinityclinic ให้คุณหมอช่วยวางแผน
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · ปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Big event in 2027 — a wedding, a graduation, a trip? HA filler, Sculptra and Ellansé are all injected, but they take different amounts of time. HA filler: shape is visible after the injection, swelling settles in about 2 weeks, usually one session, and it can be dissolved with an enzyme. Sculptra (PLLA): your skin builds its own collagen gradually over weeks to months, usually 2–4 sessions 4–6 weeks apart; it cannot be dissolved. Ellansé (PCL): some volume from the gel, then collagen forms gradually; it cannot be dissolved, so lips, between the brows and around the eyes are avoided. First-timers usually start with HA, which can be corrected. Send a front-facing photo and your event date and the doctor will plan around it. Full article (Thai, with references): vinfinityclinic.com/articles/sculptra-ellanse-vs-ha-filler/ · Dr. Dechowat Promda (license 48943) · consultations in English · LINE @vinfinityclinic · Messenger m.me/Vinfinity.Clinic · closed Tuesdays. Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ฟิลเลอร์ #Sculptra #Ellanse #กระตุ้นคอลลาเจน #VinfinityClinic #คลินิกอุดร #อุดรธานี #CollagenStimulator #UdonThani
+Alt text: แผนภาพเทียบเวลาที่เห็นผลของฟิลเลอร์ HA, Sculptra และ Ellansé บนพื้นน้ำเงินกรมท่า / Diagram comparing when results show for HA filler, Sculptra and Ellansé, on a navy background.
+Graphic brief: 1080×1350, 5 slides. Slide 1 real photo assets/img/treatment.jpg with dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slides 2–4: article graphic assets/img/articles/sculptra-ellanse-ha-filler-timeline.jpg cropped to the matching column, navy gradient band for 3 short lines each in #D5DDEE. Slide 5: assets/img/reception.jpg + gradient + CTA. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no price, no promo, no before/after, no "ทันที" result claim, no Galderma branding.
+
+### 2026-11-29
+- Sunday: Marketing light + live-site check. Production dpl_G6GHT39EDarqBEHW49WckByHsYW6 (commit 40cb0c4, natural-looking filler article) READY: TH home 200 (title, canonical, 3 JSON-LD, gift bar, footer); new /articles/natural-looking-filler/ 200 with title, canonical, hreflang TH/EN, 5 JSON-LD blocks incl. FAQPage + Article. (vinfinityclinic.com itself is blocked by this run's proxy, checked via the deployment URL.)
+- promos.ts / gifts.ts unchanged since df1d42a: EM Lift Early Bird ends Mon 30 Nov 23:59; gift calendar to 31 Dec; no other December promo. From Tue 1 Dec never quote 4,500 / 18,000 as Early Bird.
+- Today's slot Sun 29 Nov = Draft 16 (Vitaran cool season). Next slot Wed 2 Dec = Draft 17 (5 layers carousel) — re-checked; removed "เอ็นยึดหย่อน" from its TH caption because the site's own ligament articles say ligaments stiffen rather than loosen. Full TH caption in today's report.
+- Found: /articles/layered-injection-anatomy/ still says ligaments loosen with age — contradicts /articles/facial-ligaments-aging/ and /articles/ligament-lift-injection/. Patient-facing wording → backlog 2d for a branch, not changed on main.
+- Done: Draft 32 for Fri 1 Jan 2027 (natural-looking filler carousel) below — facts only from /articles/natural-looking-filler/. Calendar now runs to 1 Jan 2027.
+- No market watch (Mondays only). No LINE broadcast planned for tomorrow per this file (EM Lift LINE last call was set for Sun 29 Nov in the 24 Nov log — the doctor/team runs it).
+
+#### Draft 32 — Fri 1 Jan 2027 · FB + IG carousel (5 slides, 1080×1350) · Natural-looking filler, 5 principles
+TH caption:
+ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก ✨
+“งานละมุน” คือหน้าที่คนรอบตัวบอกว่าดูสดชื่นขึ้น แต่ดูไม่ออกว่าไปทำอะไรมา ไม่ได้มาจากการฉีดน้อยอย่างเดียว แต่มาจากการเลือกจุด เลือกชั้น และรู้ว่าควรหยุดตรงไหน
+
+หน้าที่ดูเหมือนทำมา มักเกิดจาก เติมเกิน วางผิดชั้น เลือกเนื้อเจลไม่เข้ากับจุด หรือเติมซ้ำโดยไม่ประเมินเจลเดิมที่ยังอยู่
+
+หลัก 5 ข้อของงานละมุน
+1️⃣ อ่านใบหน้าทีละชั้นก่อนฉีด
+2️⃣ เริ่มจากโครงที่รองรับ เช่น ขมับ แก้มส่วนบน คาง แล้วค่อยเก็บรายละเอียด
+3️⃣ เติมให้สมดุลทั้งชั้นตื้นและชั้นลึกของกลางหน้า
+4️⃣ ใช้เท่าที่จำเป็น ดูหน้าทั้งตอนนิ่ง ตอนยิ้ม และตอนพูด
+5️⃣ นัดดูผลราว 2 สัปดาห์ ก่อนตัดสินใจเติมเพิ่ม
+
+สำหรับบางคน คำตอบคือ “ยังไม่ต้องเติม” หรือควรสลายของเดิมบางส่วนก่อน หมอจะบอกตรง ๆ
+🎁 ใครเปิดกล่องของขวัญปีใหม่ไว้แล้ว ใช้สิทธิ์ได้ถึง 31 ม.ค. 2570 ตามเงื่อนไขของแต่ละกล่อง
+📖 อ่านพร้อมเอกสารอ้างอิง: vinfinityclinic.com/articles/natural-looking-filler/
+💬 ทัก LINE @vinfinityclinic ส่งรูปหน้าตรง เอียง 45° และด้านข้าง ให้ นพ.เดโชวัต พรมดา (ว.48943) ประเมินเบื้องต้น · 📞 082-462-2963
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+New year, fresher face — without anyone telling what you had done. "Natural-looking" filler isn't just about using less: it comes from choosing the right point, the right layer, and knowing when to stop. Overdone results usually come from overfilling, the wrong layer, a gel that doesn't suit the area, or topping up without checking the filler that is still there. Our 5 principles: read the face layer by layer · support the structure first (temple, upper cheek, chin) · balance superficial and deep midface · use only what's needed, checking at rest, smiling and talking · review at about 2 weeks before adding more. Sometimes the answer is "not yet". Already claimed a gift-calendar box? Use it by 31 Jan 2027 under its conditions. Read more: vinfinityclinic.com/en/articles/natural-looking-filler/ · Dr. Dechowat Promda (license 48943). Consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Results vary from person to person.
+
+Hashtags: #ฟิลเลอร์งานละมุน #TheFillerArchitect #VinfinityClinic #ฟิลเลอร์อุดร #คลินิกอุดร #อุดรธานี #NaturalLookingFiller #UdonThani
+Slides: 1 "ปีใหม่ อยากดูสดชื่น แบบไม่มีใครดูออก" (cover, article figure) · 2 "ทำไมบางคนดูเหมือนทำมา" (4 causes) · 3 principles 1–2 · 4 principles 3–5 · 5 "บางคนยังไม่ต้องเติม" + CTA LINE ส่งรูป.
+Alt text: ภาพเปรียบเทียบฟิลเลอร์ที่ดูเหมือนทำมา กับฟิลเลอร์งานละมุน ต่างกันที่จุดที่เติม ชั้นที่วาง ปริมาณ และการนัดดูผล / Comparison of overdone vs natural-looking filler: where it goes, which layer, how much, and a review visit.
+Graphic brief: 1080×1350, 5 slides. Image assets/img/articles/natural-looking-filler-principles.jpg on slide 1 (faded on 2–5) with a small "ภาพประกอบ / Illustration" label. Optional: a real clinic photo (clinic-lounge.jpg) behind slide 5. Dark navy gradient (#0B142E → #1A326B), silver #EEF2F8 headlines. No patient faces, no before/after, no product brand, no price, no fireworks clip-art. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band.
+Checks: no banned words (no ทันที / ถาวร / ไม่เจ็บ / เชี่ยวชาญ / ที่สุด); EN article URL exists in sitemap (hreflang en on the TH page); New Year opening hours not stated (not verified).
+
+### 2026-11-30
+- Monday: Marketing light + SEO deep. promos.ts / gifts.ts unchanged (last df1d42a): EM Lift Early Bird ends tonight 23:59; from Tue 1 Dec the gift calendar is the only running promo. Top note + backlog 3 updated.
+- Next slot Wed 2 Dec = Draft 17 (5 layers carousel), ready since 29 Nov — full TH caption in today's report. Its source article's ligament wording is now fixed on branch agent/seo-20261130 (waiting for the doctor); the caption already avoids the claim.
+- Done: Draft 33 for Sun 3 Jan 2027 (thinning hair, evidence) below — facts only from /articles/hair-loss-treatment-evidence/ and /hair/. Calendar now runs to 3 Jan 2027.
+- Market watch (web search): no Udon Thani clinic December promos surfaced (results = HDmall / Gowabi listings: B.Mee, The V-Sage, De Charm, Filler = Wandee LINE page; prices not checked). Trend headline: Country & Townhouse "Top aesthetic treatment trends for 2027" lists biostimulators and skin soothers — fits our Sculptra/PN education line; article not read in full (not verified beyond the headline).
+- Live: production dpl_gAN7V6BzbW6Ldpa8koUQmNvnCnFf (commit 8284674) READY; /articles/hair-loss-treatment-evidence/ 200 with gift bar, title, canonical, hreflang, 4 JSON-LD blocks.
+
+#### Draft 33 — Sun 3 Jan 2027 · FB + IG carousel (5 slides, 1080×1350) · Thinning hair: what actually works
+TH caption:
+ปีใหม่ เริ่มดูแลผมบางให้ถูกทาง 💇
+ผมบางจากพันธุกรรมและฮอร์โมน รากผมจะค่อย ๆ เล็กลงทีละรอบ เส้นผมจึงบางและสั้นลง การรักษาส่วนใหญ่ช่วยรากผมที่ยัง “เล็กลง” อยู่ได้ แต่ช่วยได้จำกัดในจุดที่ล้านเรียบมานาน เริ่มเร็วจึงมีผลมาก
+
+งานวิจัยบอกอะไรเรา
+1️⃣ ยาตามข้อบ่งชี้ ที่แพทย์สั่งหลังประเมิน ยังเป็นแกนหลัก
+2️⃣ แสงสีแดงและ PRP เป็นตัวเสริมคู่กับยา ไม่ใช่ใช้แทนยา
+3️⃣ เอ็กโซโซมยังอยู่ในขั้นต้น การศึกษายังเล็ก หมอจะบอกตามจริง
+4️⃣ ทุกวิธีต้องใช้เวลา เดือน 3–4 เริ่มเห็นเส้นเล็ก ประเมินชัดที่ 6–12 เดือน
+5️⃣ ผมร่วงบางแบบไม่ใช่ผมบางจากพันธุกรรม เช่น หลังเจ็บป่วย คลอดบุตร หรือเครียด ต้องแยกสาเหตุก่อนเสมอ
+
+ที่ Vinfinity เริ่มจากส่องกล้องหนังศีรษะ ถ่ายภาพ PRE มาตรฐาน แล้ววางแผน Hair Architecture 6 เดือน ติดตามผลทุกเดือน
+📖 อ่านพร้อมเอกสารอ้างอิง: vinfinityclinic.com/articles/hair-loss-treatment-evidence/
+💬 ทัก LINE @vinfinityclinic ส่งรูปกลางศีรษะ แสกผม และไรผมด้านหน้าในที่สว่าง ให้ นพ.เดโชวัต พรมดา (ว.48943) ดูเบื้องต้น · 📞 082-462-2963
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+New year, a proper plan for thinning hair. In pattern hair loss, follicles shrink a little with each growth cycle. Most treatments help follicles that are still shrinking, and help less where the scalp has been smooth for years — so starting early matters. What the research says: medicines prescribed after a doctor's assessment remain the core · red light and PRP are add-ons to medicine, not replacements · exosomes are still early-stage, with small studies · every option takes time: fine new hairs around months 3–4, a fair assessment at 6–12 months · some shedding isn't pattern hair loss at all (after illness, childbirth or stress), so the cause comes first. At Vinfinity we start with a scalp scope and standard PRE photos, then a 6-month Hair Architecture plan with monthly follow-up. Read more with references: vinfinityclinic.com/en/articles/hair-loss-treatment-evidence/ · Dr. Dechowat Promda (license 48943). Consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Results vary from person to person.
+
+Hashtags: #ผมบาง #ผมร่วง #รักษาผมบางอุดร #VinfinityClinic #คลินิกอุดร #อุดรธานี #HairLoss #UdonThani
+Slides: 1 "ผมบาง รักษาอะไรได้ผลจริง" (cover, follicle figure) · 2 "รากผมเล็กลงทีละรอบ เริ่มเร็วยิ่งดี" · 3 "แกนหลัก vs ตัวเสริม vs ยังทดลอง" (evidence-map figure) · 4 "ต้องรอนานแค่ไหน" (months 1–2 / 3–4 / 6–12) · 5 "แยกสาเหตุก่อน" + CTA LINE ส่งรูป.
+Alt text: แผนภาพรากผมที่ค่อย ๆ เล็กลง และช่วงเวลาที่เห็นการเปลี่ยนแปลงหลังเริ่มรักษา / Diagram of hair follicles gradually shrinking and when changes appear after starting treatment.
+Graphic brief: 1080×1350, 5 slides. Figures assets/img/articles/hair-follicle-miniaturisation-timeline.jpg (slide 1–2) and hair-loss-treatment-evidence-map.jpg (slide 3), small label "ภาพประกอบ / Illustration". Optional real clinic photo (treatment.jpg) behind slide 5. Dark navy gradient (#0B142E → #1A326B), silver #EEF2F8 headlines. No patient scalp PRE/POST (no consented hair case on the site), no drug names or boxes, no price. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band.
+Checks: no drug names (finasteride / minoxidil etc. stay in the article only — prescription medicines are not advertised in posts); no banned words; no "ปลูกผม"/regrowth promise; EN article URL exists (hreflang en). Clascoterone not mentioned (not approved in Thailand).
+
+
+### 2026-12-01
+- Tuesday: Marketing light + live-site check (no deep area). Clinic closed today.
+- Found: a new promotion went live after yesterday's run — Stylage Special Lips (promos.ts stylage-lips-2612, commit 93447a2, 30 Nov – 15 Dec, 9,990 ฿/cc, 10 places; broadcast 30 Nov 14:00 per 02bdadf). Top note, calendar and backlog 1b/3 updated. EM Lift Early Bird and Sculptra Maintenance are over.
+- Found (for the doctor, price not changed): /price/ and /filler/lips/ list lip filler "เริ่มต้น 9,990 บาท/cc", while the Stylage card says "ปกติ 18,990". A public "was 18,990" next to a site that says "from 9,990" can read as an inflated reference price. Also "1 ใน 3 คลินิกแรกในไทย" — not verified.
+- Done: Draft 34 (Thu 3 Dec, Stylage Special Lips organic post) below — without the regular price and without the "first 3 clinics" claim; needs the doctor's OK before posting.
+- Next slot Wed 2 Dec = Draft 17 (5 layers carousel), ready — full TH caption in today's report.
+- Live: production dpl_5oUmbp1ynZBy2sVsdjXE5RnT8X6j (commit 02bdadf) READY; /filler/lips/ 200 with gift bar, title, canonical, hreflang th/en/x-default, 5 JSON-LD blocks (fetched via Vercel; direct curl from this workspace is blocked by the proxy).
+
+#### Draft 34 — Thu 3 Dec · FB + IG feed (+ Story) · Stylage Special Lips launch (DOCTOR OK NEEDED)
+TH caption:
+ฟิลเลอร์ปากตัวใหม่ STYLAGE Special Lips จาก Vivacy ฝรั่งเศส มาถึง Vinfinity แล้ว 💋
+เจลที่ออกแบบมาสำหรับริมฝีปากโดยเฉพาะ ที่ Vinfinity หมอออกแบบรูปปากตามสัดส่วนใบหน้า ดูทั้งด้านหน้าและด้านข้าง เติมทีละน้อย แล้วนัดดูผลราว 2 สัปดาห์ก่อนตัดสินใจเติมเพิ่ม
+
+💙 โควตาเปิดตัว: 9,990 บาท / 1 cc
+• จำนวนจำกัด 10 สิทธิ์ ถึง 15 ธ.ค. 69 หรือจนกว่าสิทธิ์จะหมด
+• หมอบาสคัดเคสเพื่อนำเสนอในงานวิชาการ ผู้รับสิทธิ์ยินยอมให้บันทึกภาพ PRE / POST เพื่องานวิชาการ
+• กดรับสิทธิ์แล้วเลือกวันนัดภายใน 48 ชม. · ใช้ร่วมกับโปรอื่นไม่ได้
+
+ผลิตภัณฑ์ขึ้นทะเบียน อย. เปิดกล่องให้ตรวจต่อหน้า · แพทย์ประเมินก่อนฉีดทุกครั้ง
+ฉีดโดย นพ.เดโชวัต พรมดา (ว.48943) · 📞 082-462-2963
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+ทักไลน์ @vinfinityclinic พิมพ์ “โปรเดือนนี้” หรือกดเมนู 🎁 โปรเดือนนี้
+
+EN caption:
+New at Vinfinity: STYLAGE Special Lips, a lip filler by Vivacy (France). Dr. Dechowat Promda (license 48943) designs the lip shape to fit your face, front and profile, adds a little at a time and reviews at about 2 weeks before adding more. Launch quota: 9,990 THB per 1 cc, 10 places until 15 Dec 2026 or until taken. The doctor is selecting cases for academic presentations, so you agree to PRE/POST photos for academic use. Claim, then book within 48 hours; not combined with other offers. Registered with Thai FDA; box opened in front of you; doctor's assessment first. Consultations in English: LINE @vinfinityclinic (type "โปรเดือนนี้") or Messenger m.me/Vinfinity.Clinic. Results vary from person to person.
+
+Hashtags: #ฟิลเลอร์ปาก #ฟิลเลอร์ปากอุดร #Stylage #StylageSpecialLips #Vivacy #VinfinityClinic #คลินิกอุดร #อุดรธานี #LipFiller #UdonThani
+Alt text: ห้องทรีตเมนต์ของ Vinfinity Clinic พร้อมข้อความเปิดตัว STYLAGE Special Lips 9,990 บาทต่อ cc 10 สิทธิ์ ถึง 15 ธ.ค. / Vinfinity Clinic treatment room with launch text: STYLAGE Special Lips, 9,990 THB per cc, 10 places until 15 Dec.
+Graphic brief: Feed 1080×1350 — real photo assets/img/vivacy-paris.jpg (doctor with Vivacy, if the doctor is happy to use it) or treatment.jpg; dark navy gradient (#0B142E → #1A326B) from the bottom 55%; silver #EEF2F8 headline "STYLAGE Special Lips · ใหม่ที่ Vinfinity", sub "9,990.- / 1 cc · 10 สิทธิ์ · ถึง 15 ธ.ค." Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band. No "ปกติ 18,990" strike-through, no "1 ใน 3 คลินิกแรก", no lip PRE/POST (no consented lip case on the site). Story 9:16: reuse line-app/public/campaign/stylage-lips-2612/1-1x1.jpg on a navy background — but that card image may show the regular price; check it before posting.
+Checks: the Thai FDA (อย.) registration line for this specific product is NOT verified — doctor to confirm or delete that line before posting; no banned words; no result, duration or "pain" claims beyond the /filler/lips/ page; filler brand names are allowed (only toxin brands are banned); Vivacy is a current KOL role. Not for paid ads.
+
+### 2026-12-02
+- Wednesday: Marketing light + AEO deep. promos.ts / gifts.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec). Today's box per gifts.ts = Red Light programme (2 Dec) — Draft 28 usable as today's Story.
+- Today's slot Wed 2 Dec = Draft 17 (5 layers carousel) — re-checked: no banned words, no price; full TH caption in today's report. Next slot Thu 3 Dec = Draft 34 (Stylage) — still needs the doctor's OK on 3 points (backlog 1b); do not post without it.
+- Done: Draft 35 for Wed 6 Jan 2027 (tear-trough self-check reel) below — facts only from /articles/tear-trough-filler-candidates/ (5 types incl. vascular/thin skin, which Draft 3 left out). Calendar now runs to 6 Jan 2027.
+- No market watch (Mondays only).
+
+#### Draft 35 — Wed 6 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ดึงผิวใต้ตา 3 วินาที"
+Script (doctor talking-head, on-screen text in silver):
+0–3 s: "ใต้ตาคล้ำ ไม่ได้แปลว่าต้องเติมฟิลเลอร์ ลองดึงผิวใต้ตาเบา ๆ ดูก่อน"
+3–9 s: "สีจางลง → มักเป็นเงาจากร่อง · ยังเป็นสีน้ำตาล → เม็ดสี · สีม่วงชัดขึ้น → ผิวบาง เห็นเส้นเลือด"
+9–14 s: "มองขึ้นด้านบนแล้วนูนชัดขึ้น → อาจเป็นถุงไขมัน · บวมตอนเช้า ยุบตอนเย็น → บวมน้ำ" (graphic tear-trough-types-filler-candidate.jpg)
+14–20 s: "ฟิลเลอร์ช่วยได้ดีกับร่อง ช่วยจำกัดกับถุงไขมัน แทบไม่ช่วยเม็ดสี และมักทำให้บวมน้ำแย่ลง"
+20–25 s: "นี่แค่สังเกตเบื้องต้น ไม่ใช่การวินิจฉัย ส่งรูปให้หมอดูทาง LINE @vinfinityclinic"
+TH caption:
+ใต้ตาคล้ำ ลองดึงผิวเบา ๆ ดูก่อน 👀
+“ใต้ตาคล้ำ” ที่ดูคล้ายกัน ทางการแพทย์แยกได้ 5 แบบ และแต่ละแบบแก้คนละทาง
+
+✔️ ร่อง / เงาจากโครงสร้าง — ดึงผิวแล้วสีจางลง → ฟิลเลอร์ช่วยได้ดี
+➖ ถุงไขมันใต้ตา — มองขึ้นด้านบนแล้วนูนชัดขึ้น → ฟิลเลอร์ช่วยได้จำกัด
+➖ คล้ำจากเม็ดสี — ดึงผิวแล้วยังเป็นสีน้ำตาล → ฟิลเลอร์แทบไม่ช่วย ดูแลด้วยครีม เลเซอร์ และการดูแลผิว
+➖ ผิวบาง เห็นเส้นเลือด — ดึงแล้วสีม่วงชัดขึ้น → ช่วยได้บางส่วน ต้องประเมินความหนาผิวก่อน
+⚠️ บวมน้ำ — บวมมากตอนเช้า ยุบตอนเย็น → ฟิลเลอร์มักทำให้แย่ลง ต้องหาสาเหตุของการบวมก่อน
+
+หลายคนมีมากกว่าหนึ่งแบบในคนเดียวกัน วิธีนี้ใช้แยกคร่าว ๆ เท่านั้น ไม่ใช่การวินิจฉัย แพทย์ต้องดูจริงอีกครั้ง
+📖 อ่านฉบับเต็มพร้อมเอกสารอ้างอิง: vinfinityclinic.com/articles/tear-trough-filler-candidates/
+💬 ส่งรูปหน้าตรงในแสงธรรมชาติทาง LINE @vinfinityclinic ให้ นพ.เดโชวัต พรมดา (ว.48943) ดูเบื้องต้น · 📞 082-462-2963 · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Dark circles? Try a gentle 3-second pull before you think about filler. Look-alike under-eyes come in 5 types: a hollow/shadow (colour fades when you pull the skin) — filler can help; fat bags (bulge more when you look up) — filler helps only a little; brown pigment (colour stays) — filler barely helps, skincare or laser instead; thin skin with visible vessels (purple gets stronger) — partly, after checking skin thickness; fluid puffiness (worse in the morning) — filler often makes it worse. Many people have more than one type, and this is only a rough self-check, not a diagnosis. Full article: vinfinityclinic.com/en/articles/tear-trough-filler-candidates/ · Dr. Dechowat Promda (license 48943) · consultations in English · LINE @vinfinityclinic · Messenger m.me/Vinfinity.Clinic · closed Tuesdays. Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ใต้ตาคล้ำ #ใต้ตาโหล #ฟิลเลอร์ใต้ตา #VinfinityClinic #คลินิกอุดร #อุดรธานี #TearTrough #DarkCircles #UdonThani
+Alt text: คุณหมอสาธิตการดึงผิวใต้ตาเบา ๆ เพื่อแยกใต้ตาคล้ำ 5 แบบ พร้อมแผนภาพประกอบ / The doctor shows a gentle under-eye skin pull to tell apart 5 look-alike types of dark circles, with a diagram.
+Graphic brief: 9:16 1080×1920. Real footage of the doctor in the treatment room (cover frame assets/img/treatment.jpg if no video), dark navy gradient (#0B142E → #1A326B) on the lower third for silver #EEF2F8 text; insert assets/img/articles/tear-trough-types-filler-candidate.jpg at 9–14 s with a small "ภาพประกอบ / Illustration" label. Small text footer credit throughout: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no PRE/POST in the reel (Draft 3 carousel already used consented cases; reels get reshared more widely), no price, no promo, no product brands.
+Checks: no banned words (no ดีที่สุด/หายขาด/เห็นผลทันที/ไม่เจ็บ/เชี่ยวชาญ); every claim is in the article's table; "not a diagnosis" line kept; EN article exists.
+
+### 2026-12-03
+- Thursday: Marketing light + live-site check (no deep area). promos.ts / gifts.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec). Today's box per gifts.ts = off1000 (1,000 ฿ off a bill of 8,000+) — Draft 28 usable as today's Story.
+- Today's slot Thu 3 Dec = Draft 34 (Stylage Special Lips) — still waiting for the doctor's OK on backlog 1b (FDA line, regular-price mismatch, "first 3 clinics"); do not post without it. Next ready slot without open questions: Fri 4 Dec = Draft 18 (gel firmness vs layer reel) — full TH caption in today's report.
+- Done: Draft 36 for Fri 8 Jan 2027 (skincare-after-injection reel) below — facts only from /articles/skincare-routine-filler-botox/ (2025 ASJ Open Forum consensus; 2026 J Cosmet Dermatol consensus). Toxin left out on purpose (no toxin names in copy). Calendar now runs to 8 Jan 2027.
+- Live: production dpl_2yp9ankHFNTnpNPmKVTBxTDhZDh4 (commit 34b0985) READY; / 200 (title OK, gift bar present), /en/ 200 (title OK), /gifts 307 → LINE app gifts page (expected). Fetched via Vercel; direct curl is blocked by the proxy.
+- No market watch (Mondays only).
+
+#### Draft 36 — Fri 8 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ฉีดหน้าแล้ว เรตินอลต้องงดนานแค่ไหน"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "ฉีดฟิลเลอร์หรือสกินบูสเตอร์แล้ว เรตินอลต้องงดนานแค่ไหน?"
+3–10 s: "การฉีดไม่ได้ลอกผิวทั้งหน้าแบบเลเซอร์ สกินแคร์ส่วนใหญ่จึงกลับมาใช้ได้เร็ว วันฉีดงดแค่ตัวที่ระคายเคือง เช่น เรตินอล AHA BHA"
+10–17 s: "หลังฉีด งดแต่งหน้าหลายชั่วโมง ใช้มอยส์เจอไรเซอร์กับกันแดดได้ แล้วกลับมาใช้ตัวแรงเมื่อผิวไม่แดง ไม่แสบ สกินบูสเตอร์มีรอยเข็มหลายจุด อาจต้องรอนานกว่า"
+17–25 s: "ถ้าปวดมากขึ้น ผิวซีดหรือลายม่วงคล้ำ หรือตามัว ติดต่อคลินิกทันที · ก่อนนัด ส่งรายชื่อสกินแคร์ ยา และอาหารเสริมมาทางไลน์ได้เลย"
+TH caption:
+ปีใหม่ อยากรีเซ็ตสกินแคร์ แต่เพิ่งฉีดหน้ามา ต้องงดอะไรบ้าง? 🧴
+• วันฉีด: งดตัวที่ระคายเคือง เช่น เรตินอล AHA BHA เบนโซอิลเปอร์ออกไซด์ และมาหน้าสด
+• หลังฉีด: งดแต่งหน้าอย่างน้อยหลายชั่วโมง คลีนเซอร์อ่อนโยน มอยส์เจอไรเซอร์ กันแดด ใช้ต่อได้
+• กลับมาใช้เรตินอลและกรดผลัดผิว เมื่อผิวไม่แดง ไม่แสบ (สกินบูสเตอร์มีรอยเข็มหลายจุด มักต้องรอนานกว่า)
+• อาหารเสริมบางตัวทำให้ช้ำง่าย แต่ยาที่แพทย์สั่ง ห้ามหยุดเอง แจ้งแพทย์ผู้ฉีดก่อน
+• สกินแคร์ทั่วไปไม่ได้ทำให้ฟิลเลอร์สลายเร็วขึ้น เพราะฟิลเลอร์อยู่ลึกกว่าที่ครีมซึมถึง
+
+ถ้าปวดมากขึ้นเรื่อย ๆ ผิวบริเวณที่ฉีดซีดหรือเป็นลายม่วงคล้ำ หรือตามัว ให้ติดต่อคลินิกทันที
+อ่านตารางงด-ใช้ต่อฉบับเต็ม 👉 vinfinityclinic.com/articles/skincare-routine-filler-botox/
+ก่อนนัด ส่งรายชื่อสกินแคร์ ยา และอาหารเสริมที่ใช้อยู่ ทางไลน์ @vinfinityclinic แพทย์จะบอกว่าตัวไหนต้องปรับ
+นพ.เดโชวัต พรมดา (ว.48943) · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล
+
+EN caption:
+New year, new skincare routine, but you just had filler or a skin booster? On the day, pause irritating actives (retinoids, AHA/BHA, benzoyl peroxide) and come bare-faced. Afterwards, skip make-up for at least several hours; gentle cleanser, moisturiser and sunscreen are fine. Go back to retinoids and acids once the skin is no longer red or stinging (skin boosters leave many needle points, so this often takes longer). Some supplements make bruising easier, but never stop a medicine your doctor prescribed; tell the injecting doctor instead. Ordinary skincare does not make filler break down faster; filler sits deeper than creams reach. Call the clinic straight away for increasing pain, pale or purple-mottled skin, or blurred vision. Full table: vinfinityclinic.com/en/ · Consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Results vary from person to person.
+
+Hashtags: #สกินแคร์หลังฉีด #ฟิลเลอร์ #สกินบูสเตอร์ #เรตินอล #VinfinityClinic #คลินิกอุดร #อุดรธานี #SkincareAfterFiller #UdonThani
+Alt text: แพทย์อธิบายการใช้สกินแคร์ก่อนและหลังฉีดฟิลเลอร์หรือสกินบูสเตอร์ พร้อมตารางงด-ใช้ต่อ / Doctor explaining which skincare to pause and keep before and after filler or skin-booster injections, with a summary table.
+Graphic brief: 9:16 video, cover frame = real photo of the doctor (team films) over articles/skincare-before-after-injection.jpg; dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ฉีดหน้าแล้ว เรตินอลงดนานแค่ไหน?" Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no PRE/POST.
+Checks: no banned words; no toxin brand or toxin advice (article's toxin section left out); timings kept as the article states them ("หลายชั่วโมง", "เมื่อผิวไม่แดง ไม่แสบ") — no invented day counts; the EN article URL for this topic is not verified, so EN caption points to /en/. Not for paid ads.
+

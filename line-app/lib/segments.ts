@@ -15,6 +15,8 @@ export type Filters = {
   treated?: number[];
   /** catalog ids: has never had any of these */
   notTreated?: number[];
+  /** has had any treatment in this catalog category (e.g. กระตุ้นคอลลาเจน) */
+  treatedCat?: string;
   /** no treatment in at least N days (only clients treated before) */
   lapsedDays?: number;
   /** treated within the last N days */
@@ -45,6 +47,7 @@ function where(f: Filters, now: Date, params: unknown[]) {
   const p = (v: unknown) => { params.push(v); return `$${params.length}`; };
   if (f.sources?.length) w.push(`coalesce(x.source, 'unknown') = any(${p(f.sources)}::text[])`);
   if (f.treated?.length) w.push(`exists (select 1 from treatments t where t.client_id = x.id and t.catalog_id = any(${p(f.treated)}::bigint[]))`);
+  if (f.treatedCat) w.push(`exists (select 1 from treatments t join catalog k on k.id = t.catalog_id where t.client_id = x.id and k.category = ${p(f.treatedCat)})`);
   if (f.notTreated?.length) w.push(`not exists (select 1 from treatments t where t.client_id = x.id and t.catalog_id = any(${p(f.notTreated)}::bigint[]))`);
   if (f.lapsedDays) w.push(`x.last_visit is not null and x.last_visit < ${p(new Date(now.getTime() - f.lapsedDays * 864e5).toISOString())}`);
   if (f.recentDays) w.push(`x.last_visit >= ${p(new Date(now.getTime() - f.recentDays * 864e5).toISOString())}`);
@@ -90,7 +93,7 @@ export function filtersFrom(get: (k: string) => string | null, getAll: (k: strin
   const n = (k: string) => { const v = Number(get(k)); return v > 0 ? Math.round(v) : undefined; };
   const ids = (k: string) => getAll(k).map(Number).filter((x) => x > 0);
   const f: Filters = {
-    sources: getAll("source").filter(Boolean), treated: ids("treated"), notTreated: ids("not_treated"),
+    sources: getAll("source").filter(Boolean), treated: ids("treated"), notTreated: ids("not_treated"), treatedCat: get("treated_cat") || undefined,
     lapsedDays: n("lapsed"), recentDays: n("recent"), minSpend: n("min_spend"), minVisits: n("min_visits"), newDays: n("new"), quietDays: n("quiet"),
     noUpcoming: get("no_upcoming") === "on" || get("no_upcoming") === "1", skin: get("skin") === "on" || get("skin") === "1", reachableOnly: get("reachable") === "on" || get("reachable") === "1",
   };
@@ -103,6 +106,7 @@ export function filtersQuery(f: Filters) {
   f.sources?.forEach((s) => p.append("source", s));
   f.treated?.forEach((s) => p.append("treated", String(s)));
   f.notTreated?.forEach((s) => p.append("not_treated", String(s)));
+  if (f.treatedCat) p.set("treated_cat", f.treatedCat);
   const map: [keyof Filters, string][] = [["lapsedDays", "lapsed"], ["recentDays", "recent"], ["minSpend", "min_spend"], ["minVisits", "min_visits"], ["newDays", "new"], ["quietDays", "quiet"]];
   for (const [k, qk] of map) if (f[k]) p.set(qk, String(f[k]));
   if (f.noUpcoming) p.set("no_upcoming", "1");
