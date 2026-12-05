@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Sun 10 Jan 2027 are DRAFT READY (Draft 37 = after-dissolve re-fill timing reel). Next run: add Wed 13 Jan / Fri 15 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Every article on the site has now been used at least once — next ideas: Lao variant (backlog 7) or an EN-first foreign-patient post for the Expo (runs to 14 Mar 2027).
+2. All slots to Wed 13 Jan 2027 are DRAFT READY (Draft 38 = EN-first Expo 'check before filler abroad' carousel). Next run: add Fri 15 Jan / Sun 17 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Every article on the site has now been used at least once — next ideas: Lao variant (backlog 7), or a second reel on filler-long-term / choosing-clinic (backlog 6).
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -67,6 +67,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Wed 6 Jan 2027 | TikTok / Reels + FB (20–25 s) | Tear-trough: "ดึงผิวใต้ตา 3 วินาที" self-check — 5 look-alike types, which ones filler helps (backlog 6, from /articles/tear-trough-filler-candidates/); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned in the reel); no price, no promo, no PRE/POST in the reel — DRAFT READY (Draft 35) | "ใต้ตาคล้ำ ลองดึงผิวเบา ๆ ดูก่อน" | /articles/tear-trough-filler-candidates/ + LINE ส่งรูป | doctor talking-head (team films) + articles/tear-trough-types-filler-candidate.jpg |
 | Fri 8 Jan 2027 | TikTok / Reels + FB (20–25 s) | New-year skincare reset: "ฉีดฟิลเลอร์/สกินบูสเตอร์ แล้วกลับไปทาเรตินอลได้เมื่อไหร่" — what to keep, what to pause, when to call the clinic (backlog 6, from /articles/skincare-routine-filler-botox/); no toxin mention, no price, no promo, no PRE/POST — DRAFT READY (Draft 36) | "ฉีดหน้าแล้ว เรตินอลต้องงดนานแค่ไหน" | /articles/skincare-routine-filler-botox/ + LINE ส่งรายชื่อสกินแคร์ | doctor talking-head (team films) + articles/skincare-before-after-injection.jpg |
 | Sun 10 Jan 2027 | TikTok / Reels + FB (20–25 s) | After dissolving filler: how long before re-filling? — assess from 48 h, effect can keep showing up to 14 days, the clinic re-assesses at ~2 weeks, some people need no top-up; firmly cross-linked gels can need more than one session (backlog 6, from /articles/dissolve-filler-native-tissue/; reel angle differs from the 16 Dec carousel Draft 25); gift calendar over; no price, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 37) | "สลายฟิลเลอร์แล้ว ต้องรอนานแค่ไหนถึงฉีดใหม่" | /articles/dissolve-filler-native-tissue/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/hyaluronidase-native-ha-recovery.jpg |
+| Wed 13 Jan 2027 | FB + IG carousel (EN-first, TH caption second) | Foreign patients during the Expo (runs to 14 Mar 2027): "Getting filler while visiting Thailand? Check these first" — 4 checks you can verify yourself + 4 warning signs (from /en/articles/choosing-filler-clinic-udon/; different angle from the Thai checklist Draft 15 and the how-to-book Draft 22); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 38) | "Getting filler while you're in Thailand? Check these 4 things first." | /en/articles/choosing-filler-clinic-udon/ + Messenger + LINE | reception.jpg + articles/filler-clinic-udon-checklist.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1305,3 +1306,40 @@ Hashtags: #สลายฟิลเลอร์ #แก้ฟิลเลอร�
 Alt text: แพทย์อธิบายระยะเวลาที่ควรรอหลังสลายฟิลเลอร์ก่อนประเมินและเติมใหม่ / Doctor explaining how long to wait after dissolving filler before re-assessing or re-filling.
 Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/hyaluronidase-native-ha-recovery.jpg (label "ภาพประกอบ / Illustration" on the illustration); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "สลายแล้ว รอนานแค่ไหนถึงฉีดใหม่?"; timeline graphic 48 ชม. → 14 วัน → ~2 สัปดาห์ ประเมินใหม่ in silver #D5DDEE. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no product brand, no PRE/POST, no complication photos.
 Checks: no banned words (article's "ผู้เชี่ยวชาญ" not used; no "ทันที"); timings exactly as the article states; unit doses (60–300 units) left out on purpose (dosing is the doctor's call). Not for paid ads.
+
+### 2026-12-05
+- Saturday: Marketing light + live-site check (no deep area). promos.ts / gifts.ts / referral.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec). Today's box per gifts.ts = filler; tomorrow = booster — Draft 28 usable as today's Story (team names only today's box).
+- Next slot Sun 6 Dec = Draft 19 (5 questions before filler carousel) — re-checked: no banned words, no price, no brand; full TH caption in today's report. Draft 34 (Stylage, Thu 3 Dec) still waits for the doctor's OK on backlog 1b.
+- Done: Draft 38 for Wed 13 Jan 2027 (EN-first Expo carousel "check before filler abroad") below — facts only from /en/articles/choosing-filler-clinic-udon/ (HSS facility search, Medical Council register, Thai FDA check, warning signs). Calendar now runs to 13 Jan 2027.
+- Live: production dpl_CAwnMDgNkC6yh9NqQwBvKJA6t15z (commit 73a93e5) READY; / 200 (title OK), /en/ 200 (title OK). Fetched via Vercel; direct curl is blocked by the proxy.
+- No market watch (Mondays only).
+
+#### Draft 38 — Wed 13 Jan 2027 · FB + IG carousel (5 slides, 1080×1350, EN-first) · "Getting filler while you're in Thailand?"
+Slides: (1) hook over reception.jpg · (2) Licensed clinic + doctor injects · (3) Thai FDA-registered product, box opened in front of you · (4) Assessment before a price + a plan for complications · (5) 4 warning signs + "Verify it yourself" (HSS · Medical Council · Thai FDA).
+EN caption:
+Visiting Udon Thani for the Horticultural Expo and thinking about filler? 🌿 Check these 4 things first — wherever you go:
+1) The clinic holds a medical-facility license (Department of Health Service Support search).
+2) A doctor does the injecting — ask for the name and check it on the Medical Council of Thailand register.
+3) The filler is Thai FDA-registered: ask to see the box, registration number and expiry date before the injection.
+4) You are assessed before you get a price, told the risks plainly, and the clinic has a plan (and the dissolving enzyme) ready if something goes wrong.
+Warning signs: an unusually low price or a box that won't be opened in front of you · no doctor on site · promises of a specific result or "no risk" · injections in a hotel, at home or in a salon.
+Full checklist with official links: vinfinityclinic.com/en/articles/choosing-filler-clinic-udon/
+At Vinfinity Clinic, Dr. Dechowat Promda (license 48943) assesses and injects every case. Consultations in English: Messenger m.me/Vinfinity.Clinic or LINE @vinfinityclinic.
+Results vary from person to person. All procedures carry possible side effects.
+
+TH caption:
+มาเที่ยวงานพืชสวนโลกที่อุดรฯ แล้วอยากฉีดฟิลเลอร์? เช็ก 4 ข้อนี้ก่อน ไม่ว่าจะเลือกคลินิกไหน 🌿
+1️⃣ คลินิกมีใบอนุญาตสถานพยาบาล (ตรวจได้ที่ระบบค้นหาสถานพยาบาล กรม สบส.)
+2️⃣ แพทย์เป็นผู้ฉีด ถามชื่อแพทย์ แล้วตรวจกับแพทยสภา
+3️⃣ ผลิตภัณฑ์ขึ้นทะเบียน อย. ขอดูกล่อง เลขทะเบียน และวันหมดอายุ ก่อนฉีด
+4️⃣ ประเมินก่อนแจ้งราคา บอกความเสี่ยงตรง ๆ และคลินิกมีแผนรับมือภาวะแทรกซ้อน
+⚠️ สัญญาณเตือน: ราคาต่ำผิดปกติ ไม่ยอมแกะกล่องต่อหน้า · ไม่มีแพทย์ประจำ · สัญญาว่าได้ผลแน่นอนหรือไม่มีความเสี่ยงเลย · ฉีดนอกสถานพยาบาล เช่น โรงแรม บ้าน ร้านเสริมสวย
+อ่านเช็กลิสต์ฉบับเต็ม 👉 vinfinityclinic.com/articles/choosing-filler-clinic-udon/
+นพ.เดโชวัต พรมดา (ว.48943) ประเมินและฉีดทุกเคสด้วยตัวเอง · ทัก LINE @vinfinityclinic · ปรึกษาภาษาอังกฤษได้
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+Hashtags: #UdonThani #UdonThaniExpo #VinfinityClinic #EnglishSpeakingDoctor #DermalFiller #FillerThailand #คลินิกอุดร #อุดรธานี #ฟิลเลอร์อุดร
+Alt text: Reception area of Vinfinity Clinic in Udon Thani with a checklist "4 things to check before filler in Thailand" / ห้องรับรองของ Vinfinity Clinic อุดรธานี พร้อมเช็กลิสต์ 4 ข้อก่อนฉีดฟิลเลอร์.
+Graphic brief: 5-slide carousel 1080×1350. Slide 1 real photo assets/img/reception.jpg top 55%, dark navy gradient (#0B142E → #1A326B) below, silver #EEF2F8 hook "Getting filler in Thailand? Check these 4 things first."; slides 2–4 one check each with a small silver line icon (#D5DDEE); slide 5 warning signs + "Verify it yourself: HSS · Medical Council · Thai FDA" over articles/filler-clinic-udon-checklist.jpg. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band, no Expo logo (not our brand), no price, no promo, no PRE/POST.
+Checks: no banned words (no "expert/specialist/best/guaranteed"; no "เชี่ยวชาญ"); every fact is in the EN/TH article; no competitor named; no product brand. Not for paid ads.
+
