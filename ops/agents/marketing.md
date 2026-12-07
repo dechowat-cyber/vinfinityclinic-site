@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Fri 15 Jan 2027 are DRAFT READY (Draft 39 = overfilled-face reel). Next run: add Sun 17 Jan / Wed 20 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Every article on the site has now been used at least once — next ideas: Lao variant (backlog 7), or a second reel on filler-long-term / choosing-clinic (backlog 6).
+2. All slots to Sun 17 Jan 2027 are DRAFT READY (Draft 40 = men natural-looking filler reel). Next run: add Wed 20 Jan / Fri 22 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), a reel on choosing-clinic (Thai), or a hair-loss reel from /articles/hair-loss-treatment-evidence/ (no drug names).
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -22,7 +22,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = choosing-clinic or natural-looking-filler (overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = choosing-clinic (Thai) or hair-loss evidence (men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
@@ -69,6 +69,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Sun 10 Jan 2027 | TikTok / Reels + FB (20–25 s) | After dissolving filler: how long before re-filling? — assess from 48 h, effect can keep showing up to 14 days, the clinic re-assesses at ~2 weeks, some people need no top-up; firmly cross-linked gels can need more than one session (backlog 6, from /articles/dissolve-filler-native-tissue/; reel angle differs from the 16 Dec carousel Draft 25); gift calendar over; no price, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 37) | "สลายฟิลเลอร์แล้ว ต้องรอนานแค่ไหนถึงฉีดใหม่" | /articles/dissolve-filler-native-tissue/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/hyaluronidase-native-ha-recovery.jpg |
 | Wed 13 Jan 2027 | FB + IG carousel (EN-first, TH caption second) | Foreign patients during the Expo (runs to 14 Mar 2027): "Getting filler while visiting Thailand? Check these first" — 4 checks you can verify yourself + 4 warning signs (from /en/articles/choosing-filler-clinic-udon/; different angle from the Thai checklist Draft 15 and the how-to-book Draft 22); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 38) | "Getting filler while you're in Thailand? Check these 4 things first." | /en/articles/choosing-filler-clinic-udon/ + Messenger + LINE | reception.jpg + articles/filler-clinic-udon-checklist.jpg |
 | Fri 15 Jan 2027 | TikTok / Reels + FB (20–25 s) | "หน้าเต็มเกิน" (overfilled face) — usually builds up little by little from top-ups on a timetable, not one big session; fix = planned dissolving, then re-plan; prevention = "น้อยแต่พอดี" + follow-up before adding (backlog 6, from /articles/filler-long-term/ section 4; different angle from the 20 Dec MRI carousel Draft 27); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no brand, no PRE/POST — DRAFT READY (Draft 39) | "หน้าดูบวม ตึง ไม่เหมือนตัวเอง อาจไม่ได้เกิดจากเข็มเดียว" | /articles/filler-long-term/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/filler-mri-longevity-timeline.jpg |
+| Sun 17 Jan 2027 | TikTok / Reels + FB (20–25 s) | Natural-looking filler in men — "ดูสดชื่น ไม่เหนื่อย แต่ยังเป็นหน้าผู้ชาย": keep jaw, chin and frame; same cheek/under-eye plan as for women can look sweet or round (from /articles/natural-looking-filler/ section 3 + FAQ; different angle from the 1 Jan carousel Draft 32); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no brand, no PRE/POST — DRAFT READY (Draft 40) | "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม" | /articles/natural-looking-filler/ + LINE ส่งรูป | doctor talking-head (team films) + articles/natural-looking-filler-principles.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1377,3 +1378,37 @@ Hashtags: #หน้าเต็มเกิน #ฟิลเลอร์ #แ�
 Alt text: แพทย์อธิบายว่าหน้าเต็มเกินจากฟิลเลอร์เกิดจากการสะสมทีละนิด และวิธีป้องกัน / Doctor explaining how an overfilled face builds up from repeated filler top-ups and how to prevent it.
 Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/filler-mri-longevity-timeline.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "หน้าเต็มเกิน ไม่ได้มาจากเข็มเดียว"; simple stacked-layer graphic in silver #D5DDEE at 10–18 s. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no product brand, no PRE/POST, no photos of real overfilled faces.
 Checks: no banned words (no ดีที่สุด/หายขาด/เห็นผลทันที/เชี่ยวชาญ); every claim is in the article (sections 2 and 4 + clinic practice box); no other clinic criticised; no numbers beyond the article. Not for paid ads.
+
+### 2026-12-07
+- Monday: Marketing light + SEO deep area + market watch. promos.ts / gifts.ts / referral.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec).
+- Next slot Wed 9 Dec = Draft 22 (EN-first "See the doctor in English") — re-checked: no banned words, no price, no brand; full TH caption in today's report. Draft 34 (Stylage, Thu 3 Dec) still waits for the doctor's OK on backlog 1b — promo ends 15 Dec (8 days left).
+- LINE broadcast reminder: gift-calendar cards were planned for 12/21/25/31 Dec (log 2026-11-24), but line-app/lib/scheduledBroadcasts.ts has no December entry (only 25 Nov + 30 Nov) — doctor to decide on the Sat 12 Dec card (send by hand or approve a schedule).
+- Done: Draft 40 for Sun 17 Jan 2027 (men natural-looking filler reel) below — facts only from /articles/natural-looking-filler/ section 3, principles and FAQ. Calendar now runs to 17 Jan 2027.
+- Market watch (web search): Udon Thani results only show directory listings (HDmall filler programs, Gowabi pages for B.Mee Clinic Udon and The V-Sage Clinic Udon); no December lip/filler promo prices visible — not verified, needs a human look at FB pages (backlog 8). No ads touched.
+
+#### Draft 40 — Sun 17 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม"
+3–10 s: "เป้าหมายของผู้ชายคือหน้าดูสดชื่น ไม่เหนื่อย แต่ยังเป็นหน้าผู้ชาย คงกรอบหน้า คาง และแนวกราม"
+10–18 s: "ถ้าเติมแก้มหรือใต้ตาแบบเดียวกับผู้หญิง หน้าอาจดูหวานหรือกลมเกินไป จุดและปริมาณจึงต้องวางแผนใหม่สำหรับโครงหน้าผู้ชาย"
+18–25 s: "หลักเดิมของงานละมุน: อ่านหน้าทีละชั้น ใช้เท่าที่จำเป็น ดูตอนยิ้มและพูด แล้วนัดดูผลราว 2 สัปดาห์ก่อนเติม · ส่งรูปมาทางไลน์ได้เลย"
+TH caption:
+ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม? 🤔
+คำตอบขึ้นกับการวางแผน ไม่ใช่ตัวฟิลเลอร์
+• เป้าหมายของผู้ชาย คือหน้าดูสดชื่น ไม่ดูเหนื่อย แต่ยังคงกรอบหน้า คาง และแนวกรามแบบผู้ชาย
+• ถ้าเติมแก้มหรือใต้ตาแบบเดียวกับผู้หญิง หน้าอาจดูหวานหรือกลมเกินไป
+• หมอจึงวางแผนจุดและปริมาณให้เข้ากับโครงหน้าผู้ชายโดยเฉพาะ
+• หลักเดียวกับงานละมุนทุกเคส: อ่านหน้าทีละชั้น เริ่มจากโครงที่รองรับ ใช้เท่าที่จำเป็น ดูหน้าทั้งตอนนิ่ง ตอนยิ้ม และตอนพูด
+• นัดดูผลราว 2 สัปดาห์ก่อนตัดสินใจเติมเพิ่ม บางครั้งคำตอบคือ “ยังไม่ต้องเติม”
+
+อ่านหลักงานละมุนฉบับเต็มพร้อมเอกสารอ้างอิง 👉 vinfinityclinic.com/articles/natural-looking-filler/
+อยากรู้ว่าหน้าเราควรเริ่มตรงไหน ส่งรูปหน้าตรงและด้านข้างทางไลน์ @vinfinityclinic
+นพ.เดโชวัต พรมดา (ว.48943) ประเมินและฉีดเองทุกเคส · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Will filler make a man's face look "sweet"? Not if it's planned for a male face. The goal for men is to look fresher and less tired while keeping the frame — chin, jawline and facial structure. Filling cheeks or under-eyes the same way as for women can make a male face look softer or rounder, so the points and amounts are planned differently. Same natural-looking principles as every case: read the face layer by layer, start with the supporting structure, use only what's needed, check the face at rest, smiling and talking, and review at about 2 weeks before adding more. Full article (Thai, with references): vinfinityclinic.com/articles/natural-looking-filler/ · Send front and side photos — consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ฟิลเลอร์ผู้ชาย #ฟิลเลอร์งานละมุน #ฟิลเลอร์อุดร #VinfinityClinic #คลินิกอุดร #อุดรธานี #MenFiller #NaturalFiller #UdonThani
+Alt text: แพทย์อธิบายการวางแผนฟิลเลอร์ในผู้ชาย ให้หน้าดูสดชื่นโดยคงกรอบหน้าแบบผู้ชาย / Doctor explaining how filler is planned for men to look fresher while keeping a masculine facial frame.
+Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/natural-looking-filler-principles.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม"; simple silver #D5DDEE outline of jaw–chin frame at 3–10 s. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no product brand, no PRE/POST, no patient faces.
+Checks: no banned words (no ดีที่สุด/เห็นผลทันที/เชี่ยวชาญ/ชำนาญ; EN no expert/specialist/best); every claim is in the article (section 3, section 2 principles, FAQ "ผู้ชายฉีดฟิลเลอร์แล้วหน้าจะดูหวานไหม"); no other clinic criticised; no numbers beyond "ราว 2 สัปดาห์". Not for paid ads.
