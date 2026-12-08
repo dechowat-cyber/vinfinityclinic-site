@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Sun 17 Jan 2027 are DRAFT READY (Draft 40 = men natural-looking filler reel). Next run: add Wed 20 Jan / Fri 22 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), a reel on choosing-clinic (Thai), or a hair-loss reel from /articles/hair-loss-treatment-evidence/ (no drug names).
+2. All slots to Wed 20 Jan 2027 are DRAFT READY (Draft 41 = thinning-hair timeline reel). Next run: add Fri 22 Jan / Sun 24 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), a reel on choosing-clinic (Thai), Sculptra/Ellanse vs HA reel.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -22,7 +22,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = choosing-clinic (Thai) or hair-loss evidence (men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = choosing-clinic (Thai) or Sculptra/Ellanse vs HA (hair-loss timeline Draft 41, men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
@@ -70,6 +70,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Wed 13 Jan 2027 | FB + IG carousel (EN-first, TH caption second) | Foreign patients during the Expo (runs to 14 Mar 2027): "Getting filler while visiting Thailand? Check these first" — 4 checks you can verify yourself + 4 warning signs (from /en/articles/choosing-filler-clinic-udon/; different angle from the Thai checklist Draft 15 and the how-to-book Draft 22); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 38) | "Getting filler while you're in Thailand? Check these 4 things first." | /en/articles/choosing-filler-clinic-udon/ + Messenger + LINE | reception.jpg + articles/filler-clinic-udon-checklist.jpg |
 | Fri 15 Jan 2027 | TikTok / Reels + FB (20–25 s) | "หน้าเต็มเกิน" (overfilled face) — usually builds up little by little from top-ups on a timetable, not one big session; fix = planned dissolving, then re-plan; prevention = "น้อยแต่พอดี" + follow-up before adding (backlog 6, from /articles/filler-long-term/ section 4; different angle from the 20 Dec MRI carousel Draft 27); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no brand, no PRE/POST — DRAFT READY (Draft 39) | "หน้าดูบวม ตึง ไม่เหมือนตัวเอง อาจไม่ได้เกิดจากเข็มเดียว" | /articles/filler-long-term/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/filler-mri-longevity-timeline.jpg |
 | Sun 17 Jan 2027 | TikTok / Reels + FB (20–25 s) | Natural-looking filler in men — "ดูสดชื่น ไม่เหนื่อย แต่ยังเป็นหน้าผู้ชาย": keep jaw, chin and frame; same cheek/under-eye plan as for women can look sweet or round (from /articles/natural-looking-filler/ section 3 + FAQ; different angle from the 1 Jan carousel Draft 32); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no brand, no PRE/POST — DRAFT READY (Draft 40) | "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม" | /articles/natural-looking-filler/ + LINE ส่งรูป | doctor talking-head (team films) + articles/natural-looking-filler-principles.jpg |
+| Wed 20 Jan 2027 | TikTok / Reels + FB (20–25 s) | Thinning hair: "ผมบาง ต้องรอนานแค่ไหน" — find the cause first; month 1–2 may shed more, month 3–4 fine new hairs, judge at 6–12 months with standard photos; stopping often lets genetic thinning return (from /articles/hair-loss-treatment-evidence/ "ต้องรอนานแค่ไหน" + "ที่ Vinfinity วางแผนอย่างไร"; no drug names, no promo — gift calendar over) — DRAFT READY (Draft 41) | "ผมบาง ทำไป 2 เดือนแล้วร่วงหนักกว่าเดิม?" | LINE: send photos of crown, parting and front hairline | real doctor photo + articles hair-loss illustration |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1412,3 +1413,38 @@ Hashtags: #ฟิลเลอร์ผู้ชาย #ฟิลเลอร์�
 Alt text: แพทย์อธิบายการวางแผนฟิลเลอร์ในผู้ชาย ให้หน้าดูสดชื่นโดยคงกรอบหน้าแบบผู้ชาย / Doctor explaining how filler is planned for men to look fresher while keeping a masculine facial frame.
 Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/natural-looking-filler-principles.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม"; simple silver #D5DDEE outline of jaw–chin frame at 3–10 s. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no product brand, no PRE/POST, no patient faces.
 Checks: no banned words (no ดีที่สุด/เห็นผลทันที/เชี่ยวชาญ/ชำนาญ; EN no expert/specialist/best); every claim is in the article (section 3, section 2 principles, FAQ "ผู้ชายฉีดฟิลเลอร์แล้วหน้าจะดูหวานไหม"); no other clinic criticised; no numbers beyond "ราว 2 สัปดาห์". Not for paid ads.
+
+### 2026-12-08
+- Tuesday (clinic closed): Marketing light + live-site check (no deep area). promos.ts / gifts.ts / referral.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec). No organic post today (closed day).
+- Next slot Wed 9 Dec = Draft 22 (EN-first "See the doctor in English") — re-checked: no banned words, no price, no brand; full TH caption in today's report. Then Fri 11 Dec = Draft 23, Sun 13 Dec = Draft 24 (referral last call; last open day Mon 14 Dec).
+- Still open for the doctor: Draft 34 (Stylage, backlog 1b) — promo ends 15 Dec (7 days left); gift-calendar LINE card for Sat 12 Dec has no schedule in scheduledBroadcasts.ts (log 2026-12-07).
+- Done: Draft 41 for Wed 20 Jan 2027 (thinning-hair timeline reel) below — facts only from /articles/hair-loss-treatment-evidence/ ("ต้องรอนานแค่ไหน" table, causes section, "ที่ Vinfinity วางแผนอย่างไร"). No drug names, no study numbers. Calendar now runs to 20 Jan 2027.
+- Live: production dpl_AqpxjZyAnCaPMjiEUhHmo5xZV25B (commit 919d6bb) READY; / 200 (title OK, ว.48943 in footer), /en/ 200 (title OK). Fetched via Vercel; direct curl is blocked by the proxy.
+- No market watch (Mondays only).
+
+#### Draft 41 — Wed 20 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ผมบาง ต้องรอนานแค่ไหน"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "รักษาผมบางมา 2 เดือน ทำไมร่วงเยอะกว่าเดิม?"
+3–10 s: "เดือนแรก ๆ ผมอาจร่วงมากขึ้นชั่วคราว เพราะรากผมเริ่มเข้ารอบการเติบโตใหม่"
+10–18 s: "เดือน 3–4 ร่วงลดลง เริ่มเห็นเส้นใหม่เส้นเล็ก ส่วนความหนาแน่นจริงประเมินได้ชัดที่ 6–12 เดือน เทียบภาพมุมและแสงเดียวกัน"
+18–25 s: "ก่อนเริ่มต้องหาสาเหตุก่อน และต้องทำต่อเนื่อง · ส่งรูปกลางศีรษะ แสกผม ไรผมด้านหน้า มาทางไลน์ได้เลย"
+TH caption:
+รักษาผมบางมา 2 เดือน ทำไมร่วงเยอะกว่าเดิม? 🤔
+ผมเปลี่ยนช้ากว่าที่หลายคนคิด นี่คือไทม์ไลน์ที่มักเกิดขึ้น
+• เดือน 1–2: อาจร่วงมากขึ้นชั่วคราว เพราะรากผมเริ่มเข้าสู่รอบการเติบโตใหม่
+• เดือน 3–4: ผมร่วงลดลง เริ่มเห็นเส้นผมใหม่เส้นเล็ก
+• เดือน 6–12: ประเมินความหนาแน่นได้ชัด ควรเทียบภาพมาตรฐานมุมและแสงเดียวกัน
+• การประเมินก่อน 6 เดือนจึงมักเร็วเกินไป และทุกวิธีต้องทำต่อเนื่อง ถ้าหยุด ผมบางจากพันธุกรรมมักกลับมาบางลงอีก
+• ผมร่วงบางแบบเป็นชั่วคราว เช่น หลังเจ็บป่วย คลอดบุตร ความเครียด หรือลดน้ำหนักเร็ว คุณหมอจึงหาสาเหตุก่อนเลือกวิธีรักษาเสมอ
+
+อ่านฉบับเต็มพร้อมเอกสารอ้างอิง 👉 vinfinityclinic.com/articles/hair-loss-treatment-evidence/
+อยากรู้ว่าผมบางจากสาเหตุอะไร ถ่ายรูปกลางศีรษะ แสกผม และไรผมด้านหน้าในแสงสว่าง ส่งทางไลน์ @vinfinityclinic
+นพ.เดโชวัต พรมดา (ว.48943) · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การรักษาทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Two months into treating thinning hair and shedding more? Hair changes more slowly than most people expect. Months 1–2: shedding can increase for a while as follicles enter a new growth cycle. Months 3–4: shedding eases and fine new hairs appear. Months 6–12: density can be judged properly — compare standard photos with the same angle and light. Judging before 6 months is usually too early, and every method needs to be continued; stop, and genetic thinning usually returns. Some hair loss is temporary (after illness, childbirth, stress or fast weight loss), so the doctor looks for the cause first. Full article (Thai, with references): vinfinityclinic.com/articles/hair-loss-treatment-evidence/ · Send photos of your crown, parting and front hairline in good light — consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Dr. Dechowat Promda (license 48943). Results vary from person to person. All treatments carry possible side effects.
+
+Hashtags: #ผมบาง #ผมร่วง #รักษาผมบาง #VinfinityClinic #คลินิกอุดร #อุดรธานี #HairLoss #ThinningHair #UdonThani
+Alt text: แพทย์อธิบายไทม์ไลน์การรักษาผมบาง เดือน 1–2, 3–4 และ 6–12 / Doctor explaining the thinning-hair treatment timeline at months 1–2, 3–4 and 6–12.
+Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/hair-follicle-miniaturisation-timeline.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ผมบาง ต้องรอนานแค่ไหน"; 3-step timeline 1–2 → 3–4 → 6–12 เดือน in silver #D5DDEE at 3–18 s. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no drug/product names, no PRE/POST, no patient scalps.
+Checks: no banned words (no หายขาด/ถาวร/เห็นผลทันที/เชี่ยวชาญ; EN no permanent/instant/expert); every claim is in the article (timeline table, causes section, summary line on stopping); no drug or brand names; no study numbers. Not for paid ads.
