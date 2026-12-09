@@ -2,8 +2,8 @@
 
 ## Backlog (top = next)
 1. Next content (approved pattern, 2026-11-16): same answer-first 40–60-word rewrite — EN lips (agent/aeo-20261118) and EN chin (agent/aeo-20261125) waiting for the doctor; next EN dissolve, skin-booster, Sculptra, toxin, lifting, price FAQs, then TH — one page group per run, as a branch.
-2. Doctor task (biggest blocker): verify vinfinityclinic.com in Bing Webmaster Tools + Google Search Console and submit sitemap.xml — 0 of 33 searches over 7 runs show the site (2026-11-18: the brand and the 'Filler Architect' title return nothing), even brand/domain searches. Bing feeds ChatGPT/Copilot.
-3. Doctor task list (external citations): NEW 2 Dec — public LINE OA pages (page.line.me/…) now rank for Thai lip-filler searches in Udon (6 results for one clinic): make sure the @vinfinityclinic LINE OA profile page is public with full name, address, services and a link to vinfinityclinic.com. Earlier: HDmall now has a list page "armpit hair removal, Mueang Udon Thani" (hdmall.co.th/blog/list/armpit-hair-removal-mueang-udon-thani/) — worth a listing while the gift calendar offers laser hair removal; claim/complete listings on WhatClinic (Udon Thani pages exist; 4 Udon clinics now answer the "English-speaking doctor" query), Gowabi (lists Udon Thani clinics incl. De Charm, V-Sage), HDmall, Wongnai, Bookimed (fix "Vincent Clinic" confusion), Thaiger Deals; check Google Business Profile NAP matches site exactly.
+2. Doctor task (biggest blocker): verify vinfinityclinic.com in Bing Webmaster Tools + Google Search Console and submit sitemap.xml — 0 of 41 searches over 9 runs (9 Dec) show the site (2026-11-18: the brand and the 'Filler Architect' title return nothing), even brand/domain searches. Bing feeds ChatGPT/Copilot.
+3. Doctor task list (external citations): NEW 9 Dec — LINE OA FAQ entries (page.line.me/<id>/faq/<n>) are indexed one by one for "สลายฟิลเลอร์ อุดรธานี": add 5–8 FAQ entries to the @vinfinityclinic LINE OA profile (copy the site's FAQ answers, link vinfinityclinic.com). Bangkok Hospital Udon now ranks for 'Sculptra Udon Thani' with a package page. 2 Dec — public LINE OA pages (page.line.me/…) now rank for Thai lip-filler searches in Udon (6 results for one clinic): make sure the @vinfinityclinic LINE OA profile page is public with full name, address, services and a link to vinfinityclinic.com. Earlier: HDmall now has a list page "armpit hair removal, Mueang Udon Thani" (hdmall.co.th/blog/list/armpit-hair-removal-mueang-udon-thani/) — worth a listing while the gift calendar offers laser hair removal; claim/complete listings on WhatClinic (Udon Thani pages exist; 4 Udon clinics now answer the "English-speaking doctor" query), Gowabi (lists Udon Thani clinics incl. De Charm, V-Sage), HDmall, Wongnai, Bookimed (fix "Vincent Clinic" confusion), Thaiger Deals; check Google Business Profile NAP matches site exactly.
 4. Content branch: English FAQ for foreign patients — how to book from Laos, how long to stay after treatment — only once the doctor confirms the facts (English consult + Messenger now done in 20261104 branch).
 5. "สรุปสั้น" box: done on all TH/EN service pages (skin-booster merged 2026-11-16).
 6. /toxin/ titles/H1 use "โบท็อก" (a brand name) — flag to doctor vs README rule (content, do not change on main).
@@ -53,6 +53,10 @@
 | 2026-12-02 | รักษาผมบาง อุดรธานี คลินิก PRP (new /hair/ service) | No | nakornthon, dailynews, hdmall (Bangkok PRP), Khon Kaen Ram hospital PRP hair, medpark, Dr.Orn Clinic LINE page |
 | 2026-12-02 | Stylage lip filler Udon Thani clinic (running promo) | No | whatclinic lip-filler lists (Thailand/Bangkok/Chiang Mai), Udon listings (Klinique Central, Physio), gowabi V-Sage, bookimed |
 | 2026-12-02 | ฟิลเลอร์ปาก อุดรธานี ราคา คลินิกแพทย์ | No | LINE OA public pages (Filler = Wandee ×6), hdmall (Well Clinic, LBC Clinic lip filler), th.my-best |
+| 2026-12-09 | Vinfinity Clinic Udon Thani (brand) | No | gowabi (The V-Sage, Rajdhevee, B.Mee, De Charm UD), whatclinic Udon Thani listings (Klinique Central, Physio, Glamour, Absolute Klinik, Dr Ann, Surasak, DS Clinic, Miracle Health) |
+| 2026-12-09 | ฉีดฟิลเลอร์ร่องแก้ม อุดรธานี คลินิกแพทย์ | No | LINE OA public pages (Filler = Wandee ×2), hdmall (LBC Clinic), ktc ×3, wongnai filler list, thethaiger TH, khaosod PR |
+| 2026-12-09 | Sculptra or Ellanse clinic Udon Thani English speaking doctor | No | whatclinic Udon listings, gowabi (V-Sage, B.Mee), Bangkok Hospital Udon Sculptra package page, bookimed, a LINE OA page, pruksaclinic, medconsultasia |
+| 2026-12-09 | สลายฟิลเลอร์ อุดรธานี คลินิก | No | LINE OA pages incl. a LINE OA FAQ page (page.line.me/…/faq/…), wongnai (DS Clinic, MD Clinic Udon), ktc dissolve article |
 
 ## Log
 ### 2026-10-30 (doctor, via main session)
@@ -101,3 +105,9 @@
 - Fixed (main, 35b1b93): llms.txt was missing the 4 hair URLs live since 29 Nov (/hair/, /en/hair/, TH+EN /articles/hair-loss-treatment-evidence/). Added with facts copied from the pages (course from 24,900 ฿, PRP / Hair Meso / Red Light); kb.txt rebuilt. Now 56/56 sitemap URLs in llms.txt.
 - Checked: 233 JSON-LD blocks parse cleanly, FAQPage on 28 pages (hair pages added 4); no Stylage, EM Lift or expired promo prices in llms.txt/kb.txt.
 - No new content branch: agent/aeo-20261118 (EN lips) and agent/aeo-20261125 (EN chin) still wait for the doctor — not growing the queue.
+
+### 2026-12-09
+- Visibility: 0 of 4 searches show Vinfinity (41/41 misses over 9 runs). New: a LINE OA FAQ page of another Udon seller ranks for "สลายฟิลเลอร์ อุดรธานี" → LINE OA FAQ entries are a cheap citation source (doctor task, backlog 3); Bangkok Hospital Udon now ranks for "Sculptra Udon Thani" with a package page; Wongnai lists MD Clinic Udon for dissolving.
+- Checked (main, no change needed): 56/56 sitemap URLs in llms.txt; 233 JSON-LD blocks parse; FAQPage on 28 pages; `python3 build.py` gives no diff; no Stylage, EM Lift or expired promo prices in llms.txt/kb.txt.
+- No new content branch: agent/aeo-20261118 (EN lips, preview vinfinityclinic-site-3p9we7m1u-dechowat-9677s-projects.vercel.app) and agent/aeo-20261125 (EN chin, preview vinfinityclinic-site-n11wkmfhk-dechowat-9677s-projects.vercel.app) still wait for the doctor (3 weeks) — not growing the queue.
+- Production dpl_7MYX89M5AbyF1yGvgdjNt5x3m5aE (commit 6999da3) READY.

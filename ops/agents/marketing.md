@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Wed 20 Jan 2027 are DRAFT READY (Draft 41 = thinning-hair timeline reel). Next run: add Fri 22 Jan / Sun 24 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), a reel on choosing-clinic (Thai), Sculptra/Ellanse vs HA reel.
+2. All slots to Fri 22 Jan 2027 are DRAFT READY (Draft 42 = first-timer "start with what can be dissolved" reel). Next run: add Sun 24 Jan / Wed 27 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), a reel on choosing-clinic (Thai), Sculptra/Ellanse vs HA reel.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -22,7 +22,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = choosing-clinic (Thai) or Sculptra/Ellanse vs HA (hair-loss timeline Draft 41, men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = choosing-clinic (Thai) (first-timer HA-vs-stimulator Draft 42, hair-loss timeline Draft 41, men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
@@ -71,6 +71,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Fri 15 Jan 2027 | TikTok / Reels + FB (20–25 s) | "หน้าเต็มเกิน" (overfilled face) — usually builds up little by little from top-ups on a timetable, not one big session; fix = planned dissolving, then re-plan; prevention = "น้อยแต่พอดี" + follow-up before adding (backlog 6, from /articles/filler-long-term/ section 4; different angle from the 20 Dec MRI carousel Draft 27); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no brand, no PRE/POST — DRAFT READY (Draft 39) | "หน้าดูบวม ตึง ไม่เหมือนตัวเอง อาจไม่ได้เกิดจากเข็มเดียว" | /articles/filler-long-term/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/filler-mri-longevity-timeline.jpg |
 | Sun 17 Jan 2027 | TikTok / Reels + FB (20–25 s) | Natural-looking filler in men — "ดูสดชื่น ไม่เหนื่อย แต่ยังเป็นหน้าผู้ชาย": keep jaw, chin and frame; same cheek/under-eye plan as for women can look sweet or round (from /articles/natural-looking-filler/ section 3 + FAQ; different angle from the 1 Jan carousel Draft 32); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no brand, no PRE/POST — DRAFT READY (Draft 40) | "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม" | /articles/natural-looking-filler/ + LINE ส่งรูป | doctor talking-head (team films) + articles/natural-looking-filler-principles.jpg |
 | Wed 20 Jan 2027 | TikTok / Reels + FB (20–25 s) | Thinning hair: "ผมบาง ต้องรอนานแค่ไหน" — find the cause first; month 1–2 may shed more, month 3–4 fine new hairs, judge at 6–12 months with standard photos; stopping often lets genetic thinning return (from /articles/hair-loss-treatment-evidence/ "ต้องรอนานแค่ไหน" + "ที่ Vinfinity วางแผนอย่างไร"; no drug names, no promo — gift calendar over) — DRAFT READY (Draft 41) | "ผมบาง ทำไป 2 เดือนแล้วร่วงหนักกว่าเดิม?" | LINE: send photos of crown, parting and front hairline | real doctor photo + articles hair-loss illustration |
+| Fri 22 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ฉีดครั้งแรก เริ่มจากอะไรดี" — first-timers usually start with HA filler because it can be dissolved if needed; Sculptra and Ellansé cannot be dissolved, so they suit a later, planned stage (from /articles/sculptra-ellanse-vs-ha-filler/ "เลือกแบบไหนดี" + "ที่ Vinfinity ใช้อย่างไร"; reel angle differs from the 6 Nov timeline reel and the 30 Dec carousel Draft 31); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 42) | "ฉีดครั้งแรก ทำไมหมอมักเริ่มจากแบบที่แก้ไขได้" | /articles/sculptra-ellanse-vs-ha-filler/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/sculptra-ellanse-ha-filler-timeline.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1448,3 +1449,37 @@ Hashtags: #ผมบาง #ผมร่วง #รักษาผมบาง #
 Alt text: แพทย์อธิบายไทม์ไลน์การรักษาผมบาง เดือน 1–2, 3–4 และ 6–12 / Doctor explaining the thinning-hair treatment timeline at months 1–2, 3–4 and 6–12.
 Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/hair-follicle-miniaturisation-timeline.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ผมบาง ต้องรอนานแค่ไหน"; 3-step timeline 1–2 → 3–4 → 6–12 เดือน in silver #D5DDEE at 3–18 s. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no drug/product names, no PRE/POST, no patient scalps.
 Checks: no banned words (no หายขาด/ถาวร/เห็นผลทันที/เชี่ยวชาญ; EN no permanent/instant/expert); every claim is in the article (timeline table, causes section, summary line on stopping); no drug or brand names; no study numbers. Not for paid ads.
+
+### 2026-12-09
+- Wednesday: Marketing light + AEO deep area. promos.ts / gifts.ts / referral.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec).
+- Today's slot Wed 9 Dec = Draft 22 (EN-first "See the doctor in English", Expo) — re-checked: no banned words, no price, no brand; full TH caption in today's report. Next: Fri 11 Dec = Draft 23, Sun 13 Dec = Draft 24 (referral last call; last open day Mon 14 Dec).
+- Still open for the doctor: Draft 34 (Stylage, backlog 1b) — promo ends 15 Dec (6 days left); gift-calendar LINE card for Sat 12 Dec still has no entry in scheduledBroadcasts.ts (log 2026-12-07) — decide by Fri 11 Dec.
+- Done: Draft 42 for Fri 22 Jan 2027 (first-timer reel: start with filler that can be dissolved) below — facts only from /articles/sculptra-ellanse-vs-ha-filler/. Calendar now runs to 22 Jan 2027.
+- No market watch (Mondays only). No ads touched.
+
+#### Draft 42 — Fri 22 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ฉีดครั้งแรก เริ่มจากอะไรดี"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "ฉีดครั้งแรก ทำไมหมอมักเริ่มจากแบบที่แก้ไขได้"
+3–10 s: "ฟิลเลอร์ HA เติมปริมาตรได้หลังฉีด และถ้าไม่ชอบหรือมีปัญหา สลายได้ด้วยเอนไซม์"
+10–18 s: "Sculptra กับ Ellansé กระตุ้นให้ผิวสร้างคอลลาเจน ผลอยู่นานกว่า แต่สลายด้วยเอนไซม์ไม่ได้ จึงไม่เหมาะกับคนที่ยังไม่แน่ใจ"
+18–25 s: "หลายแผนใช้มากกว่าหนึ่งชนิด วางคนละชั้น เลือกจากชั้นและเป้าหมาย ไม่ใช่จากยี่ห้อ · ส่งรูปและประวัติการฉีดมาทางไลน์"
+TH caption:
+ฉีดครั้งแรก ควรเริ่มจากอะไรดี? 🤔
+สามตัวนี้ฉีดเหมือนกัน แต่ทำงานคนละแบบ
+• ฟิลเลอร์ HA: เติมปริมาตร เห็นรูปทรงหลังฉีด (รอบวมยุบราว 2 สัปดาห์) และสลายได้ด้วยเอนไซม์ถ้าไม่พอใจหรือมีปัญหา
+• Sculptra: กระตุ้นให้ผิวสร้างคอลลาเจนเองทีละน้อย มักทำ 2–4 ครั้ง ห่างกัน 4–6 สัปดาห์
+• Ellansé: ได้ปริมาตรจากเจลก่อน แล้วค่อย ๆ มีคอลลาเจนก่อตัวรอบอนุภาค
+• Sculptra และ Ellansé สลายด้วยเอนไซม์ไม่ได้ ต้องรอให้ร่างกายย่อยสลายเอง จึงไม่เหมาะกับคนที่ฉีดครั้งแรกและยังไม่แน่ใจ
+• คนที่ฉีดครั้งแรก คุณหมอจึงมักเริ่มจาก HA ที่แก้ไขได้ก่อน แล้วค่อยวางแผนระยะยาวทีละชั้น
+
+อ่านตารางเทียบฉบับเต็มพร้อมเอกสารอ้างอิง 👉 vinfinityclinic.com/articles/sculptra-ellanse-vs-ha-filler/
+ไม่แน่ใจว่าหน้าเราควรเริ่มที่ไหน ส่งรูปหน้าตรง เอียง 45° และด้านข้าง พร้อมบอกว่าเคยฉีดอะไรมา ทางไลน์ @vinfinityclinic
+นพ.เดโชวัต พรมดา (ว.48943) · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+First time getting filler — where should you start? HA filler adds volume you can see after treatment (swelling settles in about 2 weeks) and can be dissolved with an enzyme if you don't like it or there's a problem. Sculptra stimulates your skin to build its own collagen gradually, usually over 2–4 sessions 4–6 weeks apart. Ellansé gives volume from its gel first, then collagen forms around its particles. Sculptra and Ellansé cannot be dissolved — the body breaks them down over time — so they don't suit first-timers who aren't sure yet. That's why first-timers usually start with HA that can be corrected, and a longer-term plan is built layer by layer. Full comparison (Thai, with references): vinfinityclinic.com/articles/sculptra-ellanse-vs-ha-filler/ · Send front, 45° and side photos and tell us what you've had before — consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ฟิลเลอร์ #ฉีดฟิลเลอร์ครั้งแรก #สลายฟิลเลอร์ #VinfinityClinic #คลินิกอุดร #อุดรธานี #FillerFirstTime #UdonThani
+Alt text: แพทย์อธิบายว่าทำไมคนที่ฉีดครั้งแรกมักเริ่มจากฟิลเลอร์ HA ที่สลายได้ เทียบกับ Sculptra และ Ellansé / Doctor explaining why first-timers usually start with dissolvable HA filler compared with Sculptra and Ellansé.
+Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/sculptra-ellanse-ha-filler-timeline.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ฉีดครั้งแรก เริ่มจากอะไรดี"; at 3–18 s a simple 2-column silver #D5DDEE card "สลายได้ / สลายไม่ได้". Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no PRE/POST, no patient faces, no product boxes.
+Checks: no banned words (no ดีที่สุด/ถาวร/เห็นผลทันที/เชี่ยวชาญ; EN no best/permanent/instant/expert); every claim is in the article (สรุปสั้น, comparison table, "เลือกแบบไหนดี", "ที่ Vinfinity ใช้อย่างไร"); product names used only as on the article, no prices; no other clinic criticised. Not for paid ads.
