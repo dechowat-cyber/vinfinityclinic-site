@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Fri 22 Jan 2027 are DRAFT READY (Draft 42 = first-timer "start with what can be dissolved" reel). Next run: add Sun 24 Jan / Wed 27 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan 70; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), a reel on choosing-clinic (Thai), Sculptra/Ellanse vs HA reel.
+2. All slots to Sun 24 Jan 2027 are DRAFT READY (Draft 43 = Thai "4 warning signs before filler" reel). Next run: add Wed 27 Jan / Fri 29 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), Sculptra/Ellanse "how many sessions" reel, PN Lao/EN variant.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -22,7 +22,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
-6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = choosing-clinic (Thai) (first-timer HA-vs-stimulator Draft 42, hair-loss timeline Draft 41, men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
+6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = (pick from backlog 2 ideas) (choosing-clinic warning signs Draft 43, first-timer HA-vs-stimulator Draft 42, hair-loss timeline Draft 41, men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
@@ -72,6 +72,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Sun 17 Jan 2027 | TikTok / Reels + FB (20–25 s) | Natural-looking filler in men — "ดูสดชื่น ไม่เหนื่อย แต่ยังเป็นหน้าผู้ชาย": keep jaw, chin and frame; same cheek/under-eye plan as for women can look sweet or round (from /articles/natural-looking-filler/ section 3 + FAQ; different angle from the 1 Jan carousel Draft 32); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no brand, no PRE/POST — DRAFT READY (Draft 40) | "ผู้ชายฉีดฟิลเลอร์ หน้าจะหวานไหม" | /articles/natural-looking-filler/ + LINE ส่งรูป | doctor talking-head (team films) + articles/natural-looking-filler-principles.jpg |
 | Wed 20 Jan 2027 | TikTok / Reels + FB (20–25 s) | Thinning hair: "ผมบาง ต้องรอนานแค่ไหน" — find the cause first; month 1–2 may shed more, month 3–4 fine new hairs, judge at 6–12 months with standard photos; stopping often lets genetic thinning return (from /articles/hair-loss-treatment-evidence/ "ต้องรอนานแค่ไหน" + "ที่ Vinfinity วางแผนอย่างไร"; no drug names, no promo — gift calendar over) — DRAFT READY (Draft 41) | "ผมบาง ทำไป 2 เดือนแล้วร่วงหนักกว่าเดิม?" | LINE: send photos of crown, parting and front hairline | real doctor photo + articles hair-loss illustration |
 | Fri 22 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ฉีดครั้งแรก เริ่มจากอะไรดี" — first-timers usually start with HA filler because it can be dissolved if needed; Sculptra and Ellansé cannot be dissolved, so they suit a later, planned stage (from /articles/sculptra-ellanse-vs-ha-filler/ "เลือกแบบไหนดี" + "ที่ Vinfinity ใช้อย่างไร"; reel angle differs from the 6 Nov timeline reel and the 30 Dec carousel Draft 31); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 42) | "ฉีดครั้งแรก ทำไมหมอมักเริ่มจากแบบที่แก้ไขได้" | /articles/sculptra-ellanse-vs-ha-filler/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/sculptra-ellanse-ha-filler-timeline.jpg |
+| Sun 24 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้" — warning signs: price unusually low or box not opened in front of you; no doctor / injector name not given; results "guaranteed" or "no risk at all"; injected outside a licensed clinic (home, hotel, salon); how to check: hosp.hss.moph.go.th, tmc.or.th, oryor.com (from /articles/choosing-filler-clinic-udon/ "สัญญาณที่ควรระวัง" + checklist; Thai reel angle differs from the 27 Nov checklist carousel Draft 15 and the EN Draft 38); no other clinic named; gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 43) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้ก่อน" | /articles/choosing-filler-clinic-udon/ + LINE ส่งรูป | doctor talking-head (team films) + articles/filler-clinic-udon-checklist.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1483,3 +1484,42 @@ Hashtags: #ฟิลเลอร์ #ฉีดฟิลเลอร์ครั�
 Alt text: แพทย์อธิบายว่าทำไมคนที่ฉีดครั้งแรกมักเริ่มจากฟิลเลอร์ HA ที่สลายได้ เทียบกับ Sculptra และ Ellansé / Doctor explaining why first-timers usually start with dissolvable HA filler compared with Sculptra and Ellansé.
 Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/sculptra-ellanse-ha-filler-timeline.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ฉีดครั้งแรก เริ่มจากอะไรดี"; at 3–18 s a simple 2-column silver #D5DDEE card "สลายได้ / สลายไม่ได้". Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no PRE/POST, no patient faces, no product boxes.
 Checks: no banned words (no ดีที่สุด/ถาวร/เห็นผลทันที/เชี่ยวชาญ; EN no best/permanent/instant/expert); every claim is in the article (สรุปสั้น, comparison table, "เลือกแบบไหนดี", "ที่ Vinfinity ใช้อย่างไร"); product names used only as on the article, no prices; no other clinic criticised. Not for paid ads.
+
+### 2026-12-10
+- Thursday: Marketing light + live-site check (no deep area). promos.ts / gifts.ts / referral.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec).
+- Next slot Fri 11 Dec = Draft 23 (carousel "same filler, different results") — re-checked: no banned words, no price, no brand; full TH caption in today's report. Then Sun 13 Dec = Draft 24 (referral last call; last open day Mon 14 Dec).
+- Still open for the doctor: Draft 34 (Stylage, backlog 1b) — promo ends 15 Dec (5 days left); gift-calendar LINE card for Sat 12 Dec still has no entry in scheduledBroadcasts.ts (log 2026-12-07) — decide today/tomorrow.
+- Done: Draft 43 for Sun 24 Jan 2027 (Thai reel "4 warning signs before filler") below — facts only from /articles/choosing-filler-clinic-udon/ ("สัญญาณที่ควรระวัง", checklist, official sources). Calendar now runs to 24 Jan 2027.
+- Live: production dpl_4xCq81TVNJLoMDza8zaX4fQuDvT7 (commit f4a4d6d) READY; / 200 (title OK, ว.48943 present), /en/ 200 (title OK), /gifts 307 → vinfinity-line.vercel.app/gifts (expected redirect; target not reachable from this sandbox's proxy, not checked). Fetched via Vercel.
+- No market watch (Mondays only). No ads touched.
+
+#### Draft 43 — Sun 24 Jan 2027 · TikTok / Reels + FB (25 s, 9:16) · "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้ก่อน"
+3–10 s: "1) ราคาถูกผิดปกติ หรือไม่ยอมเปิดกล่องให้ดูต่อหน้า  2) ไม่มีแพทย์อยู่ หรือไม่บอกชื่อแพทย์ผู้ฉีด"
+10–18 s: "3) รับประกันผล หรือบอกว่าไม่มีความเสี่ยงเลย  4) ฉีดนอกสถานพยาบาล เช่น ที่บ้าน โรงแรม หรือร้านเสริมสวย"
+18–25 s: "ตรวจสอบเองได้ออนไลน์ ทั้งคลินิก แพทย์ และเลขทะเบียน อย. · ลิงก์อยู่ในบทความ"
+TH caption:
+ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้ก่อน ⚠️
+ฟิลเลอร์เป็นหัตถการทางการแพทย์ ถ้าเจอข้อใดข้อหนึ่ง ควรหยุดคิดก่อน
+1️⃣ ราคาถูกผิดปกติ หรือไม่ยอมเปิดกล่องให้ดูต่อหน้า
+2️⃣ ไม่มีแพทย์อยู่ หรือไม่บอกชื่อแพทย์ผู้ฉีด
+3️⃣ รับประกันผล หรือบอกว่าไม่มีความเสี่ยงเลย
+4️⃣ ฉีดนอกสถานพยาบาล เช่น ที่บ้าน โรงแรม หรือร้านเสริมสวย
+
+ตรวจสอบเองได้ทางออนไลน์
+• คลินิก: ระบบตรวจสอบสถานพยาบาลเอกชน กรมสนับสนุนบริการสุขภาพ (hosp.hss.moph.go.th)
+• แพทย์: ตรวจสอบรายชื่อกับแพทยสภา (tmc.or.th)
+• ผลิตภัณฑ์: ขอดูกล่อง เลขทะเบียน อย. และวันหมดอายุก่อนฉีด แล้วตรวจสอบที่ oryor.com
+
+อ่านเช็กลิสต์ 7 ข้อฉบับเต็ม 👉 vinfinityclinic.com/articles/choosing-filler-clinic-udon/
+ที่ Vinfinity แพทย์ประเมินและฉีดเองทุกเคส และเปิดกล่องให้ตรวจสอบต่อหน้า · ส่งรูปหน้าตรงและด้านข้างมาปรึกษาได้ทางไลน์ @vinfinityclinic
+นพ.เดโชวัต พรมดา (ว.48943) · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Before filler, check for these 4 warning signs. Filler is a medical procedure — if you see any of these, stop and think first: 1) the price is unusually low, or they won't open the box in front of you; 2) there's no doctor, or they won't tell you the injecting doctor's name; 3) results are "guaranteed", or you're told there's no risk at all; 4) it's done outside a licensed clinic — at home, in a hotel or a beauty salon. You can check online yourself: the clinic licence (hosp.hss.moph.go.th), the doctor (Medical Council, tmc.or.th) and the product's Thai FDA number (oryor.com). Full 7-point checklist: vinfinityclinic.com/articles/choosing-filler-clinic-udon/ · At Vinfinity the doctor assesses and injects every case and opens the box in front of you. Consultations in English: LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ฟิลเลอร์ #เลือกคลินิก #ฉีดฟิลเลอร์ปลอดภัย #VinfinityClinic #คลินิกอุดร #อุดรธานี #FillerSafety #UdonThani
+Alt text: แพทย์อธิบาย 4 สัญญาณที่ควรระวังก่อนฉีดฟิลเลอร์ และวิธีตรวจสอบคลินิก แพทย์ และเลขทะเบียน อย. / Doctor explaining 4 warning signs before filler and how to check the clinic, doctor and Thai FDA number.
+Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/filler-clinic-udon-checklist.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้"; numbered 1–4 cards in silver #D5DDEE at 3–18 s; 3 check icons (clinic · doctor · อย.) at 18–25 s. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no PRE/POST, no patient faces, no product boxes, no other clinic shown or named.
+Checks: no banned words (no ดีที่สุด/การันตี/100%/เชี่ยวชาญ/ไม่เจ็บ; "รับประกันผล" appears only as a warning sign, as in the article; EN no best/guaranteed-as-claim/expert/painless — "guaranteed" is quoted as a warning sign); every claim is in the article (สัญญาณที่ควรระวัง, checklist, แหล่งตรวจสอบทางการ, เกี่ยวกับ Vinfinity); no competitor named. Not for paid ads.
