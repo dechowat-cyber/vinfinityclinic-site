@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Sun 24 Jan 2027 are DRAFT READY (Draft 43 = Thai "4 warning signs before filler" reel). Next run: add Wed 27 Jan / Fri 29 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), Sculptra/Ellanse "how many sessions" reel, PN Lao/EN variant.
+2. All slots to Wed 27 Jan 2027 are DRAFT READY (Draft 44 = skin booster vs filler carousel). Next run: add Fri 29 Jan / Sun 31 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), Sculptra/Ellanse "how many sessions" reel, PN Lao/EN variant.
 2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -73,6 +73,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Wed 20 Jan 2027 | TikTok / Reels + FB (20–25 s) | Thinning hair: "ผมบาง ต้องรอนานแค่ไหน" — find the cause first; month 1–2 may shed more, month 3–4 fine new hairs, judge at 6–12 months with standard photos; stopping often lets genetic thinning return (from /articles/hair-loss-treatment-evidence/ "ต้องรอนานแค่ไหน" + "ที่ Vinfinity วางแผนอย่างไร"; no drug names, no promo — gift calendar over) — DRAFT READY (Draft 41) | "ผมบาง ทำไป 2 เดือนแล้วร่วงหนักกว่าเดิม?" | LINE: send photos of crown, parting and front hairline | real doctor photo + articles hair-loss illustration |
 | Fri 22 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ฉีดครั้งแรก เริ่มจากอะไรดี" — first-timers usually start with HA filler because it can be dissolved if needed; Sculptra and Ellansé cannot be dissolved, so they suit a later, planned stage (from /articles/sculptra-ellanse-vs-ha-filler/ "เลือกแบบไหนดี" + "ที่ Vinfinity ใช้อย่างไร"; reel angle differs from the 6 Nov timeline reel and the 30 Dec carousel Draft 31); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 42) | "ฉีดครั้งแรก ทำไมหมอมักเริ่มจากแบบที่แก้ไขได้" | /articles/sculptra-ellanse-vs-ha-filler/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/sculptra-ellanse-ha-filler-timeline.jpg |
 | Sun 24 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้" — warning signs: price unusually low or box not opened in front of you; no doctor / injector name not given; results "guaranteed" or "no risk at all"; injected outside a licensed clinic (home, hotel, salon); how to check: hosp.hss.moph.go.th, tmc.or.th, oryor.com (from /articles/choosing-filler-clinic-udon/ "สัญญาณที่ควรระวัง" + checklist; Thai reel angle differs from the 27 Nov checklist carousel Draft 15 and the EN Draft 38); no other clinic named; gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 43) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้ก่อน" | /articles/choosing-filler-clinic-udon/ + LINE ส่งรูป | doctor talking-head (team films) + articles/filler-clinic-udon-checklist.jpg |
+| Wed 27 Jan 2027 | FB + IG carousel (5 slides) | "ผิวโทรม แต่หน้าไม่ได้ยุบ" — skin booster vs filler: boosters improve skin quality (hydration, firmness, radiance), they do not change face shape; 3 booster groups matched to skin problem (HA · PN/PDRN · amino-acid/vitamin); usually a course; small bumps/redness 1–3 days; who should tell the doctor first (from /skin-booster/; different angle from the PN HMW/LMW Drafts 6/29 and Vitaran Draft 16); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no PRE/POST — DRAFT READY (Draft 44) | "ผิวโทรม แต่หน้าไม่ได้ยุบ ต้องฟิลเลอร์ไหม" | /skin-booster/ + LINE ส่งรูปหน้าในแสงธรรมชาติ | assets/img/treatment.jpg + navy text slides |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -835,7 +836,7 @@ TH caption:
 ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
 
 EN caption:
-Same filler as your friend — so why a different result? Four reasons: 1) each gel behaves differently (firmness, cohesivity, how much water it draws); 2) everyone's tissue is different (skin thickness, muscle strength, how much the area moves); 3) the area matters — a 2026 study found that at 12 weeks the measured volume was about 10% in the lips versus about 60% in the cheeks; 4) the layer and technique change shape and how natural it looks. At Vinfinity the doctor starts from the problem and the layer, not the brand, uses a small amount and reviews after about 2 weeks. Full article with references: vinfinityclinic.com/en/articles/ · Dr. Dechowat Promda (license 48943) · consultations in English · closed Tuesdays. Results vary from person to person. All procedures carry possible side effects. LINE @vinfinityclinic · Messenger m.me/Vinfinity.Clinic
+Same filler as your friend — so why a different result? Four reasons: 1) each gel behaves differently (firmness, cohesivity, how much water it draws); 2) everyone's tissue is different (skin thickness, muscle strength, how much the area moves); 3) the area matters — a 2026 study found that at 12 weeks the measured volume was about 10% in the lips versus about 60% in the cheeks; 4) the layer and technique change shape and how natural it looks. At Vinfinity the doctor starts from the problem and the layer, not the brand, uses a small amount and reviews after about 2 weeks. Full article with references: vinfinityclinic.com/en/articles/same-filler-different-results/ · Dr. Dechowat Promda (license 48943) · consultations in English · closed Tuesdays. Results vary from person to person. All procedures carry possible side effects. LINE @vinfinityclinic · Messenger m.me/Vinfinity.Clinic
 
 Hashtags: #ฟิลเลอร์ #ฟิลเลอร์อุดร #VinfinityClinic #TheFillerArchitect #คลินิกอุดร #อุดรธานี #DermalFiller #UdonThani
 Alt text: กราฟิกเปรียบเทียบปริมาตรฟิลเลอร์ที่วัดได้ที่ปากและแก้มหลัง 12 สัปดาห์ พร้อมข้อความ "ฟิลเลอร์ยี่ห้อเดียวกัน ทำไมผลไม่เหมือนกัน" / Graphic comparing measured filler volume in the lips and cheeks at 12 weeks, with the text "Same filler, different results — why?".
@@ -1523,3 +1524,44 @@ Hashtags: #ฟิลเลอร์ #เลือกคลินิก #ฉี�
 Alt text: แพทย์อธิบาย 4 สัญญาณที่ควรระวังก่อนฉีดฟิลเลอร์ และวิธีตรวจสอบคลินิก แพทย์ และเลขทะเบียน อย. / Doctor explaining 4 warning signs before filler and how to check the clinic, doctor and Thai FDA number.
 Graphic brief: 9:16 video; cover frame = real photo of the doctor (team films) over articles/filler-clinic-udon-checklist.jpg (label "ภาพประกอบ / Illustration"); dark navy gradient (#0B142E → #1A326B) bottom 50%; silver #EEF2F8 hook "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้"; numbered 1–4 cards in silver #D5DDEE at 3–18 s; 3 check icons (clinic · doctor · อย.) at 18–25 s. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band. No price, no promo, no PRE/POST, no patient faces, no product boxes, no other clinic shown or named.
 Checks: no banned words (no ดีที่สุด/การันตี/100%/เชี่ยวชาญ/ไม่เจ็บ; "รับประกันผล" appears only as a warning sign, as in the article; EN no best/guaranteed-as-claim/expert/painless — "guaranteed" is quoted as a warning sign); every claim is in the article (สัญญาณที่ควรระวัง, checklist, แหล่งตรวจสอบทางการ, เกี่ยวกับ Vinfinity); no competitor named. Not for paid ads.
+
+### 2026-12-11
+- Friday: Marketing light + Branding deep. promos.ts / gifts.ts / referral.ts unchanged since 93447a2 (Stylage Special Lips to 15 Dec; gift calendar to 31 Dec; referral to 15 Dec).
+- Today's slot Fri 11 Dec = Draft 23 (carousel "same filler, different results") — re-checked: article live at /articles/same-filler-different-results/ (TH + EN), no banned words, no price, no brand; full TH caption in today's report. EN caption link sharpened to vinfinityclinic.com/en/articles/same-filler-different-results/ (it pointed at the article index). Next: Sun 13 Dec = Draft 24 (referral last call; last open day Mon 14 Dec).
+- Still open for the doctor: Draft 34 (Stylage, backlog 1b) — promo ends Tue 15 Dec (clinic closed) so the last open day is Mon 14 Dec; gift-calendar LINE card for Sat 12 Dec still has no entry in scheduledBroadcasts.ts — tomorrow, decide today.
+- Done: Draft 44 for Wed 27 Jan 2027 (carousel "skin booster vs filler") below — facts only from /skin-booster/. Calendar now runs to 27 Jan 2027.
+- No market watch (Mondays only). No ads touched.
+
+#### Draft 44 — Wed 27 Jan 2027 · FB + IG carousel (5 slides, 1080×1350) · "ผิวโทรม แต่หน้าไม่ได้ยุบ"
+Slides: 1) "ผิวโทรม แต่หน้าไม่ได้ยุบ ต้องฟิลเลอร์ไหม?" · 2) "ฟิลเลอร์ = ปรับโครงหน้า เติมตำแหน่งที่ยุบ · สกินบูสเตอร์ = ดูแลคุณภาพผิว ไม่เปลี่ยนรูปหน้า" · 3) "เลือกตามปัญหาผิว: HA → ผิวแห้ง ขาดน้ำ · PN / PDRN → ผิวบาง อ่อนล้า · กรดอะมิโน + วิตามิน → ผิวหมอง ไม่สม่ำเสมอ" · 4) "มักทำเป็นคอร์ส แพทย์กำหนดจำนวนครั้ง · อาจมีตุ่มนูนเล็ก ๆ หรือรอยแดง 1–3 วัน" · 5) "ส่งรูปหน้าในแสงธรรมชาติ ให้คุณหมอดูว่าผิวขาดอะไร"
+TH caption:
+ผิวโทรม แต่หน้าไม่ได้ยุบ ต้องฟิลเลอร์ไหม? 🤔
+หลายคนคิดว่าผิวดูเหนื่อยต้องเติมฟิลเลอร์ แต่สองอย่างนี้ทำงานคนละชั้น
+
+🔹 ฟิลเลอร์: ปรับโครงหน้า เติมตำแหน่งที่ยุบ เช่น ใต้ตา ขมับ คาง
+🔹 สกินบูสเตอร์: ฉีดสารบำรุงเข้าสู่ชั้นผิว ดูแลความชุ่มชื้น ความแน่น และความกระจ่างใส ไม่ได้เปลี่ยนรูปหน้า
+
+สกินบูสเตอร์เองก็มีหลายกลุ่ม คุณหมอเลือกตามปัญหาผิว
+• HA: ผิวแห้ง ขาดน้ำ แต่งหน้าไม่ติด
+• PN / PDRN: ผิวบาง ผิวอ่อนล้า ผิวที่ต้องการการฟื้นฟู
+• กรดอะมิโนและวิตามิน: ผิวหมอง สีผิวไม่สม่ำเสมอ
+บางคนใช้มากกว่าหนึ่งชนิดในคอร์สเดียวกัน
+
+ควรรู้ก่อนทำ
+• มักวางเป็นคอร์สหลายครั้ง แพทย์กำหนดจำนวนครั้งและระยะห่างหลังประเมินผิว
+• อาจมีตุ่มนูนเล็ก ๆ หรือรอยแดงตามจุดฉีด 1–3 วัน ส่วนใหญ่ยุบเอง
+• ตั้งครรภ์ ให้นมบุตร มีการติดเชื้อบริเวณที่จะฉีด หรือแพ้ส่วนประกอบ ควรแจ้งแพทย์ก่อน
+ถ้ามีทั้งผิวโทรมและหน้ายุบหรือหย่อนร่วมด้วย คุณหมอมักวางแผนร่วมกันเป็นชั้น
+
+อ่านต่อ 👉 vinfinityclinic.com/skin-booster/
+💬 ส่งรูปหน้าในแสงธรรมชาติทาง LINE @vinfinityclinic ให้คุณหมอดูว่าผิวคุณขาดอะไร
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การฉีดทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Tired-looking skin, but no hollows — do you need filler? Not necessarily. Filler restores structure and hollow areas (tear trough, temples, chin). A skin booster is injected into the skin itself to support hydration, firmness and radiance — it does not change your face shape. Boosters come in groups the doctor matches to your skin: HA for dry, dehydrated skin; PN / PDRN for thin, tired skin that needs repair; amino-acid and vitamin blends for dull, uneven tone. They are usually planned as a course; small bumps or redness at the injection points can last 1–3 days. Tell the doctor if you are pregnant or breastfeeding, have an infection in the area, or are allergic to any ingredient. More: vinfinityclinic.com/en/skin-booster/ · Send a face photo in natural light — consultations in English via LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic. Dr. Dechowat Promda (license 48943) · closed Tuesdays. Results vary from person to person. All injections carry possible side effects.
+
+Hashtags: #สกินบูสเตอร์ #สกินบูสเตอร์อุดร #ผิวโทรม #VinfinityClinic #คลินิกอุดร #อุดรธานี #SkinBooster #UdonThani
+Alt text: กราฟิกเปรียบเทียบฟิลเลอร์กับสกินบูสเตอร์ และสกินบูสเตอร์ 3 กลุ่มตามปัญหาผิว / Graphic comparing filler with skin boosters, and three skin-booster groups matched to skin concerns.
+Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg with dark navy gradient (#0B142E → #1A326B), silver #EEF2F8 headline. Slide 2: two-column navy slide "ฟิลเลอร์ | สกินบูสเตอร์", silver #D5DDEE text. Slide 3: 3 rows (HA · PN/PDRN · amino + vitamin), text only, no product boxes or brand names. Slide 4: course + 1–3 days note. Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no price, no promo, no PRE/POST, no patient faces.
+Checks: no banned words (no ดีที่สุด/การันตี/100%/เห็นผลทันที/ไม่เจ็บ/เชี่ยวชาญ/ที่สุด; EN no best/instant/painless/permanent/expert); every claim is on /skin-booster/ (สรุปสั้น, ประเภท table, เหมาะกับใคร, คอร์สและการดูแล, ทำร่วมกับอะไรได้, FAQ "ใครไม่ควรทำ"); no product brand named. Not for paid ads.
