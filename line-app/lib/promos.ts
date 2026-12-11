@@ -1,7 +1,7 @@
 import { q, one } from "./db";
 import { logTouch } from "./crm";
 import { image, broadcastText } from "./messages";
-import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG } from "./campaignMedia";
+import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG } from "./campaignMedia";
 import { bookUrl } from "./link";
 import { thaiDate, thaiTime } from "./time";
 import { notifyStaff } from "./notify";
@@ -275,6 +275,28 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "Launch of STYLAGE Special Lips (Vivacy, France) lip filler, 30 Nov–15 Dec 2026: 9,990 THB per 1 cc (regular 18,990 THB), only 10 places, a special quota because Dr. Bas is selecting cases to present at international academic meetings, so the client agrees to before/after photos for academic use. Vinfinity is one of the first 3 clinics in Thailand to offer it. Claim with 'กดรับสิทธิ์' in LINE and book within 48 hours. The doctor assesses first; results vary; not combined with other promotions.",
   categories: ["ฟิลเลอร์"],
   interest: "ปาก|lip|stylage|สไตลาจ|ฟิลเลอร์|filler",
+}, {
+  key: "makeover-2612",
+  label: "New Year Makeover 79,000 · 10 สิทธิ์ (ถึง 31 ธ.ค. 69)",
+  from: "2026-12-12T00:00:00+07:00",
+  until: "2026-12-31T23:59:59+07:00",
+  trigger: /make\s*over|เมค\s*โอเวอร์|เมคโอเวอร์|79,?000|79k/i,
+  image: "/campaign/makeover-2612/1-1x1.jpg",
+  preview: "/campaign/makeover-2612/1-1x1-p.jpg",
+  limit: 10, holdHours: 48,
+  card: {
+    hero: "/campaign/makeover-2612/1-1x1.jpg",
+    title: "New Year Makeover",
+    price: "79,000 บาท / แพ็กเกจ",
+    lines: ["เลือก 1: ร้อยไหม (เส้นตามแพทย์ประเมิน) หรือ ฟิลเลอร์ 5 cc ทั่วหน้า", "+ เซตผิวดารา · Synergy Dotting · Microneedle · ปรับกรอบหน้า · Treatment Premium · ดริปผิว GLOW", "10 สิทธิ์ ถึง 31 ธ.ค. · ใช้ได้ถึง 30 มิ.ย. 70 · ผ่อน 0% สูงสุด 10 เดือน · แพทย์ประเมินก่อนทุกครั้ง"],
+    claimText: "ขอรับสิทธิ์ New Year Makeover 79,000 ค่ะ",
+    detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
+  },
+  text: MAKEOVER_MSG,
+  ask: "ขอรับสิทธิ์ New Year Makeover 79,000 ค่ะ",
+  kb: "New Year Makeover package, 12–31 Dec 2026, 79,000 THB, 10 places, use by 30 Jun 2027: choose ONE main program — thread lift (number of threads as the doctor assesses, no per-thread charge) or 5 cc full-face filler by Dr. Bas — plus star-skin set, Synergy Dotting (2 energies), microneedle, a botulinum-toxin program for face contour/wrinkles, Treatment Premium and GLOW skin drip. 0% installment up to 10 months with participating cards. Doctor assesses first; results vary. Exact session counts per item: ask the team.",
+  categories: ["ฟิลเลอร์", "ยกกระชับ"],
+  interest: "makeover|แพ็ก|ร้อยไหม|ฟิลเลอร์|ยกกระชับ|ปีใหม่",
 }];
 
 export const activePromos = (now = new Date()) =>
