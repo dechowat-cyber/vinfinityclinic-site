@@ -12,6 +12,8 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   { id: "gift-launch-2611-25", set: "gift-2611-25-card", at: "2026-11-25T10:00:00+07:00", until: "2026-11-25T12:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 25 พ.ย. 00:55)" },
   // doctor 30 Nov 2026 11:47: "บอร์ดวันนี้ 14.00 เลยครับ" — Stylage Special Lips launch
   { id: "stylage-lips-2611-30", set: "stylage-lips-2612-card", at: "2026-11-30T14:00:00+07:00", until: "2026-11-30T15:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 30 พ.ย. 11:47)" },
+  // doctor 12 Dec 2026 07:27: "ตั้งส่งบอร์ดแคสต์ Makeover อัตโนมัติ 10:00 วันนี้ ถึงลูกค้าที่ติดต่อได้ทุกคน" — main card only
+  { id: "makeover-2612-12", set: "makeover-2612-card", at: "2026-12-12T10:00:00+07:00", until: "2026-12-12T12:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 12 ธ.ค. 07:27)" },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
