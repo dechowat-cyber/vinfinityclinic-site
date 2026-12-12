@@ -277,7 +277,7 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   interest: "ปาก|lip|stylage|สไตลาจ|ฟิลเลอร์|filler",
 }, {
   key: "makeover-2612",
-  label: "New Year Makeover 79,000 · 10 สิทธิ์ (ถึง 31 ธ.ค. 69)",
+  label: "New Year Makeover 79,000 · ร้อยไหม+ฟิลเลอร์ 5cc · 10 สิทธิ์ (จองถึง 31 ธ.ค. ใช้ถึง 28 ก.พ.)",
   from: "2026-12-12T00:00:00+07:00",
   until: "2026-12-31T23:59:59+07:00",
   trigger: /make\s*over|เมค\s*โอเวอร์|เมคโอเวอร์|79,?000|79k/i,
@@ -288,15 +288,16 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
     hero: "/campaign/makeover-2612/1-1x1.jpg",
     title: "New Year Makeover",
     price: "79,000 บาท / แพ็กเกจ",
-    lines: ["เลือก 1: ร้อยไหม (เส้นตามแพทย์ประเมิน) หรือ ฟิลเลอร์ 5 cc ทั่วหน้า", "+ เซตผิวดารา · Synergy Dotting · Microneedle · ปรับกรอบหน้า · Treatment Premium · ดริปผิว GLOW", "10 สิทธิ์ ถึง 31 ธ.ค. · ใช้ได้ถึง 30 มิ.ย. 70 · ผ่อน 0% สูงสุด 10 เดือน · แพทย์ประเมินก่อนทุกครั้ง"],
+    was: "มูลค่ารวมกว่า 100,000",
+    lines: ["ร้อยไหมยกกระชับ (เส้นตามแพทย์ประเมิน) + ฟิลเลอร์ 5 cc ทั่วหน้า", "+ เซตผิวดารา · Synergy Dotting · Microneedle ×3 · ปรับกรอบหน้า · Treatment Premium ×3 · ดริปผิว GLOW ×3", "ซื้อเป็นของขวัญได้ · 10 สิทธิ์ จองถึง 31 ธ.ค. · ใช้ภายใน 28 ก.พ. 70 · ผ่อน 0% 10 เดือน"],
     claimText: "ขอรับสิทธิ์ New Year Makeover 79,000 ค่ะ",
     detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
   },
   text: MAKEOVER_MSG,
   ask: "ขอรับสิทธิ์ New Year Makeover 79,000 ค่ะ",
-  kb: "New Year Makeover package, 12–31 Dec 2026, 79,000 THB, 10 places, use by 30 Jun 2027: choose ONE main program — thread lift (number of threads as the doctor assesses, no per-thread charge) or 5 cc full-face filler by Dr. Bas — plus star-skin set, Synergy Dotting (2 energies), microneedle, a botulinum-toxin program for face contour/wrinkles, Treatment Premium and GLOW skin drip. 0% installment up to 10 months with participating cards. Doctor assesses first; results vary. Exact session counts per item: ask the team.",
+  kb: "New Year Makeover package: book 12–31 Dec 2026, 79,000 THB (total value over 100,000), 10 places, must be used by 28 Feb 2027. Includes BOTH thread lift (number of threads as the doctor assesses, no per-thread charge) AND 5 cc full-face filler by Dr. Bas, plus star-skin set x1, Synergy Dotting (2 energies) x1, microneedle x3, a botulinum-toxin program for face contour/wrinkles (1 area), Treatment Premium x3, GLOW skin drip x3. Can be bought as a gift for someone else (tell the team the recipient name). 0% installment up to 10 months with participating cards. Doctor assesses first; results vary.",
   categories: ["ฟิลเลอร์", "ยกกระชับ"],
-  interest: "makeover|แพ็ก|ร้อยไหม|ฟิลเลอร์|ยกกระชับ|ปีใหม่",
+  interest: "makeover|แพ็ก|ร้อยไหม|ฟิลเลอร์|ยกกระชับ|ปีใหม่|ของขวัญ",
 }];
 
 export const activePromos = (now = new Date()) =>
