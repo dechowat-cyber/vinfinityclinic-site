@@ -55,7 +55,8 @@ Vinfinity เป็น 1 ใน 3 คลินิกแรกในประเ�
 
 export const MAKEOVER_MSG = `🎁 NEW YEAR MAKEOVER · ของขวัญปีใหม่ ให้ตัวเอง และคนที่คุณรัก
 แปลงโฉมทั้งหน้า ครบในแพ็กเดียว
-มูลค่ารวม 125,000 เหลือ 79,000.- (ประหยัด 46,000)
+มูลค่ารวม 126,060 เหลือ 79,000.- (ประหยัด 47,060)
+ผ่อน 0% เหลือเดือนละ 7,900.-
 
 ✨ ได้ทั้ง 2 โปรแกรมหลัก
 • ร้อยไหมยกกระชับ (จำนวนเส้นตามแพทย์ประเมิน ไม่คิดเพิ่มตามเส้น)
@@ -140,7 +141,7 @@ export const MEDIA: MediaSet[] = [
   giftSet("11-25", "เปิดแล้ว! ปฏิทินของขวัญ สวยก่อนปีใหม่ (25 พ.ย. – 31 ธ.ค.) เปิดได้วันละ 1 กล่อง"), giftSet("12-01", "กล่องใหญ่ต้อนรับเดือนธันวา"),
   giftSet("12-12", "12.12 กล่องใหญ่"), giftSet("12-21", "กล่องใหญ่กลางเดือน"), giftSet("12-25", "Merry Christmas"), giftSet("12-31", "กล่องสุดท้ายของปี"),
   { ...set("friends-2611", "ชวนเพื่อนมาสวยด้วยกัน · ข้อความ + การ์ด (3 พ.ย. – 15 ธ.ค.)", "friends-2611", 1, "1x1", FRIENDS_MSG, "reachable=1"), invite: true, from: "2026-11-03T00:00:00+07:00", until: "2026-12-15T23:59:59+07:00" },
-  { ...set("makeover-2612-card", "New Year Makeover 79,000 · 10 สิทธิ์ ถึง 31 ธ.ค.", "makeover-2612", 1, "1x1", MAKEOVER_MSG, "reachable=1"), promo: "makeover-2612", from: "2026-12-12T00:00:00+07:00", until: "2026-12-31T23:59:59+07:00" },
+  { ...set("makeover-2612-card", "New Year Makeover 79,000 · 10 สิทธิ์ ถึง 31 ธ.ค.", "makeover-2612", 2, "1x1", MAKEOVER_MSG, "reachable=1"), promo: "makeover-2612", from: "2026-12-12T00:00:00+07:00", until: "2026-12-31T23:59:59+07:00" },
   { ...set("stylage-lips-2612-card", "Stylage Special Lips 9,990 · เปิดตัว · การ์ดกดรับสิทธิ์ (10 สิทธิ์)", "stylage-lips-2612", 1, "1x1", STYLAGE_LIPS_MSG, "reachable=1"), promo: "stylage-lips-2612", from: "2026-11-30T00:00:00+07:00", until: "2026-12-15T23:59:59+07:00" },
   { ...set("sculptra-maint-2611", "Sculptra Maintenance 15,990 · โทนคอรัล (เวอร์ชัน A)", "sculptra-maint-2611", 1, "1x1", SCULPTRA_MAINT_MSG, "treated_cat=%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B8%E0%B9%89%E0%B8%99%E0%B8%84%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B8%99&reachable=1"), segmentLabel: "เคยทำ Sculptra (กระตุ้นคอลลาเจน)", promo: "sculptra-maint-2611", from: "2026-11-30T00:00:00+07:00", until: "2026-11-30T23:59:59+07:00" },
   { ...set("sculptra-maint-2611b", "Sculptra Maintenance 15,990 · โทนชมพูเบอร์รี (สีกล่อง Sculptra · เวอร์ชัน B)", "sculptra-maint-2611b", 1, "1x1", SCULPTRA_MAINT_MSG, "treated_cat=%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B8%E0%B9%89%E0%B8%99%E0%B8%84%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B8%99&reachable=1"), segmentLabel: "เคยทำ Sculptra (กระตุ้นคอลลาเจน)", promo: "sculptra-maint-2611", from: "2026-11-30T00:00:00+07:00", until: "2026-11-30T23:59:59+07:00" },
