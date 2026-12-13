@@ -13,8 +13,8 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Wed 27 Jan 2027 are DRAFT READY (Draft 44 = skin booster vs filler carousel). Next run: add Fri 29 Jan / Sun 31 Jan 2027 slots — from 1 Jan the gift calendar is over (claimed gifts stay valid to 31 Jan; say so, no new boxes); New Year holiday-hours Story only once the doctor gives holiday hours (not verified). Ideas left: Lao variant (backlog 7), Sculptra/Ellanse "how many sessions" reel, PN Lao/EN variant.
-2c. Doctor to decide: an organic FB/IG post or Story for the gift-calendar launch (today's broadcast 10:00 is LINE only). Draft 28 works as a Story from 26 Nov if wanted.
+2. All slots to Fri 29 Jan 2027 are DRAFT READY (Draft 46 = HIFU "lift or fill?" carousel). Next run: add Sun 31 Jan 2027 — gift-calendar claims expire that day (say so only if the doctor wants a reminder; no new boxes). Ideas left: Lao variant (backlog 7), chin filler profile carousel (/filler/chin/, unused so far), lip filler "natural shape" reel (/filler/lips/), PN Lao/EN variant. New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
+2c. /en/price/ has no New Year Makeover row (TH /price/ has it since 12 Dec, 0e654aa). Patient-facing price content → branch only after the doctor says he wants it on the English page (English-speaking patients rising). Draft 28 still usable as a gift-calendar Story to 30 Dec.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1a. Doctor to OK Draft 45 (New Year Makeover organic feed post + Story): (a) post it at all, Sat 12 Dec evening or Mon 14 Dec? (b) OK to print "มูลค่ารวม 126,060 / ประหยัด 47,060" publicly — ดริปผิว GLOW has no stand-alone price on /price/, so its 10,500 in the value is not checkable by readers; version B of the caption leaves the value line out. (c) "ไม่จำกัดเส้น/ช็อต" kept only with "ตามแพทย์ประเมิน".
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
@@ -27,7 +27,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
 8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
 
-## 2-week content calendar (1 Nov – 30 Dec 2026)
+## 2-week content calendar (1 Nov 2026 – 29 Jan 2027)
 Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day off — dates unchanged). Clinic closed Tuesdays.
 | Date | Channel | Topic | Hook | CTA | Asset |
 |---|---|---|---|---|---|
@@ -76,6 +76,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Fri 22 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ฉีดครั้งแรก เริ่มจากอะไรดี" — first-timers usually start with HA filler because it can be dissolved if needed; Sculptra and Ellansé cannot be dissolved, so they suit a later, planned stage (from /articles/sculptra-ellanse-vs-ha-filler/ "เลือกแบบไหนดี" + "ที่ Vinfinity ใช้อย่างไร"; reel angle differs from the 6 Nov timeline reel and the 30 Dec carousel Draft 31); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 42) | "ฉีดครั้งแรก ทำไมหมอมักเริ่มจากแบบที่แก้ไขได้" | /articles/sculptra-ellanse-vs-ha-filler/ + LINE ส่งรูป + ประวัติการฉีด | doctor talking-head (team films) + articles/sculptra-ellanse-ha-filler-timeline.jpg |
 | Sun 24 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้" — warning signs: price unusually low or box not opened in front of you; no doctor / injector name not given; results "guaranteed" or "no risk at all"; injected outside a licensed clinic (home, hotel, salon); how to check: hosp.hss.moph.go.th, tmc.or.th, oryor.com (from /articles/choosing-filler-clinic-udon/ "สัญญาณที่ควรระวัง" + checklist; Thai reel angle differs from the 27 Nov checklist carousel Draft 15 and the EN Draft 38); no other clinic named; gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 43) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้ก่อน" | /articles/choosing-filler-clinic-udon/ + LINE ส่งรูป | doctor talking-head (team films) + articles/filler-clinic-udon-checklist.jpg |
 | Wed 27 Jan 2027 | FB + IG carousel (5 slides) | "ผิวโทรม แต่หน้าไม่ได้ยุบ" — skin booster vs filler: boosters improve skin quality (hydration, firmness, radiance), they do not change face shape; 3 booster groups matched to skin problem (HA · PN/PDRN · amino-acid/vitamin); usually a course; small bumps/redness 1–3 days; who should tell the doctor first (from /skin-booster/; different angle from the PN HMW/LMW Drafts 6/29 and Vitaran Draft 16); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no PRE/POST — DRAFT READY (Draft 44) | "ผิวโทรม แต่หน้าไม่ได้ยุบ ต้องฟิลเลอร์ไหม" | /skin-booster/ + LINE ส่งรูปหน้าในแสงธรรมชาติ | assets/img/treatment.jpg + navy text slides |
+| Fri 29 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" — HIFU (New Doublo 2.0) works on lax tissue at several depths, filler rebuilds a base that has sunk; many faces need both; who HIFU suits / doesn't; results build over weeks (all from /lifting/ + LIFT_FAQ; first lifting post in the calendar); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 46) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" | /lifting/ + LINE ส่งรูปหน้าตรงและด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1607,3 +1608,42 @@ Hashtags: #NewYearMakeover #ร้อยไหม #ฟิลเลอร์อ�
 Alt text: คุณหมอบาสในคลินิก Vinfinity บนพื้นหลังโทนน้ำเงินเข้ม พร้อมข้อความ New Year Makeover 79,000 บาท / Dr. Bas at Vinfinity Clinic on a dark navy background with the text "New Year Makeover 79,000 THB".
 Graphic brief: Feed 1080×1350: real photo assets/img/dr-bas.jpg (not galderma-*) or clinic-lounge.jpg, dark navy gradient #0B142E → #1A326B over the lower 55%, silver #EEF2F8 headline "ของขวัญปีใหม่ แปลงโฉมทั้งหน้า", "79,000 บาท / แพ็กเกจ", one line "ร้อยไหม + ฟิลเลอร์ 4 cc + ดูแลผิวอีก 6 โปรแกรม", "10 สิทธิ์ · จองถึง 31 ธ.ค." Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band, no patient faces, no PRE/POST, no product boxes. Story 9:16: the existing LINE card line-app/public/campaign/makeover-2612/1-1x1.jpg centred on navy, CTA sticker "ทักไลน์ พิมพ์ โปรเดือนนี้". Do not use staff-value.jpg (staff only).
 Checks: no banned words (no ดีที่สุด/การันตี/100%/เห็นผลทันที/ถาวร/ไม่เจ็บ/เชี่ยวชาญ/ที่สุด; EN no best/instant/painless/permanent/expert); no toxin name or brand; every fact from promos.ts makeover-2612 + MAKEOVER_MSG + /price/; "ไม่จำกัด" always with "ตามแพทย์ประเมิน". Organic only — not for paid ads.
+
+### 2026-12-13
+- Sunday: Marketing light + live-site check (no deep area). promos.ts / gifts.ts / referral.ts / scheduledBroadcasts.ts unchanged since d06e603 (Makeover to 31 Dec; Stylage Lips and referral end Tue 15 Dec = clinic closed, last open day Mon 14 Dec; gift calendar to 31 Dec).
+- Today's slot Sun 13 Dec = Draft 24 (referral last call, Story) — re-checked against referral.ts terms; Version B (no Vitaran reward line) is the safe default while backlog 2b is open. Full TH caption in today's report.
+- Done: Draft 46 for Fri 29 Jan 2027 (carousel "ควรยก หรือควรเติม?", HIFU vs filler) below — facts only from pages/lifting.html + LIFT_FAQ in build.py. Calendar now runs to 29 Jan 2027.
+- Live (via Vercel): production dpl_3EnA6Ubvqhzfwm3i1uHD3ccyj55H (commit 418fcb9) READY; / 200 (ว.48943, Makeover band), /en/price/ 200 (canonical, hreflang, 4 JSON-LD blocks, footer with ฆสพ.อด.100/2568). Found: /en/price/ has no Makeover row (TH has it) → backlog 2c. Nothing broken.
+- No market watch (Mondays only). No ads touched, nothing posted.
+
+#### Draft 46 — Fri 29 Jan 2027 · FB + IG carousel (5 slides, 1080×1350) · "หน้าเริ่มหย่อน ควรยก หรือควรเติม?"
+Slides: 1) "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" · 2) "ยก (HIFU): คลื่นอัลตราซาวด์โฟกัสหลายระดับความลึก กระตุ้นเนื้อเยื่อให้กระชับ ไม่ต้องผ่าตัด" · 3) "เติม (ฟิลเลอร์): ถ้าหน้าหย่อนเพราะโครงด้านล่างยุบ ยกอย่างเดียวอาจไม่พอ" · 4) "เหมาะกับใคร / ใครควรแจ้งแพทย์ก่อน" · 5) "ส่งรูปหน้าตรงและด้านข้าง ให้คุณหมอดูว่าควรยก เติม หรือทำร่วมกัน"
+TH caption:
+หน้าเริ่มหย่อน ควรยก หรือควรเติม? 🤔
+กรอบหน้าเริ่มไม่ชัด แก้มเริ่มตก บางคนต้องยก บางคนต้องเติม และหลายคนต้องทำร่วมกัน
+
+🔹 ยกกระชับ (HIFU New Doublo 2.0): โฟกัสคลื่นอัลตราซาวด์ไปที่ชั้นใต้ผิวหลายระดับความลึก ทั้งชั้นพังผืด ชั้นไขมัน และชั้นผิว กระตุ้นให้เนื้อเยื่อกระชับขึ้น ไม่ต้องผ่าตัด
+🔹 เติมโครง (ฟิลเลอร์): ถ้าหน้าหย่อนเพราะโครงด้านล่างยุบ การยกอย่างเดียวอาจไม่พอ
+
+เหมาะกับ HIFU
+• หย่อนคล้อยระดับน้อยถึงปานกลาง กรอบหน้าเริ่มไม่ชัด เหนียงหย่อนเล็กน้อย
+• อยากให้หน้าดูกระชับ โดยไม่ต้องผ่าตัดและไม่ต้องพักฟื้นนาน
+ควรแจ้งแพทย์ก่อน: ตั้งครรภ์ มีแผลหรือการติดเชื้อบริเวณที่จะทำ มีโลหะหรืออุปกรณ์อิเล็กทรอนิกส์ฝังบริเวณใบหน้า หรือหย่อนมากจนการผ่าตัดเหมาะกว่า
+
+ควรรู้ก่อนทำ
+• ผลจากคอลลาเจนใหม่ค่อย ๆ ชัดขึ้นในช่วงหลายสัปดาห์ถึงไม่กี่เดือน
+• ระหว่างทำอาจรู้สึกร้อนหรือตึงเป็นจังหวะ หลังทำอาจแดงหรือบวมเล็กน้อยระยะสั้น
+• คุณหมอเลือกหัวและจำนวนรอบทีละตำแหน่ง หลีกเลี่ยงบริเวณที่ไขมันน้อยหรือแก้มตอบ เพื่อไม่ให้หน้าดูซูบ
+
+อ่านต่อ 👉 vinfinityclinic.com/lifting/
+💬 ส่งรูปหน้าตรงและด้านข้างทาง LINE @vinfinityclinic ให้คุณหมอดูว่าหน้าคุณควรยก ควรเติม หรือทำร่วมกัน
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Face starting to sag — lift it or fill it? Some faces need lifting, some need volume, many need both. HIFU (New Doublo 2.0) focuses ultrasound at several depths under the skin — the fascia, fat and skin layers — to help tissue tighten without surgery. If the sagging comes from a base that has lost volume, lifting alone may not be enough, so the doctor may plan filler as well. HIFU suits mild to moderate laxity: a softer jawline, cheeks starting to drop, a little looseness under the chin. Tell the doctor first if you are pregnant, have a wound or infection in the area, have metal or electronic implants in the face, or if the laxity is advanced enough that surgery may suit you better. Results from new collagen build gradually over several weeks to a few months; you may feel heat or tightness during treatment and slight short-lived redness or swelling after. The doctor chooses depth and passes area by area and avoids thin or hollow areas so the face doesn't look gaunt. Read more: vinfinityclinic.com/en/lifting/ · Send front and side photos on LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic — consultations in English. Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ยกกระชับอุดร #HIFUอุดร #หน้าหย่อน #ฟิลเลอร์อุดร #VinfinityClinic #คลินิกอุดร #อุดรธานี #UdonThani
+Alt text: กราฟิกเปรียบเทียบการยกกระชับด้วย HIFU กับการเติมโครงด้วยฟิลเลอร์ สำหรับใบหน้าที่เริ่มหย่อน / Graphic comparing HIFU lifting with filler for a face that is starting to sag.
+Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slides 2–3: navy text slides, two labels "ยก" / "เติม" in silver #D5DDEE, simple layer diagram (skin · fat · fascia) drawn as flat lines — no device photo, no PRE/POST. Slide 4: two short lists "เหมาะกับ" / "แจ้งแพทย์ก่อน". Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
+Checks: no banned words (no ดีที่สุด/การันตี/100%/เห็นผลทันที/ถาวร/ไม่เจ็บ/เชี่ยวชาญ/ที่สุด; the page's "กลับไปใช้ชีวิตได้ทันที" deliberately rephrased to "ไม่ต้องพักฟื้นนาน"; EN no best/instant/painless/permanent/expert); every claim is on /lifting/ (สรุปสั้น, ทำงานอย่างไร, เหมาะกับใคร, การเลือกระดับ, ทำร่วมกับฟิลเลอร์) or LIFT_FAQ; no price (evergreen), no promo, no toxin. Not for paid ads.
