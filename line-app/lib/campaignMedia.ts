@@ -2,7 +2,7 @@ import { GIFTS } from "./gifts";
 // Ready-made image sets for LINE campaigns. Files live in /public/campaign/<key>/ so LINE can fetch them over https.
 // Add a set here when marketing hands over a new broadcast; staff pick it on the segments page.
 
-export type MediaSet = { key: string; label: string; images: string[]; previews: string[]; message: string; segment?: string; promo?: string; liveLeft?: boolean; invite?: boolean; comeback?: "A" | "B" | "C"; from?: string; until?: string; segmentLabel?: string };
+export type MediaSet = { key: string; label: string; images: string[]; previews: string[]; message: string; segment?: string; promo?: string; liveLeft?: boolean; extras?: boolean; invite?: boolean; comeback?: "A" | "B" | "C"; from?: string; until?: string; segmentLabel?: string };
 
 const set = (key: string, label: string, dir: string, n: number, size: string, message: string, segment?: string): MediaSet => ({
   key, label, message, segment,
@@ -52,6 +52,21 @@ Vinfinity เป็น 1 ใน 3 คลินิกแรกในประเ�
 ผู้รับสิทธิ์ยินยอมให้บันทึกภาพก่อน–หลังเพื่องานวิชาการ
 แพทย์ประเมินก่อนฉีดทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · ใช้ร่วมกับโปรอื่นไม่ได้
 👉 กด "กดรับสิทธิ์" ในการ์ดด้านล่าง ระบบจะบอกทันทีว่าได้สิทธิ์ที่เท่าไรค่ะ`.replace("{สิทธิ์}", "10");
+
+export const MAKEOVER_R2_MSG = `🔥 ร้อยไหมไม่จำกัดเส้น + ฟิลเลอร์ 4 cc ในแพ็กเดียว
+โปรแกรมนี้ครั้งแรกและครั้งเดียว · ใกล้เต็มแล้ว เหลือ {เหลือ} สิทธิ์
+
+🎁 NEW YEAR MAKEOVER 79,000.- (มูลค่ารวม 126,060)
+ร้อยไหมยกกระชับ ไม่จำกัดเส้น (จำนวนเส้นตามแพทย์ประเมิน) + ฟิลเลอร์ 4 cc วางแผนทั่วหน้า โดยหมอบาส (แบ่งฉีดได้ 2 ครั้ง)
+พร้อมเซตผิวดารา · Synergy Dotting 2 พลังงาน ไม่จำกัดช็อต (ตามแพทย์ประเมิน) · Microneedle 3 ครั้ง · ปรับกรอบหน้า ลดริ้วรอย 1 ตำแหน่ง · Treatment Premium 3 ครั้ง · ดริปผิว GLOW 3 ครั้ง
+
+📸 ดูเคสจริงงานวางแผนทั้งหน้าของหมอบาสในภาพด้านล่าง ละมุน เป็นธรรมชาติ ยังเป็นตัวเอง
+
+🎀 ซื้อเป็นของขวัญให้คนพิเศษได้
+⏳ จองภายใน 31 ธ.ค. 69 · ใช้บริการภายใน 28 ก.พ. 70
+ผ่อน 0% เดือนละ 7,900.- (10 เดือน กับบัตรที่ร่วมรายการ)
+แพทย์ประเมินก่อนทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · ใช้ร่วมกับโปรอื่นไม่ได้
+👉 กด "กดรับสิทธิ์" ในการ์ดด้านล่าง ระบบจะบอกทันทีว่าได้สิทธิ์ที่เท่าไรค่ะ`;
 
 export const MAKEOVER_MSG = `🎁 NEW YEAR MAKEOVER · ของขวัญปีใหม่ ให้ตัวเอง และคนที่คุณรัก
 แปลงโฉมทั้งหน้า ครบในแพ็กเดียว
@@ -141,6 +156,7 @@ export const MEDIA: MediaSet[] = [
   giftSet("11-25", "เปิดแล้ว! ปฏิทินของขวัญ สวยก่อนปีใหม่ (25 พ.ย. – 31 ธ.ค.) เปิดได้วันละ 1 กล่อง"), giftSet("12-01", "กล่องใหญ่ต้อนรับเดือนธันวา"),
   giftSet("12-12", "12.12 กล่องใหญ่"), giftSet("12-21", "กล่องใหญ่กลางเดือน"), giftSet("12-25", "Merry Christmas"), giftSet("12-31", "กล่องสุดท้ายของปี"),
   { ...set("friends-2611", "ชวนเพื่อนมาสวยด้วยกัน · ข้อความ + การ์ด (3 พ.ย. – 15 ธ.ค.)", "friends-2611", 1, "1x1", FRIENDS_MSG, "reachable=1"), invite: true, from: "2026-11-03T00:00:00+07:00", until: "2026-12-15T23:59:59+07:00" },
+  { ...set("makeover-2612-r2", "Makeover 79,000 รอบ 2 · ใกล้เต็ม + เคสจริง", "makeover-2612-r2", 2, "1x1", MAKEOVER_R2_MSG, "reachable=1"), promo: "makeover-2612", liveLeft: true, extras: true, from: "2026-12-13T00:00:00+07:00", until: "2026-12-31T23:59:59+07:00" },
   { ...set("makeover-2612-card", "New Year Makeover 79,000 · 10 สิทธิ์ ถึง 31 ธ.ค.", "makeover-2612", 1, "1x1", MAKEOVER_MSG, "reachable=1"), promo: "makeover-2612", from: "2026-12-12T00:00:00+07:00", until: "2026-12-31T23:59:59+07:00" },
   { ...set("stylage-lips-2612-card", "Stylage Special Lips 9,990 · เปิดตัว · การ์ดกดรับสิทธิ์ (10 สิทธิ์)", "stylage-lips-2612", 1, "1x1", STYLAGE_LIPS_MSG, "reachable=1"), promo: "stylage-lips-2612", from: "2026-11-30T00:00:00+07:00", until: "2026-12-15T23:59:59+07:00" },
   { ...set("sculptra-maint-2611", "Sculptra Maintenance 15,990 · โทนคอรัล (เวอร์ชัน A)", "sculptra-maint-2611", 1, "1x1", SCULPTRA_MAINT_MSG, "treated_cat=%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B8%E0%B9%89%E0%B8%99%E0%B8%84%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B8%99&reachable=1"), segmentLabel: "เคยทำ Sculptra (กระตุ้นคอลลาเจน)", promo: "sculptra-maint-2611", from: "2026-11-30T00:00:00+07:00", until: "2026-11-30T23:59:59+07:00" },
@@ -158,7 +174,7 @@ export const liveMedia = (now = new Date()) => MEDIA.filter((m) => (!m.from || n
 export const mediaSet = (key: string | null | undefined, now = new Date()) => liveMedia(now).find((m) => m.key === key) ?? null;
 
 /** What a campaign stores: a promo marker (sent as text + claim card) or the picture URLs. */
-export const mediaImages = (m: MediaSet | null) => (m?.comeback ? [`comeback:${m.comeback}`] : m?.invite ? ["invite:friends"] : m?.promo ? [`promo:${m.promo}${m.liveLeft ? "@left" : ""}`] : absImages(m?.images ?? []));
+export const mediaImages = (m: MediaSet | null) => (m?.comeback ? [`comeback:${m.comeback}`] : m?.invite ? ["invite:friends"] : m?.promo ? [`promo:${m.promo}${m.liveLeft ? "@left" : ""}`, ...(m.extras ? absImages(m.images.slice(1)) : [])] : absImages(m?.images ?? []));
 
 /** Absolute https URLs (LINE refuses relative or http). Max 4 images so the text still fits in one push (5 objects). */
 export function absImages(paths: string[], base = process.env.APP_URL || "") {

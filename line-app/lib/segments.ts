@@ -138,13 +138,14 @@ export async function createBroadcast(o: { name: string; message: string; withBo
   if (!message) throw new Error("empty_message");
   const pm = parsePromoMarker(o.images);
   const invite = (o.images ?? []).includes("invite:friends");
-  const imgs = invite ? ["invite:friends"] : pm ? (o.images ?? []).filter((u) => u.startsWith("promo:")).slice(0, 1) : (o.images ?? []).filter((u) => /^https:\/\//.test(u)).slice(0, 4);
+  const pmExtras = pm ? (o.images ?? []).filter((u) => /^https:\/\//.test(u)).slice(0, 3) : [];
+  const imgs = invite ? ["invite:friends"] : pm ? [...(o.images ?? []).filter((u) => u.startsWith("promo:")).slice(0, 1), ...pmExtras] : (o.images ?? []).filter((u) => /^https:\/\//.test(u)).slice(0, 4);
   const narrow = o.narrow && (o.narrow.max || o.narrow.gender || o.narrow.ageFrom || o.narrow.ageTo || o.narrow.excludeAudience) ? o.narrow : null;
   const est = narrow?.max ? Math.min(narrow.max, Number(o.reach) || narrow.max) : Math.max(0, Number(o.reach) || 0);
   const c = await one(`insert into campaigns(name, filters, message, with_booking, recipients, created_by, images, kind) values ($1,$2,$3,$4,$5,$6,$7,$8) returning id`,
     [o.name.trim().slice(0, 120) || "บรอดแคสต์", JSON.stringify(narrow ? { narrow } : {}), message, o.withBooking, est, o.staffId, JSON.stringify(imgs), narrow ? "narrowcast" : "broadcast"]);
   const id = Number(c!.id);
-  const msgs = invite ? [{ type: "text", text: message }, inviteBroadcastCard()] : pm ? [{ type: "text", text: message }, ...promoMessages(pm.promo, pm.left)]
+  const msgs = invite ? [{ type: "text", text: message }, inviteBroadcastCard()] : pm ? [{ type: "text", text: message }, ...pmExtras.map((u) => M.image(u, u.replace(/\.jpg$/, "-p.jpg"))), ...promoMessages(pm.promo, pm.left)]
     : [...imgs.map((u) => M.image(u, u.replace(/\.jpg$/, "-p.jpg"))), M.broadcastText(message, o.withBooking)];
   if (narrow) {
     const rid = await narrowcast(msgs, narrow, `ncast:${id}`);
@@ -164,7 +165,10 @@ export function campaignMessages(userId: string, r: { message: string; with_book
   // a promo campaign: the text, then the promo card with its "กดรับสิทธิ์" button (lib/promos.ts)
   if (Array.isArray(r.images) && r.images.includes("invite:friends")) return [{ type: "text", text: r.message }, inviteBroadcastCard()];
   const pm = parsePromoMarker(r.images);
-  if (pm) return [{ type: "text", text: r.message }, ...promoMessages(pm.promo, pm.left)];
+  if (pm) {
+    const extras = (Array.isArray(r.images) ? r.images : []).filter((u): u is string => typeof u === "string" && /^https:\/\//.test(u)).slice(0, 3);
+    return [{ type: "text", text: r.message }, ...extras.map((u) => M.image(u, u.replace(/\.jpg$/, "-p.jpg"))), ...promoMessages(pm.promo, pm.left)];
+  }
   const imgs = (Array.isArray(r.images) ? r.images : []).filter((u): u is string => typeof u === "string" && /^https:\/\//.test(u)).slice(0, 4);
   return [...imgs.map((u) => M.image(u, u.replace(/\.jpg$/, "-p.jpg"))), M.campaign(userId, r.message, r.with_booking, Number(r.campaign_id))];
 }

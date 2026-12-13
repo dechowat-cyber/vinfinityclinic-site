@@ -498,13 +498,14 @@ export const LEFT_TOKEN = "{เหลือ}";
 export async function resolvePromoMarker(images: string[], message: string, now = new Date()) {
   const m = images.find((u) => u.startsWith("promo:"));
   if (!m) return { images, message };
+  const extras = images.filter((u) => /^https:\/\//.test(u)).slice(0, 3); // optional photos sent before the promo card
   const [key, flag] = m.slice(6).split("@");
   const p = promoByKey(key);
   if (!p || !activePromos(now).includes(p)) throw new Error("promo_closed");
-  if (flag !== "left" || !p.limit) return { images: [`promo:${p.key}`], message: message.split(LEFT_TOKEN).join("") };
+  if (flag !== "left" || !p.limit) return { images: [`promo:${p.key}`, ...extras], message: message.split(LEFT_TOKEN).join("") };
   const left = Math.max(0, p.limit - (await seatsUsed(p, now)));
   if (left <= 0) throw new Error("promo_full");
-  return { images: [`promo:${p.key}@${left}`], message: message.split(LEFT_TOKEN).join(String(left)) };
+  return { images: [`promo:${p.key}@${left}`, ...extras], message: message.split(LEFT_TOKEN).join(String(left)) };
 }
 
 /** "promo:<key>@7" → the promo and its seats-left number (null when none). */
