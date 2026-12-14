@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Fri 29 Jan 2027 are DRAFT READY (Draft 46 = HIFU "lift or fill?" carousel). Next run: add Sun 31 Jan 2027 — gift-calendar claims expire that day (say so only if the doctor wants a reminder; no new boxes). Ideas left: Lao variant (backlog 7), chin filler profile carousel (/filler/chin/, unused so far), lip filler "natural shape" reel (/filler/lips/), PN Lao/EN variant. New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
+2. All slots to Sun 31 Jan 2027 are DRAFT READY (Draft 47 = chin filler profile carousel). Next run: add Wed 3 Feb 2027. Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), lip filler "natural shape" reel (/filler/lips/), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
 2c. /en/price/ has no New Year Makeover row (TH /price/ has it since 12 Dec, 0e654aa). Patient-facing price content → branch only after the doctor says he wants it on the English page (English-speaking patients rising). Draft 28 still usable as a gift-calendar Story to 30 Dec.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1a. Doctor to OK Draft 45 (New Year Makeover organic feed post + Story): (a) post it at all, Sat 12 Dec evening or Mon 14 Dec? (b) OK to print "มูลค่ารวม 126,060 / ประหยัด 47,060" publicly — ดริปผิว GLOW has no stand-alone price on /price/, so its 10,500 in the value is not checkable by readers; version B of the caption leaves the value line out. (c) "ไม่จำกัดเส้น/ช็อต" kept only with "ตามแพทย์ประเมิน".
@@ -25,9 +25,9 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 5. Map menu images (assets/img/menu/th-01…16, en-, lo-) to treatments so calendar can point to exact files.
 6. Short-form video scripts (TikTok/Reels 20–30 s) from existing articles: next = (pick from backlog 2 ideas) (choosing-clinic warning signs Draft 43, first-timer HA-vs-stimulator Draft 42, hair-loss timeline Draft 41, men natural filler Draft 40, overfilled face Draft 39, ligaments Draft 11, layers Draft 18, PN Draft 29, tear-trough Draft 35, skincare Draft 36, dissolve re-fill timing Draft 37 done).
 7. Lao-language caption variant for Vientiane audience (site has lo menu images).
-8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30 and 2026-10-31; needs a human to check FB pages or a different source.
+8. Market watch: Udon Thani-local competitor promos (FB pages) — web search surfaced none on 2026-10-30, 10-31 and 12-14; needs a human to check FB pages. 2026-12-14: search "filler clinic Udon Thani" shows Gowabi (B.Mee, The V-Sage, De Charm) and WhatClinic listings for Udon clinics; Vinfinity not seen in either — consider claiming free listings (human task, no paid ads).
 
-## 2-week content calendar (1 Nov 2026 – 29 Jan 2027)
+## 2-week content calendar (1 Nov 2026 – 31 Jan 2027)
 Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day off — dates unchanged). Clinic closed Tuesdays.
 | Date | Channel | Topic | Hook | CTA | Asset |
 |---|---|---|---|---|---|
@@ -77,6 +77,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Sun 24 Jan 2027 | TikTok / Reels + FB (20–25 s) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้" — warning signs: price unusually low or box not opened in front of you; no doctor / injector name not given; results "guaranteed" or "no risk at all"; injected outside a licensed clinic (home, hotel, salon); how to check: hosp.hss.moph.go.th, tmc.or.th, oryor.com (from /articles/choosing-filler-clinic-udon/ "สัญญาณที่ควรระวัง" + checklist; Thai reel angle differs from the 27 Nov checklist carousel Draft 15 and the EN Draft 38); no other clinic named; gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 43) | "ก่อนฉีดฟิลเลอร์ เช็ก 4 สัญญาณนี้ก่อน" | /articles/choosing-filler-clinic-udon/ + LINE ส่งรูป | doctor talking-head (team films) + articles/filler-clinic-udon-checklist.jpg |
 | Wed 27 Jan 2027 | FB + IG carousel (5 slides) | "ผิวโทรม แต่หน้าไม่ได้ยุบ" — skin booster vs filler: boosters improve skin quality (hydration, firmness, radiance), they do not change face shape; 3 booster groups matched to skin problem (HA · PN/PDRN · amino-acid/vitamin); usually a course; small bumps/redness 1–3 days; who should tell the doctor first (from /skin-booster/; different angle from the PN HMW/LMW Drafts 6/29 and Vitaran Draft 16); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no PRE/POST — DRAFT READY (Draft 44) | "ผิวโทรม แต่หน้าไม่ได้ยุบ ต้องฟิลเลอร์ไหม" | /skin-booster/ + LINE ส่งรูปหน้าในแสงธรรมชาติ | assets/img/treatment.jpg + navy text slides |
 | Fri 29 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" — HIFU (New Doublo 2.0) works on lax tissue at several depths, filler rebuilds a base that has sunk; many faces need both; who HIFU suits / doesn't; results build over weeks (all from /lifting/ + LIFT_FAQ; first lifting post in the calendar); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 46) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" | /lifting/ + LINE ส่งรูปหน้าตรงและด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
+| Sun 31 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | Chin filler, profile view: "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" — what the doctor looks at (lower-face length, chin vs lip line from the side, chin–jaw junction), who suits / who should tell the doctor first, filler vs silicone, aftercare (all from /filler/chin/ + CHIN_FAQ; first chin post in the calendar); gift-calendar claim deadline (31 Jan) not mentioned — backlog 2; no price, no promo, no toxin, no PRE/POST (no consented chin case on the site) — DRAFT READY (Draft 47) | "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" | /filler/chin/ + LINE ส่งรูปด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1647,3 +1648,44 @@ Hashtags: #ยกกระชับอุดร #HIFUอุดร #หน้า�
 Alt text: กราฟิกเปรียบเทียบการยกกระชับด้วย HIFU กับการเติมโครงด้วยฟิลเลอร์ สำหรับใบหน้าที่เริ่มหย่อน / Graphic comparing HIFU lifting with filler for a face that is starting to sag.
 Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slides 2–3: navy text slides, two labels "ยก" / "เติม" in silver #D5DDEE, simple layer diagram (skin · fat · fascia) drawn as flat lines — no device photo, no PRE/POST. Slide 4: two short lists "เหมาะกับ" / "แจ้งแพทย์ก่อน". Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
 Checks: no banned words (no ดีที่สุด/การันตี/100%/เห็นผลทันที/ถาวร/ไม่เจ็บ/เชี่ยวชาญ/ที่สุด; the page's "กลับไปใช้ชีวิตได้ทันที" deliberately rephrased to "ไม่ต้องพักฟื้นนาน"; EN no best/instant/painless/permanent/expert); every claim is on /lifting/ (สรุปสั้น, ทำงานอย่างไร, เหมาะกับใคร, การเลือกระดับ, ทำร่วมกับฟิลเลอร์) or LIFT_FAQ; no price (evergreen), no promo, no toxin. Not for paid ads.
+
+### 2026-12-14
+- Monday: Marketing light + SEO deep + market watch. promos.ts prices unchanged since d06e603 (13 Dec commits only add optional photos before the promo card in broadcasts, makeover-2612-r2b media). Running: New Year Makeover to 31 Dec; Stylage Special Lips + referral end Tue 15 Dec (clinic closed) → today Mon 14 Dec is the last open day; gift calendar to 31 Dec.
+- Today's slot Mon 14 Dec = Draft 45 (New Year Makeover feed post) — still waits for the doctor's OK (backlog 1a). Next slot Wed 16 Dec = Draft 25 (filler dissolving carousel, evergreen) — re-checked: no price, no promo, still matches /articles/dissolve-filler-native-tissue/. Full TH caption in today's report.
+- Done: Draft 47 for Sun 31 Jan 2027 (chin filler profile carousel) below — facts only from /filler/chin/ + CHIN_FAQ. Calendar now runs to 31 Jan 2027.
+- Market watch (web search): no Udon competitor December promo found in search results; Gowabi now lists B.Mee, The V-Sage and De Charm (Udon); Vinfinity not listed on Gowabi or WhatClinic results → backlog 8 (human task).
+- No ads touched, nothing posted.
+
+#### Draft 47 — Sun 31 Jan 2027 · FB + IG carousel (5 slides, 1080×1350) · "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง"
+Slides: 1) "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" · 2) "หมอดูอะไร: ความยาวหน้าส่วนล่าง · ระยะคางกับแนวปากจากด้านข้าง · รอยต่อคางกับกราม" · 3) "เป้าหมายคือหน้าสมดุล ไม่ใช่คางแหลมเท่ากันทุกคน" · 4) "ฟิลเลอร์ vs ซิลิโคน" · 5) "ส่งรูปหน้าตรงและด้านข้าง ให้คุณหมอประเมิน"
+TH caption:
+คางสั้น หรือคางถอย? ลองดูจากมุมข้าง 👤
+บางคนหน้าดูกลม ปากดูยื่น หรือกรอบหน้าไม่ชัด ทั้งที่ปัญหาอาจอยู่ที่ "คาง"
+
+🔹 คุณหมอดูอะไรบ้าง
+• ความยาวหน้าส่วนล่าง เทียบกับส่วนกลางและส่วนบน
+• ระยะคางกับแนวปาก เมื่อมองจากด้านข้าง
+• รอยต่อระหว่างคางกับกราม บางคนควรปรับกรอบหน้าร่วมด้วย
+
+🔹 เป้าหมายคือหน้าสมดุล ไม่ใช่คางแหลมเท่ากันทุกคน
+บางคนเหมาะกับคางมน บางคนเหมาะกับคางที่ยาวขึ้นเล็กน้อย คางที่ยาวหรือแหลมเกินโครงหน้าจะดูออกว่าทำมา คุณหมอจึงออกแบบให้เข้ากับจมูก ปาก และกรามของแต่ละคน
+
+🔹 ฟิลเลอร์คาง vs ซิลิโคน
+• ฟิลเลอร์: ไม่ต้องผ่าตัด ใช้เวลาประมาณ 15 นาที อยู่ได้ประมาณ 6–12 เดือนหรือนานกว่าในบางคน เติมเพิ่มหรือสลายด้วยเอนไซม์ได้
+• ซิลิโคน: ต้องผ่าตัด มีแผลและเวลาพักฟื้น อยู่จนกว่าจะผ่าตัดเอาออก แก้ไขยากกว่า
+
+ควรแจ้งแพทย์ก่อน: มีการติดเชื้อหรือสิวอักเสบบริเวณคาง ตั้งครรภ์หรือให้นมบุตร หรือเคยเสริมคาง/มีสารอื่นที่คางอยู่แล้ว
+หลังฉีด: อาจบวมหรือกดเจ็บเล็กน้อย 1–3 วัน งดนวด กด หรือนอนคว่ำทับคาง 1 สัปดาห์
+
+อ่านต่อ 👉 vinfinityclinic.com/filler/chin/
+💬 ส่งรูปหน้าตรงและด้านข้าง (หน้านิ่ง ไม่เงยหน้า) ทาง LINE @vinfinityclinic ให้คุณหมอดูว่าคางควรปรับแค่ไหนให้สมดุลกับหน้า
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Short chin or receding chin? Look at your profile. A face can look round, the lips can look as if they stick out, or the jawline can look soft — and the cause may be the chin. The doctor looks at the length of the lower face compared with the middle and upper face, where the chin sits against the lip line from the side, and where the chin meets the jaw (some faces need the jawline planned too). The goal is a balanced face, not the same pointed chin for everyone: some faces suit a rounded chin, others a slightly longer one, and a chin that is too long or too pointed for the face looks done. Chin filler needs no surgery, takes about 15 minutes, usually lasts about 6–12 months (longer in some people) and can be topped up or dissolved with an enzyme; a silicone implant needs surgery and recovery time and stays until it is surgically removed, which makes it harder to adjust. Tell the doctor first if you have an infection or inflamed acne on the chin, are pregnant or breastfeeding, or already have an implant or other material in the chin. After treatment there may be mild swelling or tenderness for 1–3 days; avoid massaging, pressing or sleeping face-down on the chin for a week. Read more: vinfinityclinic.com/en/filler/chin/ · Send front and side photos on LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic — consultations in English. Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ฟิลเลอร์คาง #ฟิลเลอร์คางอุดร #ฟิลเลอร์อุดร #ปรับรูปหน้า #VinfinityClinic #คลินิกอุดร #อุดรธานี #UdonThani
+Alt text: กราฟิกอธิบายการประเมินคางจากมุมข้าง และการเปรียบเทียบฟิลเลอร์คางกับซิลิโคน / Graphic explaining how a doctor assesses the chin in profile, and chin filler compared with a silicone implant.
+Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slide 2: navy text slide with a simple flat-line side-profile drawing (silver #D5DDEE) marking the three face thirds and the chin–lip line — drawn, not a patient photo. Slide 3: navy text slide "สมดุล ≠ คางแหลม". Slide 4: two-column table ฟิลเลอร์ / ซิลิโคน (4 rows: ผ่าตัด, เวลา, อยู่ได้, ปรับแก้). Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
+Checks: no banned words (no ดีที่สุด/การันตี/100%/เห็นผลทันที/ถาวร/ไม่เจ็บ/เชี่ยวชาญ/ที่สุด; the page's "แพทย์ระวังที่สุด" is not used; EN no best/instant/painless/permanent/expert); every claim is on /filler/chin/ (สรุปสั้น, คางแบบไหนดูสมดุล, ใครเหมาะ, ฟิลเลอร์หรือซิลิโคน, หลังฉีด) or CHIN_FAQ; the page's toxin row for chin dimpling deliberately left out (no toxin in public posts); no price (evergreen), no promo, no PRE/POST. Not for paid ads.

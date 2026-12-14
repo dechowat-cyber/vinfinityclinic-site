@@ -8,7 +8,7 @@
 3. Set up Google Search Console access so this agent can read real queries/impressions (Adspirer connector has a google_search_console tool — check if the account is linked). Meta pixel now set in `window.VF` (seen 2026-12-07); TikTok still empty.
 4. Remaining TH meta descriptions 164–168 codepoints (home, lifting, dissolve page, same-filler article, price 165 incl. prices) — fine visually, trim only if Search Console shows truncation.
 5. Remaining long titles (visible chars, tone marks not counted): TH 62–67 (pn article 67, layered 66, price 65, safety 65, doctor 65). EN 61–68 (skin-booster 67, lips 66, hair-evidence 68, hair 67, natural-filler 67). Trim only if Search Console shows truncation.
-6. Off-site: Thai SERPs for "ฟิลเลอร์ใต้ตา อุดรธานี" / "ฟิลเลอร์ขมับ อุดรธานี" dominated by HDmall; EN by WhatClinic/Thaiger. Hand to marketing agent: claim/verify listings (no paid ads).
+6. Off-site (12-14: Gowabi now lists B.Mee / The V-Sage / De Charm Udon; Vinfinity absent from Gowabi + WhatClinic results). Thai SERPs for "ฟิลเลอร์ใต้ตา อุดรธานี" / "ฟิลเลอร์ขมับ อุดรธานี" dominated by HDmall; EN by WhatClinic/Thaiger. Hand to marketing agent: claim/verify listings (no paid ads).
 7. EN "botox Udon Thani"/"anti-wrinkle Udon Thani" — check SERPs, consider after temple page.
 8. Lao (LO) pages do not exist yet — build only has TH/EN. If Vientiane patients matter, plan /lo/ with hreflang lo.
 9. Banned-word sweep: agent/seo-20261109 merged 2026-11-16. Left as is (not claims): citations "Expert…", "เสียหายถาวร" (ischemia, safety article), award names, "ดีที่สุด" in study context. To check with doctor: "ยกกระชับทันที" (HArmonyCa, /price/).
@@ -91,4 +91,11 @@
 - Audit of built pages: 58 HTML files, 356 images (0 missing alt), 0 duplicate titles/descriptions, all JSON-LD parses, canonical + hreflang th/en/x-default on every indexable page, 1 H1 per page, 0 broken internal links/assets, every sitemap URL exists; 225 hreflang/og:image targets all exist. robots.txt OK (AI bots allowed). Largest assets unchanged: vivacy-paris.jpg 302 KB, gain-2021-trophy.jpg 273 KB (JPG fallbacks). No technical fix needed on main.
 - Expired promos: no Sculptra 15,990 / EM Lift 4,500 on built pages, kb.txt or llms.txt. Gift bar removes itself after 31 Dec 23:59 (data-until) — no action.
 - Live: production dpl_H8mEC9ARXwqBNdufYMBshpB1Zic4 (commit c6d65b7) READY; /price/ 200 with title, canonical, hreflang, 4 JSON-LD blocks. Meta pixel ID now set; TikTok empty (backlog 3).
+- Weekly page proposal: none — temple page (backlog 1) and EM Lift section (0b) still wait for the doctor; agent/seo-20261130 still unmerged (0a). LO pages still none (backlog 8).
+
+### 2026-12-14
+- Rebuild on main (6b70129, shallow clone): `python3 build.py` → 0 file changes; sitemap 56 URLs, xmllint OK.
+- Audit of built pages: 58 HTML files, 357 images (0 missing alt), 233 JSON-LD blocks all parse, 0 duplicate titles/descriptions, canonical + hreflang th/en/x-default on every indexable page, 1 H1 per page, 0 broken internal links/assets, every sitemap URL exists, hreflang/og:image targets exist. robots.txt OK (AI bots allowed). Largest assets: vivacy-paris.jpg 302 KB, gain-2021-trophy.jpg 273 KB, gain-2021-award-stage.jpg 237 KB (JPG fallbacks; WebP served). No technical fix needed on main.
+- Expired promos: no Sculptra 15,990 / EM Lift 4,500 / 18,000 on built pages, kb.txt or llms.txt; Stylage Special Lips (ends 15 Dec) is not on any built page, so nothing to remove after it ends. Gift bar data-until 31 Dec 23:59 on / and /price/.
+- Live: production dpl_6yKt7S6YVHRKyGGiNUQKUvyuqkQd (commit 6b70129) READY; /filler/lips/ 200 with title, canonical, hreflang, 5 JSON-LD blocks.
 - Weekly page proposal: none — temple page (backlog 1) and EM Lift section (0b) still wait for the doctor; agent/seo-20261130 still unmerged (0a). LO pages still none (backlog 8).
