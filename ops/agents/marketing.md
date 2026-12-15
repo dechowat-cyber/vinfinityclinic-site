@@ -13,12 +13,12 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Sun 31 Jan 2027 are DRAFT READY (Draft 47 = chin filler profile carousel). Next run: add Wed 3 Feb 2027. Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), lip filler "natural shape" reel (/filler/lips/), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
+2. All slots to Wed 3 Feb 2027 are DRAFT READY (Draft 48 = lip filler natural-shape reel). Next run: add Fri 5 Feb 2027. Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
 2c. /en/price/ has no New Year Makeover row (TH /price/ has it since 12 Dec, 0e654aa). Patient-facing price content → branch only after the doctor says he wants it on the English page (English-speaking patients rising). Draft 28 still usable as a gift-calendar Story to 30 Dec.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1a. Doctor to OK Draft 45 (New Year Makeover organic feed post + Story): (a) post it at all, Sat 12 Dec evening or Mon 14 Dec? (b) OK to print "มูลค่ารวม 126,060 / ประหยัด 47,060" publicly — ดริปผิว GLOW has no stand-alone price on /price/, so its 10,500 in the value is not checkable by readers; version B of the caption leaves the value line out. (c) "ไม่จำกัดเส้น/ช็อต" kept only with "ตามแพทย์ประเมิน".
 1b. Doctor to decide on Draft 34 (Stylage Special Lips organic post, Thu 3 Dec): (a) post it at all? (b) the site lists lip filler from 9,990 ฿/cc while promos.ts says "ปกติ 18,990" — fix one of them before any public "was/now" price; (c) evidence for "1 ใน 3 คลินิกแรกในไทย" before it goes public. Prices are not ours to change.
-3. EM Lift Early Bird ended 30 Nov — never quote 4,500 / 18,000 (regular 5,990/area/session). Sculptra 15,990 ended 15 Nov — never quote. December running promos = gift calendar + Stylage Special Lips (to 15 Dec) + referral (to 15 Dec).
+3. EM Lift Early Bird ended 30 Nov — never quote 4,500 / 18,000 (regular 5,990/area/session). Sculptra 15,990 ended 15 Nov — never quote. Stylage Special Lips + referral ended 15 Dec — never quote 9,990 lip promo or referral credits after that. Running from 16 Dec = New Year Makeover (to 31 Dec) + gift calendar (to 31 Dec).
 2d. Doctor to approve branch agent/seo-20261130 (30 Nov): /articles/layered-injection-anatomy/ TH+EN now says ligaments stiffen, not loosen (matches the ligament articles). Remove this item once merged.
 3b. EM Lift: ask the doctor for the device name + Thai FDA registration wording so captions/site can say more; until then only the facts in the brief. No /lifting/ or /price/ mention of EM Lift yet — SEO agent to propose a branch once the wording is on file.
 4b. Sculptra waitlist post only if the doctor opens a waitlist (no 15,990 price after 15 Nov or after 10 places). Calendar now runs to 29 Nov; roll again ~22 Nov.
@@ -78,6 +78,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Wed 27 Jan 2027 | FB + IG carousel (5 slides) | "ผิวโทรม แต่หน้าไม่ได้ยุบ" — skin booster vs filler: boosters improve skin quality (hydration, firmness, radiance), they do not change face shape; 3 booster groups matched to skin problem (HA · PN/PDRN · amino-acid/vitamin); usually a course; small bumps/redness 1–3 days; who should tell the doctor first (from /skin-booster/; different angle from the PN HMW/LMW Drafts 6/29 and Vitaran Draft 16); gift calendar over (claimed boxes valid to 31 Jan 2027, not mentioned); no price, no promo, no PRE/POST — DRAFT READY (Draft 44) | "ผิวโทรม แต่หน้าไม่ได้ยุบ ต้องฟิลเลอร์ไหม" | /skin-booster/ + LINE ส่งรูปหน้าในแสงธรรมชาติ | assets/img/treatment.jpg + navy text slides |
 | Fri 29 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" — HIFU (New Doublo 2.0) works on lax tissue at several depths, filler rebuilds a base that has sunk; many faces need both; who HIFU suits / doesn't; results build over weeks (all from /lifting/ + LIFT_FAQ; first lifting post in the calendar); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 46) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" | /lifting/ + LINE ส่งรูปหน้าตรงและด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 | Sun 31 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | Chin filler, profile view: "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" — what the doctor looks at (lower-face length, chin vs lip line from the side, chin–jaw junction), who suits / who should tell the doctor first, filler vs silicone, aftercare (all from /filler/chin/ + CHIN_FAQ; first chin post in the calendar); gift-calendar claim deadline (31 Jan) not mentioned — backlog 2; no price, no promo, no toxin, no PRE/POST (no consented chin case on the site) — DRAFT READY (Draft 47) | "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" | /filler/chin/ + LINE ส่งรูปด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
+| Wed 3 Feb 2027 | TikTok / Reels + FB (20–25 s, 9:16) | Lip filler, natural shape: "ปากอิ่ม แต่ยังเป็นปากของคุณ" — doctor designs to the face (upper:lower ≈ 1:1.6, front AND side view, checked with chin and nose), small amount first then review at ~2 weeks; swelling peaks day 1–2, settles 3–7 days; HA can be dissolved (all from /filler/lips/ + FAQ; first lip post since the Stylage promo ended 15 Dec); no price (lip price wording still to be reconciled — backlog 1b), no promo, no product brand, no PRE/POST, no pain claim — DRAFT READY (Draft 48) | "ปากอิ่ม แต่ยังเป็นปากของคุณ" | /filler/lips/ + LINE ส่งรูปปากหน้าตรง+ด้านข้าง | doctor talking-head (team films) + assets/img/treatment.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1689,3 +1690,48 @@ Hashtags: #ฟิลเลอร์คาง #ฟิลเลอร์คาง�
 Alt text: กราฟิกอธิบายการประเมินคางจากมุมข้าง และการเปรียบเทียบฟิลเลอร์คางกับซิลิโคน / Graphic explaining how a doctor assesses the chin in profile, and chin filler compared with a silicone implant.
 Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slide 2: navy text slide with a simple flat-line side-profile drawing (silver #D5DDEE) marking the three face thirds and the chin–lip line — drawn, not a patient photo. Slide 3: navy text slide "สมดุล ≠ คางแหลม". Slide 4: two-column table ฟิลเลอร์ / ซิลิโคน (4 rows: ผ่าตัด, เวลา, อยู่ได้, ปรับแก้). Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
 Checks: no banned words (no ดีที่สุด/การันตี/100%/เห็นผลทันที/ถาวร/ไม่เจ็บ/เชี่ยวชาญ/ที่สุด; the page's "แพทย์ระวังที่สุด" is not used; EN no best/instant/painless/permanent/expert); every claim is on /filler/chin/ (สรุปสั้น, คางแบบไหนดูสมดุล, ใครเหมาะ, ฟิลเลอร์หรือซิลิโคน, หลังฉีด) or CHIN_FAQ; the page's toxin row for chin dimpling deliberately left out (no toxin in public posts); no price (evergreen), no promo, no PRE/POST. Not for paid ads.
+
+### 2026-12-15
+- Tuesday (clinic closed): Marketing light + live-site check. promos.ts unchanged since 546b7bf (makeover-2612 79,000, to 31 Dec). Stylage Special Lips + referral end today (15 Dec) → from tomorrow running = New Year Makeover + gift calendar; backlog 3 updated.
+- Live check via Vercel (direct fetch to vinfinityclinic.com is blocked from this sandbox): production deployment for 369d6f5 READY; / , /en/ and /price/ return 200 with correct title, canonical and hreflang; /gifts redirects (307) to the LINE app gifts page as designed. /price/ shows the New Year Makeover row; lip filler still "เริ่มต้น 9,990 บาท / cc".
+- Next slot Wed 16 Dec = Draft 25 (filler dissolving carousel, evergreen, no price/promo) — re-checked against /articles/dissolve-filler-native-tissue/; full TH caption in today's report. Draft 45 (Makeover feed post) still waits for the doctor (backlog 1a) — 16 days of booking window left.
+- Done: Draft 48 for Wed 3 Feb 2027 (lip filler natural-shape reel) below — facts only from /filler/lips/ + its FAQ. Calendar now runs to 3 Feb 2027.
+- No ads touched, nothing posted.
+
+#### Draft 48 — Wed 3 Feb 2027 · TikTok / Reels + FB (22 s, 9:16) · "ปากอิ่ม แต่ยังเป็นปากของคุณ"
+Script (doctor talking-head, 4 cuts, on-screen text in silver on navy lower third):
+0–3 s: "ฉีดปากยังไง ให้อิ่มแต่ยังเป็นปากของคุณ"
+3–9 s: "หมอไม่ได้เริ่มจากว่าจะใส่กี่ cc แต่ดูสัดส่วน ปากบนต่อปากล่างประมาณ 1 ต่อ 1.6"
+9–15 s: "ต้องดูทั้งด้านหน้าและด้านข้าง ปากที่ยื่นเกินหน้าเมื่อมองด้านข้าง คือสิ่งที่หมอระวัง เลยดูคู่กับคางและจมูกเสมอ"
+15–22 s: "เริ่มน้อย แล้วนัดดูผลราว 2 สัปดาห์ ค่อยตัดสินใจเติม · ส่งรูปปากให้หมอดูก่อนได้ทาง LINE"
+TH caption:
+ปากอิ่ม แต่ยังเป็นปากของคุณ 💋
+ฟิลเลอร์ปากที่ดูเป็นธรรมชาติ ไม่ได้เริ่มจากจำนวน cc แต่เริ่มจากสัดส่วนของหน้าคุณ
+
+🔹 คุณหมอดูอะไรบ้าง
+• ปากบาง → ความสูงของปากบนและล่าง และความหนาที่เข้ากับรูปหน้า (ปากบนต่อปากล่างประมาณ 1 ต่อ 1.6)
+• ขอบปากไม่ชัด → เส้นขอบปากและกระจับ ไม่เติมจนเป็นขอบแข็ง
+• ปากสองข้างไม่เท่ากัน → ดูทั้งตอนพักและตอนยิ้ม
+• มุมปากตก → ดูโครงรอบปากและคาง บางคนควรดูแลคางหรือร่องข้างปากร่วมด้วย
+และต้องดูดีทั้งมุมตรงและมุมข้าง ปากที่ยื่นเกินหน้าเมื่อมองด้านข้างคือสิ่งที่คุณหมอระวัง จึงประเมินคู่กับคางและจมูกเสมอ
+
+🔹 เริ่มน้อย แล้วค่อยดูผล
+ส่วนใหญ่เริ่มที่ปริมาณน้อย นัดดูผลราว 2 สัปดาห์เมื่อบวมยุบหมด แล้วค่อยตัดสินใจว่าจะเติมเพิ่มหรือไม่
+หลังฉีด ปากบวมมากใน 1–2 วันแรก ค่อย ๆ ยุบใน 3–7 วัน
+ฟิลเลอร์ไฮยาลูรอนิกแอซิดสลายได้ด้วยเอนไซม์โดยแพทย์ ถ้าไม่ชอบรูปปาก ควรรอให้บวมยุบก่อนแล้วให้แพทย์ประเมิน
+
+ควรแจ้งแพทย์ก่อน: เคยเป็นเริมที่ปาก (อาจต้องรับยาป้องกันก่อนฉีด) มีแผลติดเชื้อ ตั้งครรภ์หรือให้นมบุตร
+ถ้าปวดมากขึ้นเรื่อย ๆ ผิวซีดหรือคล้ำเป็นแถบ ให้ติดต่อคลินิกทันที
+
+อ่านต่อ 👉 vinfinityclinic.com/filler/lips/
+💬 ส่งรูปหน้าตรงและด้านข้างในแสงธรรมชาติ ไม่ทาลิป พร้อมรูปปากที่ชอบ ทาง LINE @vinfinityclinic ให้คุณหมอดูว่าทำได้แค่ไหนให้ยังดูเป็นธรรมชาติ
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Fuller lips that still look like yours. Natural-looking lip filler starts from your face's proportions, not from a number of cc. The doctor looks at the height of the upper and lower lip (roughly 1 to 1.6), the lip border and cupid's bow (without making a hard edge), differences between the two sides at rest and when smiling, and the structure around the mouth and chin when the corners turn down. Lips must look right from the front and from the side — lips that stick out past the face in profile are what the doctor watches for, so the chin and nose are always assessed too. Most people start with a small amount and come back at about 2 weeks, once swelling has settled, before deciding on more. Swelling peaks on day 1–2 and settles over 3–7 days. Hyaluronic acid filler can be dissolved by a doctor with an enzyme. Tell the doctor first if you have had cold sores on the lips, an infection there, or are pregnant or breastfeeding. Read more: vinfinityclinic.com/en/filler/lips/ · Send front and side photos (natural light, no lipstick) on LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic — consultations in English. Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ฟิลเลอร์ปาก #ฟิลเลอร์ปากอุดร #ฟิลเลอร์อุดร #ปากอิ่ม #VinfinityClinic #TheFillerArchitect #คลินิกอุดร #อุดรธานี #UdonThani
+Alt text: คุณหมออธิบายการออกแบบรูปปากให้เข้ากับสัดส่วนใบหน้า ทั้งด้านหน้าและด้านข้าง / The doctor explains how lip filler is planned to fit the face's proportions, from the front and from the side.
+Graphic brief: 9:16 video, doctor talking-head filmed in the clinic (team films). Lower third: dark navy gradient (#0B142E → #1A326B) with silver #EEF2F8 text. Cover frame: real clinic photo assets/img/treatment.jpg with navy gradient over the lower 50% and the hook "ปากอิ่ม แต่ยังเป็นปากของคุณ". At 3–9 s a simple flat-line lip drawing (silver #D5DDEE) marking upper : lower ≈ 1 : 1.6; at 9–15 s a flat-line side-profile drawing with the nose–chin line — drawn, not a patient photo. Small text footer credit throughout: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
+Checks: no banned words (the page's "ระวังที่สุด" rewritten as "ระวัง"; the FAQ's "ส่วนใหญ่ทนได้สบาย" pain line left out — no pain claim; no ดีที่สุด/การันตี/100%/เห็นผลทันที/ถาวร/ไม่เจ็บ/เชี่ยวชาญ; EN no best/instant/painless/permanent/expert); every claim is on /filler/lips/ (สรุปสั้น, ออกแบบรูปปาก, ใครเหมาะ, ขั้นตอน, หลังฉีด, FAQ); no price (site 9,990/cc vs old promo "ปกติ 18,990" still unreconciled — backlog 1b), no promo (Stylage Special Lips ended 15 Dec), no product brand, no PRE/POST. Not for paid ads.
