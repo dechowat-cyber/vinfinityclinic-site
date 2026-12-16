@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Wed 3 Feb 2027 are DRAFT READY (Draft 48 = lip filler natural-shape reel). Next run: add Fri 5 Feb 2027. Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
+2. All slots to Fri 5 Feb 2027 are DRAFT READY (Draft 49 = nasolabial-fold carousel). Next run: add Sun 7 Feb 2027 (idea: Valentine's, 14 Feb — lead-time planning, no discount invented; or temples from /filler/). Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
 2c. /en/price/ has no New Year Makeover row (TH /price/ has it since 12 Dec, 0e654aa). Patient-facing price content → branch only after the doctor says he wants it on the English page (English-speaking patients rising). Draft 28 still usable as a gift-calendar Story to 30 Dec.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1a. Doctor to OK Draft 45 (New Year Makeover organic feed post + Story): (a) post it at all, Sat 12 Dec evening or Mon 14 Dec? (b) OK to print "มูลค่ารวม 126,060 / ประหยัด 47,060" publicly — ดริปผิว GLOW has no stand-alone price on /price/, so its 10,500 in the value is not checkable by readers; version B of the caption leaves the value line out. (c) "ไม่จำกัดเส้น/ช็อต" kept only with "ตามแพทย์ประเมิน".
@@ -79,6 +79,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Fri 29 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" — HIFU (New Doublo 2.0) works on lax tissue at several depths, filler rebuilds a base that has sunk; many faces need both; who HIFU suits / doesn't; results build over weeks (all from /lifting/ + LIFT_FAQ; first lifting post in the calendar); gift calendar over; no price, no promo, no PRE/POST — DRAFT READY (Draft 46) | "หน้าเริ่มหย่อน ควรยก หรือควรเติม?" | /lifting/ + LINE ส่งรูปหน้าตรงและด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 | Sun 31 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | Chin filler, profile view: "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" — what the doctor looks at (lower-face length, chin vs lip line from the side, chin–jaw junction), who suits / who should tell the doctor first, filler vs silicone, aftercare (all from /filler/chin/ + CHIN_FAQ; first chin post in the calendar); gift-calendar claim deadline (31 Jan) not mentioned — backlog 2; no price, no promo, no toxin, no PRE/POST (no consented chin case on the site) — DRAFT READY (Draft 47) | "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" | /filler/chin/ + LINE ส่งรูปด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 | Wed 3 Feb 2027 | TikTok / Reels + FB (20–25 s, 9:16) | Lip filler, natural shape: "ปากอิ่ม แต่ยังเป็นปากของคุณ" — doctor designs to the face (upper:lower ≈ 1:1.6, front AND side view, checked with chin and nose), small amount first then review at ~2 weeks; swelling peaks day 1–2, settles 3–7 days; HA can be dissolved (all from /filler/lips/ + FAQ; first lip post since the Stylage promo ended 15 Dec); no price (lip price wording still to be reconciled — backlog 1b), no promo, no product brand, no PRE/POST, no pain claim — DRAFT READY (Draft 48) | "ปากอิ่ม แต่ยังเป็นปากของคุณ" | /filler/lips/ + LINE ส่งรูปปากหน้าตรง+ด้านข้าง | doctor talking-head (team films) + assets/img/treatment.jpg |
+| Fri 5 Feb 2027 | FB + IG carousel (5 slides, 1080×1350) | "ร่องแก้มลึก ไม่ได้แปลว่าต้องเติมที่ร่อง" — the fold often deepens because the upper cheek has lost volume; support first, details after, as much as needed, review before adding (all from /filler/; first nasolabial-fold post in the calendar; different angle from the natural-look Draft 32); no price, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 49) | "ร่องแก้มลึก ต้องเติมที่ร่องไหม" | /filler/ + LINE ส่งรูปหน้าตรงและด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1735,3 +1736,47 @@ Hashtags: #ฟิลเลอร์ปาก #ฟิลเลอร์ปาก�
 Alt text: คุณหมออธิบายการออกแบบรูปปากให้เข้ากับสัดส่วนใบหน้า ทั้งด้านหน้าและด้านข้าง / The doctor explains how lip filler is planned to fit the face's proportions, from the front and from the side.
 Graphic brief: 9:16 video, doctor talking-head filmed in the clinic (team films). Lower third: dark navy gradient (#0B142E → #1A326B) with silver #EEF2F8 text. Cover frame: real clinic photo assets/img/treatment.jpg with navy gradient over the lower 50% and the hook "ปากอิ่ม แต่ยังเป็นปากของคุณ". At 3–9 s a simple flat-line lip drawing (silver #D5DDEE) marking upper : lower ≈ 1 : 1.6; at 9–15 s a flat-line side-profile drawing with the nose–chin line — drawn, not a patient photo. Small text footer credit throughout: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
 Checks: no banned words (the page's "ระวังที่สุด" rewritten as "ระวัง"; the FAQ's "ส่วนใหญ่ทนได้สบาย" pain line left out — no pain claim; no ดีที่สุด/การันตี/100%/เห็นผลทันที/ถาวร/ไม่เจ็บ/เชี่ยวชาญ; EN no best/instant/painless/permanent/expert); every claim is on /filler/lips/ (สรุปสั้น, ออกแบบรูปปาก, ใครเหมาะ, ขั้นตอน, หลังฉีด, FAQ); no price (site 9,990/cc vs old promo "ปกติ 18,990" still unreconciled — backlog 1b), no promo (Stylage Special Lips ended 15 Dec), no product brand, no PRE/POST. Not for paid ads.
+
+### 2026-12-16
+- Wednesday: Marketing light + AEO deep area. promos.ts unchanged since 546b7bf; running now = New Year Makeover 79,000 (to 31 Dec) + gift calendar (to 31 Dec). Stylage Special Lips and the referral event ended 15 Dec — do not quote.
+- Today's slot Wed 16 Dec = Draft 25 (filler dissolving carousel) — live article page returns 200 and the caption matches it; full TH caption in today's report. Next: Fri 18 Dec = Draft 26 ("ฉีดยกเอ็น" myth vs evidence).
+- Found for the doctor (line-app is not ours to change): the makeover-2612 `label` in promos.ts says "ฟิลเลอร์ 5cc", while the card, kb and website say 4 cc. The label is an internal name; not checked where staff see it.
+- Draft 45 (Makeover feed post) still waits for the doctor (backlog 1a) — 15 days of booking window left after today.
+- Done: Draft 49 for Fri 5 Feb 2027 (nasolabial-fold carousel) below — facts only from /filler/. Calendar now runs to 5 Feb 2027.
+- No market watch (Mondays only). No ads touched, nothing posted.
+
+#### Draft 49 — Fri 5 Feb 2027 · FB + IG carousel (5 slides, 1080×1350) · "ร่องแก้มลึก ต้องเติมที่ร่องไหม"
+Slides: 1) "ร่องแก้มลึก ต้องเติมที่ร่องไหม" · 2) "ต้นเหตุมักอยู่สูงกว่าร่อง: แก้มส่วนบนที่ยุบลงตามวัย" · 3) "เติมที่ร่องโดยตรง อาจทำให้หน้าดูหนักขึ้น" · 4) "หมอวางแผนอย่างไร: ค้ำโครงก่อน · เลือกเจลให้ตรงชั้น · ใช้เท่าที่จำเป็น · นัดดูผลก่อนเติม" · 5) "ส่งรูปหน้าตรงและด้านข้าง ให้หมอดูก่อน" + LINE
+TH caption:
+ร่องแก้มลึก ต้องเติมที่ร่องไหม? 🤔
+คำตอบคือ ไม่เสมอไปค่ะ หลายครั้งต้นเหตุไม่ได้อยู่ที่ร่อง แต่อยู่สูงกว่านั้น
+
+🔹 ทำไมร่องแก้มดูลึกขึ้น
+หลายคนแก้มส่วนบนยุบลงตามวัย ร่องข้างจมูกถึงมุมปากจึงดูลึกตาม
+ถ้าเติมที่ร่องโดยตรงอย่างเดียว หน้าอาจดูหนักขึ้น แต่ไม่ได้ดูอ่อนกว่าวัย
+
+🔹 คุณหมอวางแผนอย่างไร
+• ดูสัดส่วนใบหน้าทั้งด้านหน้าและด้านข้าง
+• เริ่มจากจุดที่ค้ำโครงหน้าก่อน แล้วค่อยเก็บรายละเอียด หลายเคสร่องตื้นขึ้นโดยไม่ต้องเติมที่ร่องมาก
+• เลือกเจลให้ตรงกับชั้นและตำแหน่ง
+• ใช้เท่าที่จำเป็น นัดดูผลราว 2 สัปดาห์ ก่อนตัดสินใจเติมเพิ่ม
+• ถ้ามีความหย่อนคล้อยร่วมด้วย อาจต้องวางแผนยกกระชับควบคู่กัน
+
+🔹 เรื่องที่ควรรู้ก่อนฉีด
+อาจบวมหรือช้ำเล็กน้อย 2–7 วัน งดนวดหรือกดบริเวณที่ฉีด
+ฟิลเลอร์ทุกตำแหน่งมีความเสี่ยง เช่น บวม ช้ำ เป็นก้อน หรือหลอดเลือดอุดตัน ซึ่งพบได้น้อยแต่ต้องรักษาทันที
+ถ้าปวดมาก ผิวซีดหรือคล้ำเป็นแถบ ให้พบแพทย์ทันที
+แจ้งประวัติแพ้ยา โรคประจำตัว และยาที่ใช้อยู่ให้แพทย์ทราบก่อนเสมอ
+
+อ่านต่อ 👉 vinfinityclinic.com/filler/
+💬 ส่งรูปหน้าตรงและด้านข้าง (หน้านิ่ง แสงธรรมชาติ) ทาง LINE @vinfinityclinic ให้คุณหมอดูว่าร่องแก้มของคุณเกิดจากอะไร
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Deep smile lines — should filler go in the line? Not always. Often the cause sits higher up: the upper cheek loses volume with age, and the fold from nose to mouth looks deeper. Filling only the fold can make the face look heavier without looking younger. The doctor checks proportions from the front and the side, supports the structure first and refines the details after, matches the gel to the layer and area, uses only what is needed, and reviews at about 2 weeks before deciding on more. In many cases the fold softens without much filler in the fold itself; if there is laxity too, lifting may be part of the plan. Mild swelling or bruising can last 2–7 days; don't massage or press the area. Filler in any area carries risks, including swelling, bruising, lumps and, rarely, a blocked blood vessel that needs treatment right away — see a doctor immediately if you have severe pain or pale or dusky patches of skin. Tell the doctor about allergies, medical conditions and medicines. Send front and side photos on LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic — consultations in English. More: vinfinityclinic.com/en/filler/ · Dr. Dechowat Promda (license 48943). Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #ร่องแก้ม #ฟิลเลอร์ร่องแก้ม #ฟิลเลอร์อุดร #ปรับรูปหน้า #VinfinityClinic #TheFillerArchitect #คลินิกอุดร #อุดรธานี #UdonThani
+Alt text: กราฟิกอธิบายว่าร่องแก้มลึกมักเกิดจากแก้มส่วนบนที่ยุบลง และแพทย์วางแผนค้ำโครงหน้าก่อนเก็บรายละเอียด / Graphic explaining that deep smile lines often come from volume loss in the upper cheek, and that the doctor supports the structure before refining the fold.
+Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slide 2: navy slide, flat-line face drawing (silver #D5DDEE) with an arrow from the upper cheek to the fold — drawn, not a patient photo. Slides 3–4: navy text slides. Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
+Checks: no banned words; claims are on /filler/ (ตำแหน่งที่นิยม, ร่องแก้ม, The Filler Architect, ความปลอดภัย, หลังฉีด), emergency signs from /articles/dissolve-filler-native-tissue/; no price, no promo, no brand, no toxin, no PRE/POST. Not for paid ads.

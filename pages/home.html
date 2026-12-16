@@ -50,7 +50,7 @@
 </div>
 </a>
 </div>
-<script>(function(){var b=document.querySelector('.gift-band');if(b&&Date.now()>Date.parse(b.dataset.until))b.remove();})();</script>
+<script>(function(){document.querySelectorAll('.gift-band[data-until]').forEach(function(b){if(Date.now()>Date.parse(b.dataset.until))b.remove();});})();</script>
 </section>
 
 <section class="story" id="story">
