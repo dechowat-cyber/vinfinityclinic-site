@@ -17,7 +17,9 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
-  const sent: string[] = [];
+  const sent: string[] = [  // doctor 17 Dec 2026 13:33: "ตั้งส่งบอร์ดแคสต์ Wallet Boost อัตโนมัติ 17:00 วันนี้ ถึงลูกค้าที่ติดต่อได้ทุกคน"
+  { id: "wallet-boost-2612-17", set: "wallet-boost-2612-card", at: "2026-12-17T17:00:00+07:00", until: "2026-12-17T19:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 17 ธ.ค. 13:33)" },
+];
   for (const s of list) {
     const t = now.getTime();
     if (t < Date.parse(s.at) || t > Date.parse(s.until)) continue;
