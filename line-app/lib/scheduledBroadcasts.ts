@@ -14,12 +14,12 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   { id: "stylage-lips-2611-30", set: "stylage-lips-2612-card", at: "2026-11-30T14:00:00+07:00", until: "2026-11-30T15:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 30 พ.ย. 11:47)" },
   // doctor 12 Dec 2026 07:27: "ตั้งส่งบอร์ดแคสต์ Makeover อัตโนมัติ 10:00 วันนี้ ถึงลูกค้าที่ติดต่อได้ทุกคน" — main card only
   { id: "makeover-2612-12", set: "makeover-2612-card", at: "2026-12-12T10:00:00+07:00", until: "2026-12-12T12:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 12 ธ.ค. 07:27)" },
+  // doctor 17 Dec 2026 13:33: "ตั้งส่งบอร์ดแคสต์ Wallet Boost อัตโนมัติ 17:00 วันนี้ ถึงลูกค้าที่ติดต่อได้ทุกคน"
+  { id: "wallet-boost-2612-17", set: "wallet-boost-2612-card", at: "2026-12-17T17:00:00+07:00", until: "2026-12-17T19:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 17 ธ.ค. 13:33)" },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
-  const sent: string[] = [  // doctor 17 Dec 2026 13:33: "ตั้งส่งบอร์ดแคสต์ Wallet Boost อัตโนมัติ 17:00 วันนี้ ถึงลูกค้าที่ติดต่อได้ทุกคน"
-  { id: "wallet-boost-2612-17", set: "wallet-boost-2612-card", at: "2026-12-17T17:00:00+07:00", until: "2026-12-17T19:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 17 ธ.ค. 13:33)" },
-];
+  const sent: string[] = [];
   for (const s of list) {
     const t = now.getTime();
     if (t < Date.parse(s.at) || t > Date.parse(s.until)) continue;
