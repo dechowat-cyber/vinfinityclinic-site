@@ -13,7 +13,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
-2. All slots to Fri 5 Feb 2027 are DRAFT READY (Draft 49 = nasolabial-fold carousel). Next run: add Sun 7 Feb 2027 (idea: Valentine's, 14 Feb — lead-time planning, no discount invented; or temples from /filler/). Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
+2. All slots to Sun 7 Feb 2027 are DRAFT READY (Draft 50 = 7 days before Valentine's). Next run: add Wed 10 Feb 2027 (idea: temples / hollow side cheeks from /filler/; first temple post). Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
 2c. /en/price/ has no New Year Makeover row (TH /price/ has it since 12 Dec, 0e654aa). Patient-facing price content → branch only after the doctor says he wants it on the English page (English-speaking patients rising). Draft 28 still usable as a gift-calendar Story to 30 Dec.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1a. Doctor to OK Draft 45 (New Year Makeover organic feed post + Story): (a) post it at all, Sat 12 Dec evening or Mon 14 Dec? (b) OK to print "มูลค่ารวม 126,060 / ประหยัด 47,060" publicly — ดริปผิว GLOW has no stand-alone price on /price/, so its 10,500 in the value is not checkable by readers; version B of the caption leaves the value line out. (c) "ไม่จำกัดเส้น/ช็อต" kept only with "ตามแพทย์ประเมิน".
@@ -80,6 +80,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Sun 31 Jan 2027 | FB + IG carousel (5 slides, 1080×1350) | Chin filler, profile view: "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" — what the doctor looks at (lower-face length, chin vs lip line from the side, chin–jaw junction), who suits / who should tell the doctor first, filler vs silicone, aftercare (all from /filler/chin/ + CHIN_FAQ; first chin post in the calendar); gift-calendar claim deadline (31 Jan) not mentioned — backlog 2; no price, no promo, no toxin, no PRE/POST (no consented chin case on the site) — DRAFT READY (Draft 47) | "คางสั้น หรือคางถอย? ลองดูจากมุมข้าง" | /filler/chin/ + LINE ส่งรูปด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 | Wed 3 Feb 2027 | TikTok / Reels + FB (20–25 s, 9:16) | Lip filler, natural shape: "ปากอิ่ม แต่ยังเป็นปากของคุณ" — doctor designs to the face (upper:lower ≈ 1:1.6, front AND side view, checked with chin and nose), small amount first then review at ~2 weeks; swelling peaks day 1–2, settles 3–7 days; HA can be dissolved (all from /filler/lips/ + FAQ; first lip post since the Stylage promo ended 15 Dec); no price (lip price wording still to be reconciled — backlog 1b), no promo, no product brand, no PRE/POST, no pain claim — DRAFT READY (Draft 48) | "ปากอิ่ม แต่ยังเป็นปากของคุณ" | /filler/lips/ + LINE ส่งรูปปากหน้าตรง+ด้านข้าง | doctor talking-head (team films) + assets/img/treatment.jpg |
 | Fri 5 Feb 2027 | FB + IG carousel (5 slides, 1080×1350) | "ร่องแก้มลึก ไม่ได้แปลว่าต้องเติมที่ร่อง" — the fold often deepens because the upper cheek has lost volume; support first, details after, as much as needed, review before adding (all from /filler/; first nasolabial-fold post in the calendar; different angle from the natural-look Draft 32); no price, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 49) | "ร่องแก้มลึก ต้องเติมที่ร่องไหม" | /filler/ + LINE ส่งรูปหน้าตรงและด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
+| Sun 7 Feb 2027 | FB + IG carousel (5 slides, 1080×1350) | Valentine's is in 7 days (Sun 14 Feb): what is realistic — swelling/bruising windows per treatment, when results are judged, and when to wait until after (from /filler/, /filler/lips/, /skin-booster/, /lifting/); no price, no discount invented, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 50) | "อีก 7 วันวาเลนไทน์ ทำหน้าตอนนี้ทันไหม" | LINE ส่งรูป + บอกวันที่มีนัด | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1780,3 +1781,42 @@ Hashtags: #ร่องแก้ม #ฟิลเลอร์ร่องแก�
 Alt text: กราฟิกอธิบายว่าร่องแก้มลึกมักเกิดจากแก้มส่วนบนที่ยุบลง และแพทย์วางแผนค้ำโครงหน้าก่อนเก็บรายละเอียด / Graphic explaining that deep smile lines often come from volume loss in the upper cheek, and that the doctor supports the structure before refining the fold.
 Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slide 2: navy slide, flat-line face drawing (silver #D5DDEE) with an arrow from the upper cheek to the fold — drawn, not a patient photo. Slides 3–4: navy text slides. Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
 Checks: no banned words; claims are on /filler/ (ตำแหน่งที่นิยม, ร่องแก้ม, The Filler Architect, ความปลอดภัย, หลังฉีด), emergency signs from /articles/dissolve-filler-native-tissue/; no price, no promo, no brand, no toxin, no PRE/POST. Not for paid ads.
+
+### 2026-12-17
+- Thursday: Marketing light + live-site check, no deep area. promos.ts unchanged since 546b7bf; running = New Year Makeover 79,000 (to 31 Dec) + gift calendar (to 31 Dec).
+- Live check (via the Vercel tool; shell access to the domain is blocked in this sandbox): production dpl_2NqvH6rPZUjtfQt8rYiNCVJttV3g (24f11a8) READY; /, /price/, /filler/, /en/ and /articles/ligament-lift-injection/ return 200 with complete HTML; /gifts redirects to the LINE app page, which returns 200 and shows 17 Dec as today's box; no runtime errors reported in 24 h. HTML only — not viewed in a browser. /lo/ and other pages not checked today.
+- Next slot Fri 18 Dec = Draft 26 ("ฉีดยกเอ็น") — caption re-read against the live article, matches; image files exist. Full TH caption in today's report.
+- Done: Draft 50 for Sun 7 Feb 2027 (7 days before Valentine's) below. Calendar now runs to 7 Feb 2027.
+- Still waiting for the doctor: Draft 45 (Makeover feed post, backlog 1a); branch agent/seo-20261130 (backlog 2d, still on the remote).
+- No market watch (Mondays only). No ads touched, nothing posted.
+
+#### Draft 50 — Sun 7 Feb 2027 · FB + IG carousel (5 slides, 1080×1350) · "อีก 7 วันวาเลนไทน์ ทำหน้าตอนนี้ทันไหม"
+Slides: 1) "อีก 7 วันวาเลนไทน์ ทำหน้าตอนนี้ทันไหม" · 2) "ฟิลเลอร์: อาจบวมหรือช้ำ 2–7 วัน · ปาก: รูปจริงเห็นชัดราว 2 สัปดาห์" · 3) "สกินบูสเตอร์: ตุ่มนูนหรือรอยแดง 1–3 วัน · มักทำเป็นคอร์ส" · 4) "ยกกระชับ HIFU: ผลค่อย ๆ ชัดในหลายสัปดาห์ถึงไม่กี่เดือน" · 5) "มีนัดสำคัญวันไหน บอกหมอก่อนวางแผน" + LINE
+TH caption:
+อีก 7 วันวาเลนไทน์ ทำหน้าตอนนี้ทันไหม? 💙
+คำตอบขึ้นอยู่กับว่าทำอะไร และรับได้แค่ไหนถ้าวันนั้นยังมีรอยอยู่ค่ะ
+
+🔹 ฟิลเลอร์
+อาจบวมหรือช้ำเล็กน้อยได้ 2–7 วัน ถ้าทำสัปดาห์นี้ วันที่ 14 อาจยังมีรอยเหลืออยู่
+ถ้าเป็นปาก จะบวมมากช่วง 1–2 วันแรก ค่อย ๆ ยุบใน 3–7 วัน และเห็นรูปปากจริงราว 2 สัปดาห์
+
+🔹 สกินบูสเตอร์
+อาจมีตุ่มนูนเล็ก ๆ หรือรอยแดงตามจุดฉีด 1–3 วัน มักวางเป็นคอร์สหลายครั้ง ไม่ได้ดูผลจากครั้งเดียว
+
+🔹 ยกกระชับ HIFU
+ผลจากคอลลาเจนใหม่ค่อย ๆ ชัดขึ้นในหลายสัปดาห์ถึงไม่กี่เดือน เหมาะกับการวางแผนล่วงหน้ามากกว่า
+
+📌 ถ้ามีนัดสำคัญ และไม่อยากเสี่ยงให้มีรอยบวมช้ำ เลื่อนไปทำหลังวันนั้นได้เลย ไม่ต้องรีบค่ะ
+การฉีดทุกชนิดมีความเสี่ยง เช่น บวม ช้ำ เป็นก้อน ส่วนฟิลเลอร์อาจเกิดหลอดเลือดอุดตัน ซึ่งพบได้น้อยแต่ต้องรักษาทันที ถ้าปวดมาก ผิวซีดหรือคล้ำเป็นแถบ ให้พบแพทย์ทันที
+
+💬 ส่งรูปหน้าตรงและด้านข้าง พร้อมบอกวันที่มีนัด ทาง LINE @vinfinityclinic ให้คุณหมอช่วยดูว่าควรทำก่อนหรือหลัง
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · คลินิกปิดทุกวันอังคาร
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Valentine's Day is 7 days away — is there still time for a treatment? It depends on the treatment, and on whether you'd mind a visible mark on the day. Filler: mild swelling or bruising can last 2–7 days, so something may still show on the 14th. Lips swell most in the first 1–2 days, settle over 3–7 days, and show their true shape at about 2 weeks. Skin boosters: small bumps or redness for 1–3 days, usually planned as a course rather than a single visit. HIFU lifting: the effect of new collagen builds over several weeks to a few months, so it suits planning ahead. If you have an important date and don't want to chance swelling or bruising, it is fine to wait until after. All injections carry risks such as swelling, bruising and lumps; filler can, rarely, block a blood vessel, which needs treatment right away — see a doctor immediately if you have severe pain or pale or dusky patches of skin. Send front and side photos and your date on LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic — consultations in English. Dr. Dechowat Promda (license 48943) · Vinfinity Clinic, Udon Thani · closed Tuesdays. Results vary from person to person. All procedures carry possible side effects.
+
+Hashtags: #วาเลนไทน์ #เตรียมผิวก่อนงานสำคัญ #ฟิลเลอร์อุดร #สกินบูสเตอร์ #VinfinityClinic #TheFillerArchitect #คลินิกอุดร #อุดรธานี #UdonThani
+Alt text: กราฟิกสรุประยะบวมช้ำและระยะเห็นผลของฟิลเลอร์ สกินบูสเตอร์ และ HIFU สำหรับคนที่มีนัดในอีก 7 วัน / Graphic summarising swelling and result timelines for filler, skin boosters and HIFU for someone with a date in 7 days.
+Graphic brief: 5 slides 1080×1350. Slide 1: real clinic photo assets/img/treatment.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline. Slides 2–4: navy text slides, each with a simple silver (#D5DDEE) day-line and the 14 Feb point marked. Slide 5: real doctor photo assets/img/dr-bas.jpg (not galderma-*) + LINE line. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
+Checks: time windows are from /filler/, /filler/lips/, /skin-booster/ and /lifting/; emergency signs as in Draft 49; no price, no promo, no brand, no toxin, no PRE/POST. Must go out on 7 Feb (the "7 วัน" wording is date-bound). Not for paid ads.
