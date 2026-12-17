@@ -1,7 +1,7 @@
 import { q, one } from "./db";
 import { logTouch } from "./crm";
 import { image, broadcastText } from "./messages";
-import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG } from "./campaignMedia";
+import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG, WALLET_BOOST_MSG } from "./campaignMedia";
 import { bookUrl } from "./link";
 import { thaiDate, thaiTime } from "./time";
 import { notifyStaff } from "./notify";
@@ -277,7 +277,7 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   interest: "ปาก|lip|stylage|สไตลาจ|ฟิลเลอร์|filler",
 }, {
   key: "makeover-2612",
-  label: "New Year Makeover 79,000 · ร้อยไหม+ฟิลเลอร์ 5cc · 10 สิทธิ์ (จองถึง 31 ธ.ค. ใช้ถึง 28 ก.พ.)",
+  label: "New Year Makeover 79,000 · ร้อยไหม+ฟิลเลอร์ 4cc · 10 สิทธิ์ (จองถึง 31 ธ.ค. ใช้ถึง 28 ก.พ.)",
   from: "2026-12-12T00:00:00+07:00",
   until: "2026-12-31T23:59:59+07:00",
   trigger: /make\s*over|เมค\s*โอเวอร์|เมคโอเวอร์|79,?000|79k/i,
@@ -295,10 +295,33 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   },
   text: MAKEOVER_MSG,
   ask: "ขอรับสิทธิ์ New Year Makeover 79,000 ค่ะ",
-  kb: "New Year Makeover package: book 12–31 Dec 2026, 79,000 THB (total value 126,060, save 47,060; 0% installment 7,900/month x 10). Value breakdown at clinic list prices: thread lift 34,900; filler 4 cc 39,960 (9,990/cc); Synergy Dotting 12,900; star-skin set 4,900; microneedle 3 x 3,500 = 10,500; toxin program 1 area 4,900; Treatment Premium 3 x 2,500 = 7,500; GLOW drip 3 x 3,500 = 10,500, 10 places, must be used by 28 Feb 2027. Includes BOTH thread lift with unlimited threads (number as the doctor assesses, no per-thread charge) AND 4 cc full-face filler by Dr. Bas (can be split into 2 sessions within the validity period), plus star-skin set x1, Synergy Dotting (2 energies) x1 with unlimited shots (as the doctor assesses), microneedle x3, a botulinum-toxin program for face contour/wrinkles (1 area), Treatment Premium x3, GLOW skin drip x3. Can be bought as a gift for someone else (tell the team the recipient name). 0% installment up to 10 months with participating cards. Doctor assesses first; results vary.",
+  kb: "New Year Makeover package: book 12–31 Dec 2026, 79,000 THB (total value 126,060, save 47,060; 0% installment 7,900/month x 10). Value breakdown at clinic list prices: thread lift 34,900; filler 4 cc 39,960 (9,990/cc); Synergy Dotting 12,900; star-skin set 4,900; microneedle 3 x 3,500 = 10,500; toxin program 1 area 4,900; Treatment Premium 3 x 2,500 = 7,500; GLOW drip 3 x 3,500 = 10,500, 10 places, must be used by 28 Feb 2027. Includes BOTH thread lift with unlimited threads (number as the doctor assesses, no per-thread charge) AND 4 cc full-face filler by Dr. Bas (can be split into 2 sessions within the validity period), plus star-skin set x1, Synergy Dotting (2 energies) x1 with unlimited shots (as the doctor assesses), microneedle x3, a botulinum-toxin program for face contour/wrinkles (1 area), Treatment Premium x3, GLOW skin drip x3. Can be bought as a gift for someone else (tell the team the recipient name). 0% installment up to 10 months with participating cards. Doctor assesses first; results vary. Deposit option: a 10,000 THB deposit paid within 48 hours of claiming locks the place and adds Red Light x3; the balance is paid on the treatment day.",
   categories: ["ฟิลเลอร์", "ยกกระชับ"],
   interest: "makeover|แพ็ก|ร้อยไหม|ฟิลเลอร์|ยกกระชับ|ปีใหม่|ของขวัญ",
+}, {
+  key: "wallet-boost-2612",
+  label: "New Year Wallet Boost · โบนัสเติม Wallet สูงสุด +20% + 10 คนแรกแถมดริป GLOW (ถึง 31 ธ.ค.)",
+  from: "2026-12-17T00:00:00+07:00",
+  until: "2026-12-31T23:59:59+07:00",
+  trigger: /wallet|วอลเล็ต|วอเลท|เติมเงิน|boost/i,
+  image: "/campaign/wallet-boost-2612/1-1x1.jpg",
+  preview: "/campaign/wallet-boost-2612/1-1x1-p.jpg",
+  limit: 10, holdHours: 48,
+  card: {
+    hero: "/campaign/wallet-boost-2612/1-1x1.jpg",
+    title: "New Year Wallet Boost",
+    price: "เติม 75,000 ได้ 90,000",
+    lines: ["Silver เติม 50,000 ได้ 55,000 · Gold เติม 75,000 ได้ 90,000 · Platinum เติม 150,000 ได้ 180,000", "10 คนแรกที่ชำระภายใน 48 ชม. หลังกดรับสิทธิ์ แถมดริปผิว GLOW 1 ครั้ง (ใช้กับการจอง Makeover ได้)", "ถึง 31 ธ.ค. 69 · เครดิตใช้ได้ 2 ปี ทุกโปรแกรมในคลินิก"],
+    claimText: "ขอรับสิทธิ์ New Year Wallet Boost ค่ะ",
+    detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
+  },
+  text: WALLET_BOOST_MSG,
+  ask: "ขอรับสิทธิ์ New Year Wallet Boost ค่ะ",
+  kb: "New Year Wallet Boost, 17–31 Dec 2026: Vinfinity Wallet top-up bonus raised — Silver pay 50,000 get 55,000 (normally 52,500); Gold pay 75,000 get 90,000 (normally 82,500); Platinum pay 150,000 get 180,000 (normally 172,500). Credit valid 2 years, usable for every program at the clinic. Extra: the first 10 people who claim and then pay within 48 hours (a Wallet top-up of any package, or the New Year Makeover 79,000 in full or its 10,000 deposit) get one GLOW skin drip (normally 3,500). The team sends payment details after the claim and confirms the slip.",
+  categories: [],
+  interest: "wallet|เติม|โบนัส|ปีใหม่|ของขวัญ",
 }];
+
 
 export const activePromos = (now = new Date()) =>
   PROMOS.filter((p) => (!p.from || now.getTime() >= new Date(p.from).getTime()) && now.getTime() <= new Date(p.until).getTime());

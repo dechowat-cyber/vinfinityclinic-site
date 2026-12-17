@@ -13,7 +13,7 @@ import { takePayment, voidPaymentAction, setTierAction, walletTopUp, followupAtt
 import { APPT_KINDS, LANGS } from "@/lib/apptCard";
 import { todayBkk, addDays } from "@/lib/time";
 import { REASONS, CHANNELS, RESULTS, STATUS, nextChannels } from "@/lib/followups";
-import { balance as walletBalance, PACKAGES } from "@/lib/wallet";
+import { balance as walletBalance, packagesAt } from "@/lib/wallet";
 import { possibleDuplicates } from "@/lib/identity";
 import { mergeAction } from "@/lib/cdpActions";
 import { SOURCE_LABEL } from "@/lib/reports";
@@ -290,7 +290,7 @@ export default async function ClientPage({ params, searchParams }: { params: Pro
         {cashier && <form action={walletTopUp} className="row" style={{ margin: "0 0 12px", alignItems: "center" }}>
           <input type="hidden" name="client_id" value={id} />
           <span className="muted" style={{ fontSize: 14 }}>Vinfinity Wallet คงเหลือ <b style={{ color: "var(--royal)" }}>{baht(wallet)}</b></span>
-          <select name="pkg" className="inp" defaultValue="" required><option value="" disabled>เติม Wallet…</option>{PACKAGES.map((p) => <option key={p.key} value={p.key}>{p.name} · จ่าย {p.pay.toLocaleString()} ได้ {p.get.toLocaleString()}</option>)}</select>
+          <select name="pkg" className="inp" defaultValue="" required><option value="" disabled>เติม Wallet…</option>{packagesAt().map((p) => <option key={p.key} value={p.key}>{p.name} · จ่าย {p.pay.toLocaleString()} ได้ {p.get.toLocaleString()}{p.boost ? ` (${p.boost})` : ""}</option>)}</select>
           <select name="method" className="inp" defaultValue="transfer">{Object.entries(METHODS).filter(([k]) => k !== "wallet").map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select>
           <button className="btn ghost small">เติม + ออกใบเสร็จ</button>
         </form>}

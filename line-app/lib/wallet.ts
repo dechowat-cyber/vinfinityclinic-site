@@ -13,6 +13,17 @@ export const PACKAGES = [
   { key: "gold", name: "Gold", pay: 75_000, get: 82_500 },
   { key: "platinum", name: "Platinum", pay: 150_000, get: 172_500 },
 ] as const;
+/** Time-limited bonus boost (New Year 2027). Outside the window the menu-book packages apply. */
+export const BOOST = {
+  key: "newyear-2612", name: "New Year Wallet Boost",
+  from: "2026-12-17T00:00:00+07:00", until: "2026-12-31T23:59:59+07:00",
+  get: { silver: 55_000, gold: 90_000, platinum: 180_000 } as Record<string, number>,
+};
+export const boostActive = (now = new Date()) => now >= new Date(BOOST.from) && now <= new Date(BOOST.until);
+export function packagesAt(now = new Date()) {
+  const on = boostActive(now);
+  return PACKAGES.map((p) => ({ key: p.key, name: p.name, pay: p.pay, get: on ? (BOOST.get[p.key] ?? p.get) : p.get, normalGet: p.get, boost: on ? BOOST.name : null, until: on ? BOOST.until : null }));
+}
 export const CASHBACK: Record<Tier, number> = { member: 0, silver: 0.01, gold: 0.02, platinum: 0.03 };
 export const REFERRAL_CREDIT = 1_000;
 export const REFERRAL_MIN_PAYMENT = 5_000;
@@ -36,14 +47,14 @@ async function add(clientId: number, kind: string, amount: number, o: { paymentI
 
 /** Cashier sells a package: one receipt for the money, top-up + bonus in the ledger. */
 export async function topUp(o: { clientId: number; pkg: string; method: string; staffId: number | null; now?: Date }) {
-  const p = PACKAGES.find((x) => x.key === o.pkg);
+  const now = o.now ?? new Date();
+  const p = packagesAt(now).find((x) => x.key === o.pkg);
   if (!p) throw new Error("bad_package");
   if (o.method === "wallet") throw new Error("bad_method");
-  const now = o.now ?? new Date();
   const pay = await recordPayment({ clientId: o.clientId, amount: p.pay, method: o.method, note: `เติม Vinfinity Wallet ${p.name}`, staffId: o.staffId, now: o.now });
   await q("update payments set kind = 'wallet_topup' where id = $1", [pay.id]);
   await add(o.clientId, "topup", p.pay, { paymentId: pay.id, note: p.name, staffId: o.staffId, extend: now });
-  await add(o.clientId, "bonus", p.get - p.pay, { paymentId: pay.id, note: p.name, staffId: o.staffId, extend: now });
+  await add(o.clientId, "bonus", p.get - p.pay, { paymentId: pay.id, note: p.boost ? `${p.name} · ${p.boost}` : p.name, staffId: o.staffId, extend: now });
   return pay;
 }
 

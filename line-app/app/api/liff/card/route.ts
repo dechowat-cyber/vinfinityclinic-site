@@ -2,7 +2,7 @@ import { clientFromRequest } from "@/lib/liffAuth";
 import { refreshTier, tierInfo, progress, activeCodes, TIERS, type Tier } from "@/lib/loyalty";
 import { logTouch } from "@/lib/crm";
 import { one } from "@/lib/db";
-import { balance, history, PACKAGES, CASHBACK, KIND_TH, REFERRAL_CREDIT } from "@/lib/wallet";
+import { balance, history, packagesAt, CASHBACK, KIND_TH, REFERRAL_CREDIT } from "@/lib/wallet";
 
 export const dynamic = "force-dynamic";
 
@@ -22,7 +22,7 @@ export async function GET(req: Request) {
     tiers: TIERS.map((x) => ({ key: x.key, name: x.name, min: x.min })),
     wallet: { balance: await balance(client.id), expires: c?.wallet_expires_at ?? null, cashback: CASHBACK[(c?.tier ?? "member") as Tier],
       history: (await history(client.id, 10)).map((h) => ({ label: KIND_TH[h.kind] ?? h.kind, amount: h.amount, at: h.created_at })) },
-    packages: PACKAGES, referralCredit: REFERRAL_CREDIT,
+    packages: packagesAt(), referralCredit: REFERRAL_CREDIT,
     offers: (await activeCodes(client.id)).map((o) => ({ code: o.code, title: o.title, detail: o.detail, expires: o.expires_at })),
   });
 }

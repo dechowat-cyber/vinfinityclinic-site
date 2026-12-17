@@ -279,7 +279,7 @@ function Card({ api, onBook }: { api: any; onBook: () => void }) {
           {d.wallet.cashback > 0 && <small className="muted">ระดับ {d.tierName} ได้เครดิตคืน {Math.round(d.wallet.cashback * 100)}% ทุกครั้งที่ชำระ</small>}
           {d.wallet.history.length > 0 && <ul className="vc-hist">{d.wallet.history.map((h: any, i: number) => <li key={i}><span>{h.label}<small>{day(h.at)}</small></span><b className={h.amount < 0 ? "neg" : ""}>{h.amount > 0 ? "+" : ""}{baht(h.amount)}</b></li>)}</ul>}
           <details><summary className="muted" style={{ fontSize: 13 }}>เติม Wallet รับเครดิตเพิ่ม</summary>
-            <ul className="vc-perks" style={{ marginTop: 8 }}>{d.packages.map((p: any) => <li key={p.key}><b>{p.name}</b> · เติม {baht(p.pay)} ได้ {baht(p.get)}</li>)}</ul>
+            <ul className="vc-perks" style={{ marginTop: 8 }}>{d.packages.map((p: any) => <li key={p.key}><b>{p.name}</b> · เติม {baht(p.pay)} ได้ {baht(p.get)}{p.boost && p.get > p.normalGet ? <> <s style={{ opacity: .55 }}>{baht(p.normalGet)}</s> <b style={{ color: "#B8893B" }}>New Year Boost ถึง 31 ธ.ค.</b></> : null}</li>)}</ul>
             <small className="muted">เติมได้ที่เคาน์เตอร์คลินิก · เครดิตใช้ได้ 2 ปี ทุกบริการ ทั้ง 2 สาขา</small></details>
         </section>
         {d.refCode && <section className="card"><div className="eyebrow">V CIRCLE · ชวนเพื่อน</div>
