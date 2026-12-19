@@ -14,7 +14,7 @@ Referral event "ชวนเพื่อนมาสวยด้วยกัน"
 ## Backlog (top = next)
 1. Get LINE OA follower count + segment sizes (past skin-booster / filler patients) from LINE OA Manager — broadcast sizes are "not verified" until then. (Ask doctor/team.)
 1c. Doctor to OK Draft 51 (Wallet Boost organic feed + Story, Mon 21 Dec): (a) post it at all? (b) version A prints the 3 Wallet tiers and "ปกติ" bonuses, which are not on the website — or use version B (no amounts, LINE gives details).
-2. All slots to Sun 7 Feb 2027 are DRAFT READY (Draft 50 = 7 days before Valentine's; Draft 51 added Mon 21 Dec). Next run: add Wed 10 Feb 2027 (idea: temples / hollow side cheeks from /filler/; first temple post). Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
+2. All slots to Wed 10 Feb 2027 are DRAFT READY (Draft 52 = temples / hollow side cheeks, added 19 Dec). Next run: add Fri 12 Feb 2027 (idea: pre-Valentine evergreen without a discount, or Lao variant backlog 7 — no Valentine promo exists in promos.ts on 19 Dec; do not invent one). Gift-calendar claims expire 31 Jan — a reminder Story only if the doctor wants one (no new boxes). Ideas left: Lao variant (backlog 7), PN Lao/EN variant, Sculptra "who it suits" (no price). New Year holiday-hours Story only once the doctor gives holiday hours (not verified).
 2c. /en/price/ has no New Year Makeover row (TH /price/ has it since 12 Dec, 0e654aa). Patient-facing price content → branch only after the doctor says he wants it on the English page (English-speaking patients rising). Draft 28 still usable as a gift-calendar Story to 30 Dec.
 2b. Doctor to confirm: may a public feed post name the referral credits and the "3 friends → Vitaran 1 cc" reward under the clinic's advertising approval (ฆสพ.)? Draft 10 has a version without the reward line — not verified.
 1a. Doctor to OK Draft 45 (New Year Makeover organic feed post + Story): (a) post it at all, Sat 12 Dec evening or Mon 14 Dec? (b) OK to print "มูลค่ารวม 126,060 / ประหยัด 47,060" publicly — ดริปผิว GLOW has no stand-alone price on /price/, so its 10,500 in the value is not checkable by readers; version B of the caption leaves the value line out. (c) "ไม่จำกัดเส้น/ช็อต" kept only with "ตามแพทย์ประเมิน".
@@ -83,6 +83,7 @@ Weekdays corrected 2026-11-01 (1 Nov 2026 = Sunday; earlier labels were one day 
 | Wed 3 Feb 2027 | TikTok / Reels + FB (20–25 s, 9:16) | Lip filler, natural shape: "ปากอิ่ม แต่ยังเป็นปากของคุณ" — doctor designs to the face (upper:lower ≈ 1:1.6, front AND side view, checked with chin and nose), small amount first then review at ~2 weeks; swelling peaks day 1–2, settles 3–7 days; HA can be dissolved (all from /filler/lips/ + FAQ; first lip post since the Stylage promo ended 15 Dec); no price (lip price wording still to be reconciled — backlog 1b), no promo, no product brand, no PRE/POST, no pain claim — DRAFT READY (Draft 48) | "ปากอิ่ม แต่ยังเป็นปากของคุณ" | /filler/lips/ + LINE ส่งรูปปากหน้าตรง+ด้านข้าง | doctor talking-head (team films) + assets/img/treatment.jpg |
 | Fri 5 Feb 2027 | FB + IG carousel (5 slides, 1080×1350) | "ร่องแก้มลึก ไม่ได้แปลว่าต้องเติมที่ร่อง" — the fold often deepens because the upper cheek has lost volume; support first, details after, as much as needed, review before adding (all from /filler/; first nasolabial-fold post in the calendar; different angle from the natural-look Draft 32); no price, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 49) | "ร่องแก้มลึก ต้องเติมที่ร่องไหม" | /filler/ + LINE ส่งรูปหน้าตรงและด้านข้าง | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
 | Sun 7 Feb 2027 | FB + IG carousel (5 slides, 1080×1350) | Valentine's is in 7 days (Sun 14 Feb): what is realistic — swelling/bruising windows per treatment, when results are judged, and when to wait until after (from /filler/, /filler/lips/, /skin-booster/, /lifting/); no price, no discount invented, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 50) | "อีก 7 วันวาเลนไทน์ ทำหน้าตอนนี้ทันไหม" | LINE ส่งรูป + บอกวันที่มีนัด | assets/img/treatment.jpg + navy text slides + assets/img/dr-bas.jpg |
+| Wed 10 Feb 2027 | FB + IG carousel (5 slides, 1080×1350) | Temple filler: "ขมับตอบ ทำให้หน้าดูผอม ดูเหนื่อย" — why hollow temples age the upper face, what the doctor checks (depth of the hollow, blood vessels around the temple), why layer and technique matter, aftercare 2–7 days (all from /filler/ table + "ฟิลเลอร์ขมับ และแก้มตอบ" + safety/aftercare sections; first temple post in the calendar); no price, no promo, no product brand, no PRE/POST — DRAFT READY (Draft 52) | "ขมับตอบ ทำให้หน้าดูผอมและดูเหนื่อยกว่าวัย" | /filler/ + LINE ส่งรูป | treatment.jpg + articles/facial-anatomy-5-layers.jpg + dr-bas.jpg |
 
 Notes: before/after only from assets/img/ba (consented, already on site), labelled PRE / POST, organic only, never in ads. File naming on site: caseNN-b = PRE (before), caseNN-a = POST (after) — see pages/_results_eye.html. Do not use galderma-* doctor photos (not a current affiliation).
 
@@ -1852,3 +1853,37 @@ Hashtags: #VinfinityWallet #ของขวัญปีใหม่ #VinfinityCl
 Alt text: ภาพบรรยากาศคลินิก Vinfinity โทนกรมท่า พร้อมข้อความ "เติม Wallet ก่อนปีใหม่ ได้โบนัสมากกว่าปกติ" / Vinfinity Clinic lounge photo with navy overlay and the text "Top up your Wallet before the New Year for a bigger bonus".
 Graphic brief: feed 1080×1350 — real photo assets/img/clinic-lounge.jpg, dark navy gradient (#0B142E → #1A326B) over the lower 55%, silver #EEF2F8 headline, 3 tier lines in #D5DDEE (version A only). Story 1080×1920 — LINE card image line-app/public/campaign/wallet-boost-2612/1-1x1.jpg centred on navy. Small text footer credit: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943". No white logo band.
 Checks: amounts copied from promos.ts kb / WALLET_BOOST_MSG; no "เหลือ X สิทธิ์", no "เท่านั้น"/countdown wording (brand book), no toxin name, no PRE/POST, "โปรแกรม" wording for the drip. Organic only, not for paid ads. Date-bound: do not post after 31 Dec.
+
+### 2026-12-19
+- Saturday: Marketing light + live-site check (no deep area). promos.ts unchanged since 3d92ca7 (17 Dec); running = New Year Makeover 79,000 (to 31 Dec) + Wallet Boost (to 31 Dec) + gift calendar (to 31 Dec). promos.ts read only.
+- Live check via the Vercel tool (shell access to the domain is blocked in this sandbox): production dpl_Hig1r6kdiJgax8KUzzPryoR3m6xQ (5f6142d) READY; /, /en/, /price/, /filler/, /articles/filler-long-term/ all 200 with full HTML, correct title + canonical + hreflang; Makeover row/band present on / and /price/; no runtime errors in 24 h.
+- Next slot Sun 20 Dec = Draft 27 (filler MRI carousel, evergreen) — full TH caption in today's report. Then Mon 21 Dec = Draft 51 (Wallet Boost, still waiting for the doctor, backlog 1c).
+- Done: Draft 52 (Wed 10 Feb 2027, temple filler carousel) below; calendar row added; backlog 2 rolled to Fri 12 Feb.
+- No market watch (Mondays only). No ads touched, nothing posted.
+
+#### Draft 52 — Wed 10 Feb 2027 · FB + IG carousel (5 slides, 1080×1350) · "ขมับตอบ ทำให้หน้าดูผอม ดูเหนื่อย"
+Source: pages/filler.html (table row "ขมับ", section "ฟิลเลอร์ขมับ และแก้มตอบ", ความปลอดภัย, หลังฉีด) + pages/_anatomy.html (bone layer: โหนกแก้ม ขมับ คาง กรอบหน้า). Every claim below is on the live /filler/ page.
+Slides: 1) "ขมับตอบ ทำให้หน้าดูผอมและดูเหนื่อยกว่าวัย" · 2) "ขมับคือกรอบหน้าด้านบน เมื่อตอบลง หน้าดูแคบ โหนกแก้มดูเด่นเกิน" · 3) "คุณหมอดู 2 เรื่องก่อน: ขมับลึกแค่ไหน · เส้นเลือดรอบขมับอยู่ตรงไหน" · 4) "ขมับมีเส้นเลือดสำคัญ จึงเลือกชั้นและเทคนิคอย่างระมัดระวัง · ใช้เท่าที่จำเป็น · นัดดูผลก่อนเติมเพิ่ม" · 5) "หลังฉีด บวม/ช้ำเล็กน้อยได้ 2–7 วัน · ประคบเย็น · งดนวด" + LINE chip
+TH caption:
+ขมับตอบ ทำให้หน้าดูผอมและดูเหนื่อยกว่าวัย 💙
+หลายคนดูแลใต้ตาและร่องแก้มมาตลอด แต่หน้ายังดูโทรม เพราะส่วนที่ตอบลงอาจเป็น “ขมับ” ซึ่งเป็นกรอบหน้าด้านบนที่คนมักมองข้าม
+
+1️⃣ เมื่อขมับตอบ กรอบหน้าด้านบนดูแคบลง หน้าดูผอมหรือแก่กว่าที่เป็นจริง
+2️⃣ ก่อนฉีด คุณหมอประเมินว่าขมับลึกแค่ไหน และเส้นเลือดรอบขมับอยู่ตรงไหน
+3️⃣ ขมับเป็นตำแหน่งที่มีเส้นเลือดสำคัญ แพทย์จึงเลือกชั้นและเทคนิคอย่างระมัดระวัง เติมให้กรอบหน้าด้านบนดูนุ่มนวลขึ้น ใช้ปริมาณเท่าที่จำเป็น แล้วนัดดูผลก่อนตัดสินใจเพิ่ม
+4️⃣ หลังฉีดอาจบวมหรือช้ำเล็กน้อยได้ 2–7 วัน ประคบเย็นช่วยได้ งดนวดหรือกดบริเวณที่ฉีด
+
+บางคนเมื่อเติมขมับแล้ว ไม่จำเป็นต้องเติมตำแหน่งอื่นมาก เพราะหน้ากลับมาสมดุลจากกรอบด้านบน — คุณหมอจะดูทั้งหน้าก่อนเสมอ
+อ่านเพิ่ม: vinfinityclinic.com/filler/
+
+นพ.เดโชวัต พรมดา (ว.48943) · 📍 Vinfinity Clinic อุดรธานี · คลินิกปิดทุกวันอังคาร
+💬 ส่งรูปหน้าตรงและด้านข้าง ทาง LINE @vinfinityclinic ให้คุณหมอประเมินก่อน
+แจ้งประวัติแพ้ยา โรคประจำตัว และยาที่ใช้อยู่ให้แพทย์ทราบ
+ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล · การทำหัตถการทุกชนิดอาจมีผลข้างเคียง
+
+EN caption:
+Hollow temples can make a face look thin and tired. They frame the upper face, and they are often overlooked while people focus on under-eyes and smile lines. Before injecting, the doctor checks how deep the hollow is and where the blood vessels around the temple run — this is an area with important vessels, so the layer and technique are chosen carefully, only as much as needed, with a follow-up before adding more. Mild swelling or bruising for 2–7 days is possible; cold compresses help, avoid massaging the area. Send a front and side photo to LINE @vinfinityclinic or Messenger m.me/Vinfinity.Clinic — consultations in English. Dr. Dechowat Promda (license 48943) · Vinfinity Clinic, Udon Thani · closed Tuesdays. Results vary from person to person. All procedures carry possible side effects.
+Hashtags: #ฟิลเลอร์ขมับ #ขมับตอบ #ฟิลเลอร์อุดร #VinfinityClinic #TheFillerArchitect #คลินิกอุดร #อุดรธานี #TempleFiller #UdonThani
+Alt text: ภาพคลินิกโทนกรมท่า พร้อมข้อความ "ขมับตอบ ทำให้หน้าดูผอมและดูเหนื่อยกว่าวัย" / Clinic photo with navy overlay and the text "Hollow temples can make a face look thin and tired".
+Graphic brief: 5 slides 1080×1350. Slide 1: real photo assets/img/treatment.jpg with dark navy gradient (#0B142E → #1A326B), silver #EEF2F8 headline. Slide 2: assets/img/articles/facial-anatomy-5-layers.jpg on navy, small caption "กรอบหน้าด้านบน = ขมับ". Slides 3–4: navy background, silver #D5DDEE text. Slide 5: doctor photo assets/img/dr-bas.jpg (not a galderma-* photo) + aftercare lines + LINE chip. Small text footer credit on every slide: "Vinfinity Clinic · LINE @vinfinityclinic · ว.48943 · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล". No white logo band.
+Checks: no price, no promo (none for Feb in promos.ts on 19 Dec), no product brand, no PRE/POST (no consented temple case on the site), no banned words (no ปลอดภัย 100% / ไม่เจ็บ / ถาวร / เชี่ยวชาญ), no toxin mention. Organic only, not for paid ads.
