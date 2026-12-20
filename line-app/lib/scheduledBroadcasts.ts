@@ -16,6 +16,8 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   { id: "makeover-2612-12", set: "makeover-2612-card", at: "2026-12-12T10:00:00+07:00", until: "2026-12-12T12:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 12 ธ.ค. 07:27)" },
   // doctor 17 Dec 2026 13:33: "ตั้งส่งบอร์ดแคสต์ Wallet Boost อัตโนมัติ 17:00 วันนี้ ถึงลูกค้าที่ติดต่อได้ทุกคน"
   { id: "wallet-boost-2612-17", set: "wallet-boost-2612-card", at: "2026-12-17T17:00:00+07:00", until: "2026-12-17T19:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 17 ธ.ค. 13:33)" },
+  // doctor 20 Dec 2026 12:26: "ยิงเลย" — 20 Dec gift box, doctor in clinic today
+  { id: "gift-2612-20-live", set: "gift-2612-20-live", at: "2026-12-20T12:25:00+07:00", until: "2026-12-20T14:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 20 ธ.ค. 12:26)" },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
