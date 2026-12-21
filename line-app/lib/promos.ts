@@ -1,7 +1,7 @@
 import { q, one } from "./db";
 import { logTouch } from "./crm";
 import { image, broadcastText } from "./messages";
-import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG, WALLET_BOOST_MSG } from "./campaignMedia";
+import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG, WALLET_BOOST_MSG, RE2O_MSG } from "./campaignMedia";
 import { bookUrl } from "./link";
 import { thaiDate, thaiTime } from "./time";
 import { notifyStaff } from "./notify";
@@ -320,7 +320,30 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "New Year Wallet Boost, 17–31 Dec 2026: Vinfinity Wallet top-up bonus raised — Silver pay 50,000 get 55,000 (normally 52,500); Gold pay 75,000 get 90,000 (normally 82,500); Platinum pay 150,000 get 180,000 (normally 172,500). Credit valid 2 years, usable for every program at the clinic. Extra: the first 10 people who claim and then pay within 48 hours (a Wallet top-up of any package, or the New Year Makeover 79,000 in full or its 10,000 deposit) get one GLOW skin drip (normally 3,500). The team sends payment details after the claim and confirms the slip.",
   categories: [],
   interest: "wallet|เติม|โบนัส|ปีใหม่|ของขวัญ",
+}, {
+  key: "re2o-2612",
+  label: "Re2O ECM Skin Booster · ราคาทดลองครั้งแรก 19,900 (ถึง 31 ม.ค. 70)",
+  from: "2026-12-21T00:00:00+07:00",
+  until: "2027-01-31T23:59:59+07:00",
+  trigger: /re2o|รีทูโอ|ecm|camera.?ready/i,
+  image: "/campaign/re2o-2612/1-1x1.jpg",
+  preview: "/campaign/re2o-2612/1-1x1-p.jpg",
+  card: {
+    hero: "/campaign/re2o-2612/1-1x1.jpg",
+    title: "Re2O ECM Skin Booster",
+    price: "ทดลองครั้งแรก 19,900 บาท",
+    was: "ปกติ 22,900",
+    lines: ["คอร์ส 3 ครั้ง 59,900 · ก่อนวันสำคัญ 27,900 · Camera-Ready Skin 79,900", "แพทย์ประเมินผิวและถ่ายภาพ PRE ก่อนทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล"],
+    claimText: "ขอรับสิทธิ์ราคาทดลอง Re2O 19,900 ค่ะ",
+    detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
+  },
+  text: RE2O_MSG,
+  ask: "ขอรับสิทธิ์ราคาทดลอง Re2O 19,900 ค่ะ",
+  kb: "Re2O ECM skin booster (new, Dec 2026): ECM from human acellular dermal matrix (hADM) containing collagen, elastin and hyaluronic acid in one injection; full face about 30 minutes with numbing cream; possible redness or needle marks for 1–3 days. Prices: first-try Re2O 1 session (1 vial, full face) 19,900 (normally 22,900, first time only); Event Ready = Re2O 1 vial + HA Glow Booster 1 session 27,900, best 2–3 weeks before an event; Re2O course 3 sessions 4 weeks apart 59,900 (normally 68,700); Signature Camera-Ready Skin = Re2O 3 sessions + Vitaran 1 session + HA Glow Booster 1 session + Face Architecture Report with PRE/POST photos 79,900. Suits uneven texture, large pores, thin skin, fine lines. Deep folds or volume loss should be assessed for facial structure first. The doctor assesses and takes PRE photos before every course.",
+  categories: ["สกินบูสเตอร์"],
+  interest: "re2o|สกินบูสเตอร์|ผิว|รูขุมขน|ผิวฉ่ำ",
 }];
+
 
 
 export const activePromos = (now = new Date()) =>
