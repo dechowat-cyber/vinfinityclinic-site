@@ -326,10 +326,10 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   from: "2026-12-21T00:00:00+07:00",
   until: "2027-01-31T23:59:59+07:00",
   trigger: /re2o|รีทูโอ|ecm|camera.?ready/i,
-  image: "/campaign/re2o-2612b/1-1x1.jpg",
-  preview: "/campaign/re2o-2612b/1-1x1-p.jpg",
+  image: "/campaign/re2o-2612c/1-1x1.jpg",
+  preview: "/campaign/re2o-2612c/1-1x1-p.jpg",
   card: {
-    hero: "/campaign/re2o-2612b/1-1x1.jpg",
+    hero: "/campaign/re2o-2612c/1-1x1.jpg",
     title: "Re2O ECM Skin Booster",
     price: "ทดลองครั้งแรก 19,900 บาท",
     was: "ปกติ 22,900",
