@@ -1,7 +1,7 @@
 # seo agent
 
 ## Backlog (top = next)
-0a. Doctor to approve branch agent/seo-20261130 (layered-anatomy article TH+EN: ligaments stiffen, not loosen + link to the ligament article; EN hair article "best used as" → "used as").
+0a. Doctor to approve branch agent/seo-20261221 (re-applied 21 Dec on current main; replaces agent/seo-20261130, which no longer shares history with main) (layered-anatomy article TH+EN: ligaments stiffen, not loosen + link to the ligament article; EN hair article "best used as" → "used as").
 0b. EM Lift (new, promo to 30 Nov) is not on the site (/lifting/, /price/, kb.txt, llms.txt). Propose a branch (lifting section + price rows TH/EN) once the doctor gives the device name + Thai FDA wording; no result/duration/downtime claims.
 1. Content: TH+EN "ฟิลเลอร์ขมับ อุดร" page (/filler/temple/). 2026-11-02: NOT drafted — the site has only 3 sentences on temples (pages/filler.html table row + h3 "ฟิลเลอร์ขมับ และแก้มตอบ"), too thin to write a page from site facts without inventing. Need from the doctor (5 lines is enough): who suits it / not, usual amount range, which layer/technique in plain words, downtime, any consented temple PRE/POST case. Then build as branch agent/seo-<date> modelled on pages/filler-chin.html (CHIN_FAQ + crumb_ld + MedicalWebPage in build.py, EN twin in i18n_en.py).
 2. Ask doctor (strategy, do not change): titles/URLs use "โบท็อก" (brand-derived word) while the mission says toxin without brand names. Thai search volume is on "โบท็อก"; keep or switch to "ฉีดลดริ้วรอย/โบทูลินัมท็อกซิน"?
@@ -12,6 +12,7 @@
 7. EN "botox Udon Thani"/"anti-wrinkle Udon Thani" — check SERPs, consider after temple page.
 8. Lao (LO) pages do not exist yet — build only has TH/EN. If Vientiane patients matter, plan /lo/ with hreflang lo.
 9. Banned-word sweep: agent/seo-20261109 merged 2026-11-16. Left as is (not claims): citations "Expert…", "เสียหายถาวร" (ischemia, safety article), award names, "ดีที่สุด" in study context. To check with doctor: "ยกกระชับทันที" (HArmonyCa, /price/).
+9b. After 31 Dec: kb.txt still lists "New Year Makeover (จองถึง 31 ธ.ค. 69) 79,000" (self-dated) and the gift calendar — check on Mon 4 Jan 2027 and propose removal (content → branch). /price/ row and home bands hide themselves (data-until).
 10. Physician JSON-LD `award` lists Galderma awards (historical, OK as past awards) — leave.
 
 ## Log
@@ -99,3 +100,10 @@
 - Expired promos: no Sculptra 15,990 / EM Lift 4,500 / 18,000 on built pages, kb.txt or llms.txt; Stylage Special Lips (ends 15 Dec) is not on any built page, so nothing to remove after it ends. Gift bar data-until 31 Dec 23:59 on / and /price/.
 - Live: production dpl_6yKt7S6YVHRKyGGiNUQKUvyuqkQd (commit 6b70129) READY; /filler/lips/ 200 with title, canonical, hreflang, 5 JSON-LD blocks.
 - Weekly page proposal: none — temple page (backlog 1) and EM Lift section (0b) still wait for the doctor; agent/seo-20261130 still unmerged (0a). LO pages still none (backlog 8).
+
+### 2026-12-21
+- Rebuild on main (0053544, shallow clone): `python3 build.py` → 0 file changes; sitemap 56 URLs, xmllint OK.
+- Audit of built pages: 58 HTML files, 357 images (0 missing alt), 233 JSON-LD blocks all parse, 0 duplicate titles/descriptions, canonical + hreflang th/en/x-default on every indexable page, 1 H1 per page, 0 broken internal links/assets (1 false positive: JS string in /menu/), every sitemap URL exists. robots.txt OK (AI bots allowed). Largest assets unchanged: vivacy-paris.jpg 302 KB, gain-2021-trophy.jpg 273 KB (JPG fallbacks; WebP served).
+- Found: /price/ "New Year Makeover 79,000" row had no expiry (home bands do). Main (technical, 1748810): the row now carries data-until 2026-12-31T23:59:59+07:00 and removes itself after that, same mechanism as the home bands. Price and wording unchanged. Tested with Playwright clock: 21 Dec → row shown (4 rows); 1 Jan 00:01 → row gone (3 rows), no "79,000" on the page.
+- Branch agent/seo-20261221 (c5c82af, needs doctor approval): re-applied the 30 Nov content fix onto current main (layered-anatomy article TH+EN: ligaments stiffen, not loosen + link; EN hair article "best used as" → "used as"). Preview READY dpl_7mwmdezk9UTyERGnDsV1NRXRFusn. Old agent/seo-20261130 can be deleted once this is merged.
+- Weekly page proposal: none — temple page (backlog 1) and EM Lift section (0b) still wait for the doctor. LO pages still none (backlog 8).
