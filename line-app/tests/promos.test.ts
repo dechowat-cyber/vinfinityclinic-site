@@ -77,7 +77,7 @@ test("Sculptra runs 1–15 Nov only; HArmonyCa gone by then", () => {
   assert.deepEqual(activePromos(nov2).map((p) => p.key), ["sculptra-2611"]);
   assert.deepEqual(activePromos(new Date("2026-11-15T17:00:01Z")).map((p) => p.key), ["emlift-2611"]);
   assert.deepEqual(activePromos(new Date("2026-11-30T17:00:01Z")).map((p) => p.key), ["gift-2612-01", "stylage-lips-2612"]);
-  assert.deepEqual(activePromos(new Date("2026-12-31T17:00:01Z")).map((p) => p.key), ["re2o-2612"]);
+  assert.deepEqual(activePromos(new Date("2026-12-31T17:00:01Z")).map((p) => p.key), ["re2o-first5", "re2o-2612"]);
   assert.equal(activePromos(new Date("2027-01-31T17:00:01Z")).length, 0);
 });
 
