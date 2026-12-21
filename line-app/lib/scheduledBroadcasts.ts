@@ -18,10 +18,10 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   { id: "wallet-boost-2612-17", set: "wallet-boost-2612-card", at: "2026-12-17T17:00:00+07:00", until: "2026-12-17T19:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 17 ธ.ค. 13:33)" },
   // doctor 20 Dec 2026 12:26: "ยิงเลย" — 20 Dec gift box, doctor in clinic today
   { id: "gift-2612-20-live", set: "gift-2612-20-live", at: "2026-12-20T12:25:00+07:00", until: "2026-12-20T14:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 20 ธ.ค. 12:26)" },
-  // doctor 21 Dec 2026 14:00: "ส่งพุธ เลือกเวลาให้เลย" — Re2O launch, Wed 23 Dec 19:00
-  { id: "re2o-2612-23", set: "re2o-2612", at: "2026-12-23T19:00:00+07:00", until: "2026-12-23T20:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 21 ธ.ค. 14:00)" },
   // doctor 21 Dec 2026 14:05: "ตั้งส่งกล่องใหญ่ 21 ธ.ค. อัตโนมัติ วันนี้ ตอนนี้"
   { id: "gift-2612-21-now", set: "gift-2612-21-card", at: "2026-12-21T14:05:00+07:00", until: "2026-12-21T16:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 21 ธ.ค. 14:05)" },
+  // doctor 21 Dec 2026 16:58: "ยิงบอดแคสตอนนี้เลย" — Re2O launch now (replaces the Wed 23 Dec 19:00 slot)
+  { id: "re2o-2612-now", set: "re2o-2612", at: "2026-12-21T16:58:00+07:00", until: "2026-12-21T18:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 21 ธ.ค. 16:58)" },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
