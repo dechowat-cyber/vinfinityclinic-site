@@ -164,6 +164,14 @@ export async function handleEvent(ev: Ev, now = new Date(), s?: ClinicSettings):
         return { replyToken: ev.replyToken, messages: [R.friendWelcome(userId, inv?.n ? String(inv.n).split(" ")[0] : null), ...extra] as line.Msg[] };
       }
     }
+    // Prestige gift card: "เปิดใช้บัตรของขวัญ VG-XXXX-XXXX" (the QR on the card fills this in) → credit to this person's Wallet
+    if (ev.message?.type === "text" && /VG-[A-Z0-9]{4}-[A-Z0-9]{4}/i.test(text)) {
+      const G = await import("./giftCards");
+      const r = await G.redeem(text, c.id, now);
+      await logTouch(c.id, "in", r.ok ? "gift_redeem" : "gift_redeem_fail", r.ok ? r.code : r.reason);
+      if (r.ok) await notifyStaff(`🎁 เปิดใช้บัตรของขวัญ ${r.code} · ${r.amount.toLocaleString()} บาท`, `gift:${r.code}`).catch(() => {});
+      return { replyToken: ev.replyToken, messages: [{ type: "text", text: G.redeemReply(r) }] };
+    }
     // "ชวนเพื่อน": the person's own invite link and progress (free reply)
     if (ev.message?.type === "text" && /^(ชวนเพื่อน|แชร์ให้เพื่อน|ลิงก์ชวนเพื่อน|รหัสแนะนำ(ของฉัน)?)$/.test(text.trim())) {
       const R = await import("./referral");

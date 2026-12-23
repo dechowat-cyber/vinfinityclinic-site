@@ -76,3 +76,17 @@ test("message marks lead waiting; appointment confirm postback", async () => {
   const out2 = await handleEvent({ type: "postback", replyToken: "t", source: { type: "user", userId: "UW4" }, postback: { data: `appt=confirm&id=${id}` } }, open, DEFAULTS);
   assert.ok(JSON.stringify(out2).includes("ไม่พบนัด") && o.id);
 });
+
+test("gift card code in chat tops up the sender's Wallet once", async () => {
+  const { createBatch, cardsOf } = await import("../lib/giftCards");
+  const { balance } = await import("../lib/wallet");
+  const id = await createBatch({ buyer: "บริษัท ทดสอบ", count: 1, amount: 12_000, staffId: null, now: open });
+  const [card] = await cardsOf(id);
+  const out = await handleEvent(msg("UGIFT1", `เปิดใช้บัตรของขวัญ ${card.code}`), open, DEFAULTS);
+  assert.match(JSON.stringify(out?.messages), /เปิดใช้บัตรของขวัญเรียบร้อย/);
+  const c = (await getClientByLine("UGIFT1"))!;
+  assert.equal(await balance(c.id), 12_000);
+  const again = await handleEvent(msg("UGIFT1", card.code), open, DEFAULTS);
+  assert.match(JSON.stringify(again?.messages), /เปิดใช้กับบัญชีของคุณเรียบร้อยแล้ว/);
+  assert.equal(await balance(c.id), 12_000);
+});

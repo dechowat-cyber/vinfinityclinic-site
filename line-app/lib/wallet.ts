@@ -45,6 +45,9 @@ async function add(clientId: number, kind: string, amount: number, o: { paymentI
   if (o.extend) await q("update clients set wallet_expires_at = greatest(coalesce(wallet_expires_at, $2), $2) where id = $1", [clientId, validUntil(o.extend)]);
 }
 
+/** A Prestige gift card was redeemed: its value lands in the recipient's own Wallet (lib/giftCards.ts). */
+export const creditGift = (clientId: number, amount: number, note: string, now = new Date()) => add(clientId, "gift", amount, { note, extend: now });
+
 /** Cashier sells a package: one receipt for the money, top-up + bonus in the ledger. */
 export async function topUp(o: { clientId: number; pkg: string; method: string; staffId: number | null; now?: Date }) {
   const now = o.now ?? new Date();

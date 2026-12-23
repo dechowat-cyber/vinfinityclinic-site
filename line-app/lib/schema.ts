@@ -391,7 +391,7 @@ create table if not exists offer_codes (
 create index if not exists offer_codes_client on offer_codes(client_id, expires_at);
 create index if not exists offer_codes_unsent on offer_codes(sent_at) where sent_at is null;
 
--- Vinfinity Wallet + credit: one ledger, + adds / - uses. kind: topup | bonus | cashback | referral | spend | refund | expire | adjust
+-- Vinfinity Wallet + credit: one ledger, + adds / - uses. kind: topup | bonus | cashback | referral | gift | spend | refund | expire | adjust
 create table if not exists wallet_ledger (
   id bigserial primary key,
   client_id bigint not null references clients(id),
@@ -405,6 +405,30 @@ create table if not exists wallet_ledger (
 create index if not exists wallet_client on wallet_ledger(client_id, created_at desc);
 create unique index if not exists wallet_once on wallet_ledger(payment_id, kind) where payment_id is not null and kind in ('cashback','topup','bonus','spend');
 alter table clients add column if not exists wallet_expires_at timestamptz;
+
+-- Prestige Gift Wallet: prepaid gift cards an executive buys for a team; each code tops up the recipient's own Wallet once.
+create table if not exists gift_batches (
+  id bigserial primary key,
+  buyer text not null,
+  tier text,
+  count int not null,
+  amount numeric(12,2) not null,
+  paid numeric(12,2),
+  note text,
+  created_by bigint,
+  created_at timestamptz not null default now()
+);
+create table if not exists gift_cards (
+  code text primary key,
+  batch_id bigint not null references gift_batches(id),
+  amount numeric(12,2) not null,
+  expires_at timestamptz not null,
+  redeemed_by bigint,
+  redeemed_at timestamptz,
+  voided_at timestamptz,
+  created_at timestamptz not null default now()
+);
+create index if not exists gift_cards_batch on gift_cards(batch_id);
 alter table clients add column if not exists referral_paid_at timestamptz;
 -- Circle Talk and other member events
 create table if not exists events (

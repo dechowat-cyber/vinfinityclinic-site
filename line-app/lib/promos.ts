@@ -365,7 +365,29 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "Re2O ECM skin booster (new, Dec 2026): ECM from human acellular dermal matrix (hADM) containing collagen, elastin and hyaluronic acid in one injection; full face about 30 minutes with numbing cream; possible redness or needle marks for 1–3 days. Prices: first-try Re2O 1 session (1 vial, full face) 19,900 (normally 22,900, first time only); Event Ready = Re2O 1 vial + HA Glow Booster 1 session 27,900, best 2–3 weeks before an event; Re2O course 3 sessions 4 weeks apart 59,900 (normally 68,700); Signature Camera-Ready Skin = Re2O 3 sessions + Vitaran 1 session + HA Glow Booster 1 session + Face Architecture Report with PRE/POST photos 79,900. Suits uneven texture, large pores, thin skin, fine lines. Deep folds or volume loss should be assessed for facial structure first. The doctor assesses and takes PRE photos before every course.",
   categories: ["สกินบูสเตอร์"],
   interest: "re2o|สกินบูสเตอร์|ผิว|รูขุมขน|ผิวฉ่ำ",
+}, {
+  key: "prestige-gift-2612",
+  label: "Prestige Gift Wallet · บัตรของขวัญองค์กร (รับออเดอร์ถึง 31 ธ.ค. 69)",
+  from: "2026-12-23T00:00:00+07:00",
+  until: "2026-12-31T23:59:59+07:00",
+  trigger: /prestige|บัตรของขวัญ\s*(องค์กร|พนักงาน|บริษัท)|ของขวัญ\s*(ให้|สำหรับ)?\s*(พนักงาน|ลูกน้อง|ทีม)|gift\s*card|corporate\s*gift/i,
+  image: "/campaign/prestige-gift-2612/1-1x1.jpg",
+  preview: "/campaign/prestige-gift-2612/1-1x1-p.jpg",
+  card: {
+    hero: "/campaign/prestige-gift-2612/1-1x1.jpg",
+    title: "Prestige Gift Wallet",
+    price: "Prestige 10 · จ่าย 100,000 ได้ 10 ใบ × 11,500",
+    lines: ["Prestige 5 · 50,000 → 5 × 11,000 · Prestige 20 · 200,000 → 20 × 12,000 · Black Card 30,000 → 36,000", "สแกน QR เครดิตเข้า Wallet ผู้รับทันที · ใช้ทุกโปรแกรม 12 เดือน · ผู้มอบไม่เห็นข้อมูลการรักษา"],
+    claimText: "ขอรับสิทธิ์ Prestige Gift Wallet สำหรับองค์กรค่ะ",
+    detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
+  },
+  text: "Prestige Gift Wallet · บัตรของขวัญ Vinfinity Wallet สำหรับผู้บริหารมอบให้ทีม",
+  ask: "ขอรับสิทธิ์ Prestige Gift Wallet สำหรับองค์กรค่ะ",
+  kb: "Prestige Gift Wallet (corporate New Year gift cards, orders until 31 Dec 2026): an executive or company buys prepaid Vinfinity Wallet gift cards for staff. Prestige 5: pay 50,000, get 5 cards of 11,000 each, giver's name on the cards. Prestige 10: pay 100,000, get 10 cards of 11,500, plus one GLOW skin drip for the giver. Prestige 20: pay 200,000, get 20 cards of 12,000, plus 10,000 in the giver's own Wallet. Black Card: 30,000 per card, worth 36,000, Dr. Bas assesses and plans personally. Each card has its own QR/code; scanning it in LINE credits the recipient's own Wallet once; valid 12 months for every program at the clinic; includes a doctor consultation; not exchangeable for cash. Privacy: the giver only sees how many cards were activated, never who had what treatment. Digital cards can be sent the same day as payment; printed cards in a gift box on request. The team confirms the order and payment.",
+  categories: [],
+  interest: "ของขวัญ|พนักงาน|องค์กร|บริษัท|gift",
 }];
+
 
 
 
