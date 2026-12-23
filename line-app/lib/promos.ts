@@ -377,7 +377,7 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
     hero: "/campaign/prestige-gift-2612/1-1x1.jpg",
     title: "Prestige Gift Wallet",
     price: "Prestige 10 · จ่าย 100,000 ได้ 10 ใบ × 11,500",
-    lines: ["Prestige 5 · 50,000 → 5 × 11,000 · Prestige 20 · 200,000 → 20 × 12,000 · Black Card 30,000 → 36,000", "สแกน QR เครดิตเข้า Wallet ผู้รับทันที · ใช้ทุกโปรแกรม 12 เดือน · ผู้มอบไม่เห็นข้อมูลการรักษา"],
+    lines: ["Prestige 5 · 50,000 → 5 × 11,000 · Prestige 20 · 200,000 → 20 × 12,000 · Black Card จ่าย 30,000 → 1 ใบ × 36,000", "สแกน QR เครดิตเข้า Wallet ผู้รับทันที · ใช้ทุกโปรแกรม 12 เดือน · ผู้มอบไม่เห็นข้อมูลการรักษา"],
     claimText: "ขอรับสิทธิ์ Prestige Gift Wallet สำหรับองค์กรค่ะ",
     detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
   },
