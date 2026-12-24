@@ -1,4 +1,5 @@
-import { SOURCES, deepLink } from "@/lib/source";
+import { SOURCES, deepLink, oaId } from "@/lib/source";
+import { activePromos } from "@/lib/promos";
 import { recordVisit, VISIT_PARAMS, type VisitParams } from "@/lib/attribution";
 
 export const dynamic = "force-dynamic";
@@ -13,6 +14,12 @@ export async function GET(req: Request, { params }: { params: Promise<{ src: str
   if (ref) return Response.redirect(deepLink("ref", ref[1].toUpperCase()), 302);
   const key = SOURCES[src] ? src : "web";
   const sp = new URL(req.url).searchParams;
+  // /r/ig?p=<promo key>: a story/ad link that opens the chat with that promo's claim text + the source tag
+  const pk = sp.get("p");
+  if (pk) {
+    const p = activePromos(new Date()).find((x) => x.key === pk);
+    if (p) return Response.redirect(`https://line.me/R/oaMessage/${encodeURIComponent(oaId())}/?${encodeURIComponent(`${p.card?.claimText ?? p.ask} (${SOURCES[key]})`)}`, 302);
+  }
   if (key === "web" && sp.size) {
     const v: VisitParams = {};
     for (const k of VISIT_PARAMS) { const x = sp.get(k); if (x) v[k] = x; }
