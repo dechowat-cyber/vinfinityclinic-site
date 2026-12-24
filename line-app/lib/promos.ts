@@ -408,7 +408,29 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "Christmas Eve special (book 24–25 Dec 2026): Vinfinity Synergy Dotting with 2 energies in one session, unlimited shots (number of shots as the doctor assesses), covering face + double chin (เหนียง) + neck, one price 11,990 THB (normal price for the face alone is 12,900). Choose ONE free gift: filler 1 cc (normally 9,990), Vitaran (PN) 1 session (normally 9,990), or Ejal40 bio-remodelling 1 session (normally 8,900). Full payment required to book; use within 12 months; can be bought as a gift. How it works: the SD (Synergy Dotting) tip delivers MFU (micro-focused ultrasound) to the deep SMAS layer for lifting and collagen stimulation, and RF (radiofrequency) to the dermis and subcutaneous fat for tightening, so the jawline and double chin look firmer — both energies in one shot. Doctor assesses first; results vary.",
   categories: ["ยกกระชับ"],
   interest: "synergy|ยกกระชับ|เหนียง|คอ|ยก|กระชับ",
+}, {
+  key: "tightan-waitlist",
+  label: "ULTRASKIN TIGHTAN (HIFU ใหม่) · ลงชื่อรอรับสิทธิ์ก่อนใคร",
+  from: "2026-12-24T00:00:00+07:00",
+  until: "2027-01-31T23:59:59+07:00",
+  trigger: /tightan|ไทแทน|ไทท์แทน|hifu|ไฮฟู/i,
+  image: "/campaign/tightan-2612/1-4x5.jpg",
+  preview: "/campaign/tightan-2612/1-4x5-p.jpg",
+  card: {
+    hero: "/campaign/tightan-2612/1-4x5.jpg",
+    title: "ULTRASKIN TIGHTAN · Coming Soon",
+    price: "ลงชื่อรอรับสิทธิ์ก่อนใคร",
+    lines: ["HIFU รุ่นใหม่ 5 ระดับความลึก 1.5–9.0 มม. · Dot + Linear · หัว PEN จุดเล็ก", "เมื่อเปิดตัว ทีมงานจะแจ้งราคาเปิดตัวให้คุณก่อนใคร"],
+    claimText: "ขอรับสิทธิ์ลงชื่อรอ TIGHTAN ก่อนใครค่ะ",
+    detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
+  },
+  text: "ULTRASKIN TIGHTAN · HIFU รุ่นใหม่ เปิดตัวเร็ว ๆ นี้ที่ Vinfinity Clinic",
+  ask: "ขอรับสิทธิ์ลงชื่อรอ TIGHTAN ก่อนใครค่ะ",
+  kb: "ULTRASKIN TIGHTAN (coming soon, launch date and price not announced yet): an upgraded HIFU (high-intensity focused ultrasound) device for non-surgical lifting and tightening. Focused ultrasound heats a precise point (60–80°C) in the target layer without damaging the skin surface, forming thermal coagulation points (e.g. in the SMAS) for immediate tightening, then collagen and elastin regeneration over the following weeks. Cartridges for 5 depths: 1.5, 3.0, 4.5 mm (face), 6.0 and 9.0 mm (body areas such as abdomen, thighs, upper arms); Dot mode for focused lifting of jawline/cheeks/marionette lines, Linear mode for wide even delivery over cheeks and double chin; a PEN tip for small curved areas such as around the eyes. About 300 shots take 5–6 minutes. Usually mild heat or slight itching; bony areas like the forehead may feel more. Some tightening may be noticed right away, elasticity improves over 2–3 weeks, best results around 2 months. No downtime: makeup and face washing the same day; avoid sauna, alcohol and smoking for a few days. Not suitable within 4 weeks of filler/botulinum toxin, 3 months of thread lift, during breastfeeding, or with active infection in the area; the doctor screens first. Customers can join the waitlist to hear the launch offer first; do not quote a price.",
+  categories: ["ยกกระชับ"],
+  interest: "hifu|ยกกระชับ|เหนียง|กรอบหน้า",
 }];
+
 
 
 
