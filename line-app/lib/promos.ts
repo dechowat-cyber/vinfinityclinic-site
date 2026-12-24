@@ -1,7 +1,7 @@
 import { q, one } from "./db";
 import { logTouch } from "./crm";
 import { image, broadcastText } from "./messages";
-import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG, WALLET_BOOST_MSG, RE2O_MSG } from "./campaignMedia";
+import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG, WALLET_BOOST_MSG, RE2O_MSG, SD_XMAS_MSG } from "./campaignMedia";
 import { bookUrl } from "./link";
 import { thaiDate, thaiTime } from "./time";
 import { notifyStaff } from "./notify";
@@ -386,7 +386,30 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "Prestige Gift Wallet (corporate New Year gift cards, orders until 31 Dec 2026): an executive or company buys prepaid Vinfinity Wallet gift cards for staff. Prestige 5: pay 50,000, get 5 cards of 11,000 each, giver's name on the cards. Prestige 10: pay 100,000, get 10 cards of 11,500, plus one GLOW skin drip for the giver. Prestige 20: pay 200,000, get 20 cards of 12,000, plus 10,000 in the giver's own Wallet. Black Card: 30,000 per card, worth 36,000, Dr. Bas assesses and plans personally. Each card has its own QR/code; scanning it in LINE credits the recipient's own Wallet once; valid 12 months for every program at the clinic; includes a doctor consultation; not exchangeable for cash. Privacy: the giver only sees how many cards were activated, never who had what treatment. Digital cards can be sent the same day as payment; printed cards in a gift box on request. The team confirms the order and payment.",
   categories: [],
   interest: "ของขวัญ|พนักงาน|องค์กร|บริษัท|gift",
+}, {
+  key: "sd-xmas-2612",
+  label: "Christmas Eve · Synergy Dotting ไม่จำกัดช็อต หน้า+เหนียง+คอ 11,990 + ของแถม 1 รายการ (ถึง 25 ธ.ค.)",
+  from: "2026-12-24T00:00:00+07:00",
+  until: "2026-12-25T23:59:59+07:00",
+  trigger: /synergy|ซินเนอร์จี|dotting|ดอทติ้ง|ยก\s*ยุบ|คริสต์?มาส|christmas|xmas/i,
+  image: "/campaign/sd-xmas-2612/1-1x1.jpg",
+  preview: "/campaign/sd-xmas-2612/1-1x1-p.jpg",
+  card: {
+    hero: "/campaign/sd-xmas-2612/1-1x1.jpg",
+    title: "Synergy Dotting · Christmas Eve",
+    price: "11,990 บาท · หน้า + เหนียง + คอ",
+    was: "ปกติเฉพาะหน้า 12,900",
+    lines: ["ไม่จำกัดช็อต (ตามแพทย์ประเมิน) · 2 พลังงานในครั้งเดียว", "เลือกของแถม 1: ฟิลเลอร์ 1 cc / Vitaran (PN) 1 ครั้ง / Ejal40 1 ครั้ง", "ชำระเต็มจำนวน · ใช้ได้ทุกเมื่อ · จองภายใน 25 ธ.ค. 69"],
+    claimText: "ขอรับสิทธิ์ Synergy Dotting Christmas Eve 11,990 ค่ะ",
+    detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
+  },
+  text: SD_XMAS_MSG,
+  ask: "ขอรับสิทธิ์ Synergy Dotting Christmas Eve 11,990 ค่ะ",
+  kb: "Christmas Eve special (book 24–25 Dec 2026): Vinfinity Synergy Dotting with 2 energies in one session, unlimited shots (number of shots as the doctor assesses), covering face + double chin (เหนียง) + neck, one price 11,990 THB (normal price for the face alone is 12,900). Choose ONE free gift: filler 1 cc (normally 9,990), Vitaran (PN) 1 session (normally 9,990), or Ejal40 bio-remodelling 1 session (normally 8,900). Full payment required to book; no expiry date — use any time; can be bought as a gift. Doctor assesses first; results vary.",
+  categories: ["ยกกระชับ"],
+  interest: "synergy|ยกกระชับ|เหนียง|คอ|ยก|กระชับ",
 }];
+
 
 
 
