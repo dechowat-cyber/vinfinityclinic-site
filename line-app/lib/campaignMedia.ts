@@ -54,7 +54,9 @@ Vinfinity เป็น 1 ใน 3 คลินิกแรกในประเ�
 👉 กด "กดรับสิทธิ์" ในการ์ดด้านล่าง ระบบจะบอกทันทีว่าได้สิทธิ์ที่เท่าไรค่ะ`.replace("{สิทธิ์}", "10");
 
 export const SD_XMAS_MSG = `🎄 CHRISTMAS EVE SPECIAL · ยก ยุบ โกลว์
-Vinfinity Synergy Dotting 2 พลังงาน ในครั้งเดียว
+Vinfinity Synergy Dotting หัว SD รวม 2 พลังงานใน 1 ช็อต
+• MFU · ยก — อัลตราซาวด์โฟกัสลึกถึงชั้น SMAS ช่วยยกกระชับและกระตุ้นคอลลาเจน
+• RF · ยุบ — คลื่นความถี่วิทยุทำงานชั้นหนังแท้และไขมันใต้ผิว กรอบหน้า เหนียงดูกระชับ ผิวโกลว์
 ไม่จำกัดช็อต* · หน้า + เหนียง + คอ
 
 ✨ ราคาเดียว 11,990.- (ปกติเฉพาะหน้า 12,900.-)
@@ -64,7 +66,7 @@ Vinfinity Synergy Dotting 2 พลังงาน ในครั้งเดี
 • Vitaran (PN) ฟื้นฟูผิว 1 ครั้ง
 • Ejal40 Bio-remodelling 1 ครั้ง
 
-ชำระเต็มจำนวน · ใช้ได้ทุกเมื่อ ไม่มีวันหมดอายุ
+ชำระเต็มจำนวน · ใช้ได้ภายใน 12 เดือน
 จองภายใน 25 ธ.ค. 69 · ซื้อเป็นของขวัญให้คนพิเศษได้
 *จำนวนช็อตตามแพทย์ประเมิน · แพทย์ประเมินก่อนทุกครั้ง · ผลลัพธ์ขึ้นอยู่กับแต่ละบุคคล
 👉 กด "กดรับสิทธิ์" ในการ์ดด้านล่าง แล้วทีมงานจะส่งช่องทางชำระให้ค่ะ 🎅`;
@@ -224,7 +226,7 @@ export const MEDIA: MediaSet[] = [
   giftSet("12-12", "12.12 กล่องใหญ่"), giftSet("12-21", "กล่องใหญ่กลางเดือน"), giftSet("12-25", "Merry Christmas"), giftSet("12-31", "กล่องสุดท้ายของปี"),
   { ...set("friends-2611", "ชวนเพื่อนมาสวยด้วยกัน · ข้อความ + การ์ด (3 พ.ย. – 15 ธ.ค.)", "friends-2611", 1, "1x1", FRIENDS_MSG, "reachable=1"), invite: true, from: "2026-11-03T00:00:00+07:00", until: "2026-12-15T23:59:59+07:00" },
   { ...giftSet("12-20", ""), key: "gift-2612-20-live", label: "กล่อง 20 ธ.ค. · วันนี้คุณหมออยู่คลินิก ยังมีคิวว่าง · ดริปผิวฟรี (เหลือ X สิทธิ์จริงตอนส่ง)", message: GIFT20_LIVE_MSG },
-  { ...set("sd-xmas-2612", "Christmas Eve · Synergy Dotting 11,990 ไม่จำกัดช็อต + ของแถม 1", "sd-xmas-2612", 1, "1x1", SD_XMAS_MSG, "reachable=1"), promo: "sd-xmas-2612", from: "2026-12-24T00:00:00+07:00", until: "2026-12-25T23:59:59+07:00" },
+  { ...set("sd-xmas-2612", "Christmas Eve · Synergy Dotting 11,990 ไม่จำกัดช็อต + ของแถม 1", "sd-xmas-2612b", 1, "1x1", SD_XMAS_MSG, "reachable=1"), promo: "sd-xmas-2612", from: "2026-12-24T00:00:00+07:00", until: "2026-12-25T23:59:59+07:00" },
   { ...set("re2o-2612", "Re2O ECM Skin Booster เปิดตัว · ภาพหลัก + ตารางคอร์ส + การ์ดกดรับสิทธิ์ราคาทดลอง", "re2o-2612e", 2, "1x1", RE2O_MSG, "reachable=1"), promo: "re2o-first5", liveLeft: true, extras: true, from: "2026-12-21T00:00:00+07:00", until: "2027-01-31T23:59:59+07:00" },
   { ...set("wallet-boost-2612-card", "New Year Wallet Boost · โบนัส +20% + 10 คนแรกแถมดริป", "wallet-boost-2612", 1, "1x1", WALLET_BOOST_MSG, "reachable=1"), promo: "wallet-boost-2612", liveLeft: true, from: "2026-12-17T00:00:00+07:00", until: "2026-12-31T23:59:59+07:00" },
   { ...set("makeover-2612-r2", "Makeover 79,000 รอบ 2 · ใกล้เต็ม + เคสจริง", "makeover-2612-r2b", 2, "1x1", MAKEOVER_R2_MSG, "reachable=1"), promo: "makeover-2612", liveLeft: true, extras: true, from: "2026-12-13T00:00:00+07:00", until: "2026-12-31T23:59:59+07:00" },
