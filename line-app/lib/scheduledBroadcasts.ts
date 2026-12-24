@@ -22,6 +22,8 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   { id: "gift-2612-21-now", set: "gift-2612-21-card", at: "2026-12-21T14:05:00+07:00", until: "2026-12-21T16:00:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 21 ธ.ค. 14:05)" },
   // doctor 21 Dec 2026 16:58: "ยิงบอดแคสตอนนี้เลย" — Re2O launch now (replaces the Wed 23 Dec 19:00 slot)
   { id: "re2o-2612-now", set: "re2o-2612", at: "2026-12-21T16:58:00+07:00", until: "2026-12-21T18:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 21 ธ.ค. 16:58)" },
+  // doctor 24 Dec 2026 11:30: "ตั้งส่ง SD คริสต์มาส อัตโนมัติ 11:30 วันนี้"
+  { id: "sd-xmas-2612-24", set: "sd-xmas-2612", at: "2026-12-24T11:30:00+07:00", until: "2026-12-24T13:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 24 ธ.ค. 11:30)" },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
