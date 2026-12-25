@@ -1,7 +1,7 @@
 import { q, one } from "./db";
 import { logTouch } from "./crm";
 import { image, broadcastText } from "./messages";
-import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG, WALLET_BOOST_MSG, RE2O_MSG, SD_XMAS_MSG } from "./campaignMedia";
+import { absImages, SCULPTRA_MAINT_MSG, STYLAGE_LIPS_MSG, MAKEOVER_MSG, WALLET_BOOST_MSG, RE2O_MSG, SD_XMAS_MSG, WISH_MSG } from "./campaignMedia";
 import { bookUrl } from "./link";
 import { thaiDate, thaiTime } from "./time";
 import { notifyStaff } from "./notify";
@@ -429,7 +429,30 @@ export const PROMOS: Promo[] = [...GIFT_PROMOS, {
   kb: "ULTRASKIN TIGHTAN (coming soon, launch date and price not announced yet): an upgraded HIFU (high-intensity focused ultrasound) device for non-surgical lifting and tightening. Focused ultrasound heats a precise point (60–80°C) in the target layer without damaging the skin surface, forming thermal coagulation points (e.g. in the SMAS) for immediate tightening, then collagen and elastin regeneration over the following weeks. Cartridges for 5 depths: 1.5, 3.0, 4.5 mm (face), 6.0 and 9.0 mm (body areas such as abdomen, thighs, upper arms); Dot mode for focused lifting of jawline/cheeks/marionette lines, Linear mode for wide even delivery over cheeks and double chin; a PEN tip for small curved areas such as around the eyes. About 300 shots take 5–6 minutes. Usually mild heat or slight itching; bony areas like the forehead may feel more. Some tightening may be noticed right away, elasticity improves over 2–3 weeks, best results around 2 months. No downtime: makeup and face washing the same day; avoid sauna, alcohol and smoking for a few days. Not suitable within 4 weeks of filler/botulinum toxin, 3 months of thread lift, during breastfeeding, or with active infection in the area; the doctor screens first. Customers can join the waitlist to hear the launch offer first; do not quote a price.",
   categories: ["ยกกระชับ"],
   interest: "hifu|ยกกระชับ|เหนียง|กรอบหน้า",
+}, {
+  key: "wish-2612",
+  label: "Wish ปีใหม่จากหมอบาส · โปรลับลูกค้าเก่า บอก 1 อย่าง หมอจัดราคาเฉพาะคุณ (ถึง 31 ธ.ค.)",
+  from: "2026-12-25T00:00:00+07:00",
+  until: "2026-12-31T23:59:59+07:00",
+  trigger: /\bwish\b|วิช/i,
+  image: "/campaign/wish-2612/1-1x1.jpg",
+  preview: "/campaign/wish-2612/1-1x1-p.jpg",
+  holdHours: 48,
+  card: {
+    hero: "/campaign/wish-2612/1-1x1.jpg",
+    title: "Wish ปีใหม่จากหมอบาส",
+    price: "บอก 1 อย่าง · หมอจัดราคาลับเฉพาะคุณ",
+    lines: ["ฟิลเลอร์ · ยกกระชับ · ผิว · ปรับรูปหน้า · ดริป", "หมอส่งราคาลับภายในวันเดียวกัน · ชำระภายใน 48 ชม. · นัดทำได้ถึง 31 ธ.ค."],
+    claimText: "ขอรับสิทธิ์ Wish ปีใหม่จากหมอบาสค่ะ",
+    detailUrl: "https://vinfinityclinic.com/price/?utm_source=line&utm_medium=promo",
+  },
+  text: WISH_MSG,
+  ask: "ขอรับสิทธิ์ Wish ปีใหม่จากหมอบาสค่ะ",
+  kb: "Wish ปีใหม่จากหมอบาส (existing customers, until 31 Dec 2026): the customer tells Dr. Bas ONE program they want before New Year (e.g. filler, lifting, skin, face contouring, drip) and the doctor personally sends back a private price the same day. NEVER quote, estimate or negotiate a price for this offer yourself, and never promise a discount amount: only ask which program/area they want, thank them, and say Dr. Bas will send their private price today. Conditions: one wish per person, pay in full within 48 hours of receiving the price, treatment by 31 Dec, cannot be combined with other promotions; the doctor assesses first.",
+  categories: [],
+  interest: "",
 }];
+
 
 
 
