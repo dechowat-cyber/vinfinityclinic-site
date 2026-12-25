@@ -1,11 +1,12 @@
 import { mediaSet, mediaImages } from "./campaignMedia";
-import { createBroadcast } from "./segments";
+import { createBroadcast, createCampaign, filtersFrom } from "./segments";
 import { once } from "./jobs";
 
 // Broadcasts the doctor approved to go out automatically at a set time (LINE broadcast to every friend of the OA).
 // Each runs at most once (jobs key), only inside its window, so a late or repeated tick never double-sends or sends at night.
 // Add an entry only on the doctor's explicit instruction; staff can still send anything else by hand on the segments page.
-export type ScheduledBroadcast = { id: string; set: string; at: string; until: string; approvedBy: string };
+// segment: true → push only to the set's segment (e.g. existing customers) as a campaign, instead of a broadcast to every friend.
+export type ScheduledBroadcast = { id: string; set: string; at: string; until: string; approvedBy: string; segment?: boolean };
 
 export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   // doctor 25 Nov 2026 00:55: "ตั้งบอร์ดแคสพรุ่งนี้เช้าอัตโนมัติ" — launch of the gift calendar, box 25 Nov (laser) closes 23:59 the same day
@@ -24,6 +25,8 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   { id: "re2o-2612-now", set: "re2o-2612", at: "2026-12-21T16:58:00+07:00", until: "2026-12-21T18:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 21 ธ.ค. 16:58)" },
   // doctor 24 Dec 2026 11:30: "ตั้งส่ง SD คริสต์มาส อัตโนมัติ 11:30 วันนี้"
   { id: "sd-xmas-2612-24", set: "sd-xmas-2612", at: "2026-12-24T11:30:00+07:00", until: "2026-12-24T13:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 24 ธ.ค. 11:30)" },
+  // doctor 25 Dec 2026 18:58: "ตั้งส่ง Wish อัตโนมัติ 19.00 วันนี้" — existing customers only (set segment min_visits=1&reachable=1)
+  { id: "wish-2612-25", set: "wish-2612", at: "2026-12-25T19:00:00+07:00", until: "2026-12-25T20:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 25 ธ.ค. 18:58)", segment: true },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
@@ -35,7 +38,13 @@ export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_
     if (!m) { console.error("[scheduled-broadcast] set not live", s.id, s.set); continue; }
     if (!(await once(`sbc:${s.id}`))) continue; // claimed before sending: never twice, even if two ticks overlap
     try {
-      const r = await createBroadcast({ name: `อัตโนมัติ · ${m.label}`.slice(0, 120), message: m.message, withBooking: false, staffId: null, images: mediaImages(m), now });
+      const name = `อัตโนมัติ · ${m.label}`.slice(0, 120);
+      let r: { id: number };
+      if (s.segment) {
+        if (!m.segment) throw new Error("set_has_no_segment");
+        const sp = new URLSearchParams(m.segment);
+        r = await createCampaign({ name, filters: filtersFrom((k) => sp.get(k), (k) => sp.getAll(k)), message: m.message, withBooking: false, staffId: null, images: mediaImages(m), now });
+      } else r = await createBroadcast({ name, message: m.message, withBooking: false, staffId: null, images: mediaImages(m), now });
       console.log("[scheduled-broadcast] sent", s.id, r.id);
       sent.push(s.id);
     } catch (e) { console.error("[scheduled-broadcast] failed", s.id, e); }
