@@ -27,6 +27,8 @@ export const SCHEDULED_BROADCASTS: ScheduledBroadcast[] = [
   { id: "sd-xmas-2612-24", set: "sd-xmas-2612", at: "2026-12-24T11:30:00+07:00", until: "2026-12-24T13:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 24 ธ.ค. 11:30)" },
   // doctor 25 Dec 2026 18:58: "ตั้งส่ง Wish อัตโนมัติ 19.00 วันนี้" — existing customers only (set segment min_visits=1&reachable=1)
   { id: "wish-2612-25", set: "wish-2612", at: "2026-12-25T19:00:00+07:00", until: "2026-12-25T20:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 25 ธ.ค. 18:58)", segment: true },
+  // doctor 25 Dec 2026 19:06: "ส่ง Wish ถึงทุกคนตอนนี้" — segment push found 0 reachable, so broadcast to every OA friend
+  { id: "wish-2612-25-all", set: "wish-2612", at: "2026-12-25T19:06:00+07:00", until: "2026-12-25T20:30:00+07:00", approvedBy: "นพ.เดโชวัต (แชต 25 ธ.ค. 19:06)" },
 ];
 
 export async function scheduledBroadcastTick(now = new Date(), list = SCHEDULED_BROADCASTS) {
